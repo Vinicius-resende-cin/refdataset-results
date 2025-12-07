@@ -1,0 +1,150 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.util.LinkedHashSet: void <init>()> - <java.util.Set: boolean addAll(java.util.Collection)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u15 = new java.util.LinkedHashSet",
+"location": {
+  "file": "",
+  "class": "com.github.maven_nar.NarCompileMojo",
+  "method": "<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>",
+  "line": "335"
+},
+"stackTrace": [{
+"class": "com.github.maven_nar.NarCompileMojo",
+"method": "<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>",
+"line": "335"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $u15.<java.util.Set: boolean addAll(java.util.Collection)>($stack341)",
+"location": {
+  "file": "",
+  "class": "com.github.maven_nar.NarCompileMojo",
+  "method": "<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>",
+  "line": "431"
+},
+"stackTrace": [{
+"class": "com.github.maven_nar.NarCompileMojo",
+"method": "<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>",
+"line": "431"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>,$u15 = new java.util.LinkedHashSet,335,SourceNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, specialinvoke $u15.<java.util.LinkedHashSet: void <init>()>(), 335)) => Node(<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>,depType#188 = interfaceinvoke $u15.<java.util.Set: java.util.Iterator iterator()>(),451,SinkNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, depType#188 = interfaceinvoke $u15.<java.util.Set: java.util.Iterator iterator()>(), 451)) => Node(<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>,$stack269 = interfaceinvoke depType#188.<java.util.Iterator: java.lang.Object next()>(),451,SinkNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, $stack269 = interfaceinvoke depType#188.<java.util.Iterator: java.lang.Object next()>(), 451)) => Node(<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>,soDir#189 = (com.github.maven_nar.SysLib) $stack269,451,SinkNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, soDir#189 = (com.github.maven_nar.SysLib) $stack269, 451)) => Node(<com.github.maven_nar.SysLib: com.github.maven_nar.cpptasks.types.SystemLibrarySet getSysLibSet(org.apache.tools.ant.Project)>,this := @this: com.github.maven_nar.SysLib,-1,SimpleNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, directDepsSet#142 = virtualinvoke $stack104.<com.github.maven_nar.Linker: com.github.maven_nar.cpptasks.LinkerDef getLinker(com.github.maven_nar.AbstractCompileMojo,com.github.maven_nar.cpptasks.CCTask,java.lang.String,java.lang.String,java.lang.String,java.util.List)>(this, $u1, $stack103, $stack102, type, $u9), 330) => (<com.github.maven_nar.Linker: com.github.maven_nar.cpptasks.LinkerDef getLinker(com.github.maven_nar.AbstractCompileMojo,com.github.maven_nar.cpptasks.CCTask,java.lang.String,java.lang.String,java.lang.String,java.util.List)>, $stack51 = virtualinvoke def#170.<com.github.maven_nar.SysLib: com.github.maven_nar.cpptasks.types.SystemLibrarySet getSysLibSet(org.apache.tools.ant.Project)>(antProject), 478)) => Node(<com.github.maven_nar.SysLib: com.github.maven_nar.cpptasks.types.SystemLibrarySet getSysLibSet(org.apache.tools.ant.Project)>,$stack7 = this.<com.github.maven_nar.SysLib: java.lang.String name>,54,SinkNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, directDepsSet#142 = virtualinvoke $stack104.<com.github.maven_nar.Linker: com.github.maven_nar.cpptasks.LinkerDef getLinker(com.github.maven_nar.AbstractCompileMojo,com.github.maven_nar.cpptasks.CCTask,java.lang.String,java.lang.String,java.lang.String,java.util.List)>(this, $u1, $stack103, $stack102, type, $u9), 330) => (<com.github.maven_nar.Linker: com.github.maven_nar.cpptasks.LinkerDef getLinker(com.github.maven_nar.AbstractCompileMojo,com.github.maven_nar.cpptasks.CCTask,java.lang.String,java.lang.String,java.lang.String,java.util.List)>, $stack51 = virtualinvoke def#170.<com.github.maven_nar.SysLib: com.github.maven_nar.cpptasks.types.SystemLibrarySet getSysLibSet(org.apache.tools.ant.Project)>(antProject), 478) => (<com.github.maven_nar.SysLib: com.github.maven_nar.cpptasks.types.SystemLibrarySet getSysLibSet(org.apache.tools.ant.Project)>, $stack7 = this.<com.github.maven_nar.SysLib: java.lang.String name>, 54)) => Node(<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>,value := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, idl = virtualinvoke $stack496.<com.github.maven_nar.IDL: com.github.maven_nar.cpptasks.CompilerDef getCompiler(java.lang.String,java.lang.String)>('main', null), 167) => (<com.github.maven_nar.Compiler: com.github.maven_nar.cpptasks.CompilerDef getCompiler(java.lang.String,java.lang.String)>, specialinvoke $u13.<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>(string), 394)) => Node(<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>,specialinvoke $stack5.<java.util.StringTokenizer: void <init>(java.lang.String,java.lang.String)>(value, ', '),50,SinkNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, idl = virtualinvoke $stack496.<com.github.maven_nar.IDL: com.github.maven_nar.cpptasks.CompilerDef getCompiler(java.lang.String,java.lang.String)>('main', null), 167) => (<com.github.maven_nar.Compiler: com.github.maven_nar.cpptasks.CompilerDef getCompiler(java.lang.String,java.lang.String)>, specialinvoke $u13.<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>(string), 394) => (<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>, specialinvoke $stack5.<java.util.StringTokenizer: void <init>(java.lang.String,java.lang.String)>(value, ', '), 50)) SINK=>BASE: Node(<com.github.maven_nar.AbstractNarMojo: com.github.maven_nar.AOL getAOL()>,$stack1 = this.<com.github.maven_nar.AbstractNarMojo: com.github.maven_nar.AOL aolId>,279,SourceNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, $stack40 = virtualinvoke this.<com.github.maven_nar.NarCompileMojo: com.github.maven_nar.AOL getAOL()>(), 109)) => Node(<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>,$stack340 = virtualinvoke this.<com.github.maven_nar.NarCompileMojo: com.github.maven_nar.AOL getAOL()>(),423,SinkNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, $stack340 = virtualinvoke this.<com.github.maven_nar.NarCompileMojo: com.github.maven_nar.AOL getAOL()>(), 423)) => Node(<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>,aol := @parameter0: com.github.maven_nar.AOL,-1,SimpleNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, $stack370 = virtualinvoke $u21.<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>($stack340), 423)) => Node(<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>,$stack9 = virtualinvoke this.<com.github.maven_nar.NarInfo: java.lang.String getOutput(com.github.maven_nar.AOL,java.lang.String)>(aol, $stack8),116,SinkNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, $stack370 = virtualinvoke $u21.<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>($stack340), 423) => (<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>, $stack9 = virtualinvoke this.<com.github.maven_nar.NarInfo: java.lang.String getOutput(com.github.maven_nar.AOL,java.lang.String)>(aol, $stack8), 116)) => Node(<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>,$stack10 = virtualinvoke this.<com.github.maven_nar.NarInfo: java.lang.String getProperty(com.github.maven_nar.AOL,java.lang.String,java.lang.String)>(aol, 'libs.names', $stack9),116,SinkNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, $stack370 = virtualinvoke $u21.<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>($stack340), 423)) => Node(<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>,$stack370 = virtualinvoke $u21.<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>($stack340),423,SinkNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, $stack370 = virtualinvoke $u21.<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>($stack340), 423)) => Node(<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>,value := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, idl = virtualinvoke $stack496.<com.github.maven_nar.IDL: com.github.maven_nar.cpptasks.CompilerDef getCompiler(java.lang.String,java.lang.String)>('main', null), 167) => (<com.github.maven_nar.Compiler: com.github.maven_nar.cpptasks.CompilerDef getCompiler(java.lang.String,java.lang.String)>, specialinvoke $u13.<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>(string), 394)) => Node(<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>,specialinvoke $stack5.<java.util.StringTokenizer: void <init>(java.lang.String,java.lang.String)>(value, ', '),50,SinkNode, path: (<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>, idl = virtualinvoke $stack496.<com.github.maven_nar.IDL: com.github.maven_nar.cpptasks.CompilerDef getCompiler(java.lang.String,java.lang.String)>('main', null), 167) => (<com.github.maven_nar.Compiler: com.github.maven_nar.cpptasks.CompilerDef getCompiler(java.lang.String,java.lang.String)>, specialinvoke $u13.<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>(string), 394) => (<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>, specialinvoke $stack5.<java.util.StringTokenizer: void <init>(java.lang.String,java.lang.String)>(value, ', '), 50))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<com.github.maven_nar.AbstractNarMojo: com.github.maven_nar.AOL aolId>",
+				"location": {
+					"file": "",
+					"class": "com.github.maven_nar.AbstractNarMojo",
+					"method": "<com.github.maven_nar.AbstractNarMojo: com.github.maven_nar.AOL getAOL()>",
+					"line": 279
+				},
+				"stackTrace": [{
+	"class": "com.github.maven_nar.AbstractNarMojo",
+	"method": "<com.github.maven_nar.AbstractNarMojo: com.github.maven_nar.AOL getAOL()>",
+	"line": 279
+},{
+	"class": "com.github.maven_nar.NarCompileMojo",
+	"method": "<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>",
+	"line": 423
+},{
+	"class": "com.github.maven_nar.NarInfo",
+	"method": "<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>",
+	"line": -1
+},{
+	"class": "com.github.maven_nar.NarInfo",
+	"method": "<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>",
+	"line": 116
+},{
+	"class": "com.github.maven_nar.NarInfo",
+	"method": "<com.github.maven_nar.NarInfo: java.lang.String getLibs(com.github.maven_nar.AOL)>",
+	"line": 116
+},{
+	"class": "com.github.maven_nar.NarCompileMojo",
+	"method": "<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>",
+	"line": 423
+},{
+	"class": "com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder",
+	"method": "<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder",
+	"method": "<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>",
+	"line": 50
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$u15 = new java.util.LinkedHashSet",
+				"location": {
+					"file": "",
+					"class": "com.github.maven_nar.NarCompileMojo",
+					"method": "<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>",
+					"line": 335
+				},
+				"stackTrace": [{
+	"class": "com.github.maven_nar.NarCompileMojo",
+	"method": "<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>",
+	"line": 335
+},{
+	"class": "com.github.maven_nar.NarCompileMojo",
+	"method": "<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>",
+	"line": 451
+},{
+	"class": "com.github.maven_nar.NarCompileMojo",
+	"method": "<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>",
+	"line": 451
+},{
+	"class": "com.github.maven_nar.NarCompileMojo",
+	"method": "<com.github.maven_nar.NarCompileMojo: void createLibrary(org.apache.tools.ant.Project,com.github.maven_nar.Library)>",
+	"line": 451
+},{
+	"class": "com.github.maven_nar.SysLib",
+	"method": "<com.github.maven_nar.SysLib: com.github.maven_nar.cpptasks.types.SystemLibrarySet getSysLibSet(org.apache.tools.ant.Project)>",
+	"line": -1
+},{
+	"class": "com.github.maven_nar.SysLib",
+	"method": "<com.github.maven_nar.SysLib: com.github.maven_nar.cpptasks.types.SystemLibrarySet getSysLibSet(org.apache.tools.ant.Project)>",
+	"line": 54
+},{
+	"class": "com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder",
+	"method": "<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder",
+	"method": "<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>",
+	"line": 50
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke $stack5.<java.util.StringTokenizer: void <init>(java.lang.String,java.lang.String)>(value, ', ')",
+				"location": {
+					"file": "",
+					"class": "com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder",
+					"method": "<com.github.maven_nar.cpptasks.CUtil$StringArrayBuilder: void <init>(java.lang.String)>",
+					"line": 50
+				}
+			}
+		]
+	}
+}
+
+]

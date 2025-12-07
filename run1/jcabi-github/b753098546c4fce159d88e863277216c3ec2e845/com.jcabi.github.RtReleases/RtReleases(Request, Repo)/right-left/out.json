@@ -1,0 +1,44 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<com.jcabi.github.RtReleases: com.rexsl.test.Request request> - this.<com.jcabi.github.RtReleases: com.rexsl.test.Request request>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<com.jcabi.github.RtReleases: com.rexsl.test.Request request> = $stack22",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.github.RtReleases",
+					"method": "<init>",
+					"line": 85
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.github.RtReleases",
+	"method": "<init>",
+	"line": 85
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<com.jcabi.github.RtReleases: com.rexsl.test.Request request> = $stack22",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.github.RtReleases",
+					"method": "<init>",
+					"line": 85
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.github.RtReleases",
+	"method": "<init>",
+	"line": 85
+}]
+			}
+		]
+	}
+}
+
+]

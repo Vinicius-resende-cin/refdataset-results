@@ -1,0 +1,156 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.datasift.EInvalidData: void <init>(java.lang.String)> - <java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = new org.datasift.EInvalidData",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: java.lang.String get()>",
+  "line": "100"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testCreateDefinition_NonEmpty()>",
+"line": "67"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: java.lang.String get()>",
+"line": "100"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.EInvalidData",
+"location": {
+  "file": "",
+  "class": "org.datasift.EInvalidData",
+  "method": "<org.datasift.EInvalidData: void <init>(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testCreateDefinition_NonEmpty()>",
+"line": "67"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: java.lang.String get()>",
+"line": "100"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Exception",
+"location": {
+  "file": "",
+  "class": "java.lang.Exception",
+  "method": "<java.lang.Exception: void <init>(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testCreateDefinition_NonEmpty()>",
+"line": "67"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: java.lang.String get()>",
+"line": "100"},{
+"class": "org.datasift.EInvalidData",
+"method": "<org.datasift.EInvalidData: void <init>(java.lang.String)>",
+"line": "27"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Throwable",
+"location": {
+  "file": "",
+  "class": "java.lang.Throwable",
+  "method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testCreateDefinition_NonEmpty()>",
+"line": "67"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: java.lang.String get()>",
+"line": "100"},{
+"class": "org.datasift.EInvalidData",
+"method": "<org.datasift.EInvalidData: void <init>(java.lang.String)>",
+"line": "27"},{
+"class": "java.lang.Exception",
+"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this.<java.lang.Throwable: java.lang.String detailMessage> = message",
+"location": {
+  "file": "",
+  "class": "java.lang.Throwable",
+  "method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+  "line": "274"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testCreateDefinition_NonEmpty()>",
+"line": "67"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: java.lang.String get()>",
+"line": "100"},{
+"class": "org.datasift.EInvalidData",
+"method": "<org.datasift.EInvalidData: void <init>(java.lang.String)>",
+"line": "27"},{
+"class": "java.lang.Exception",
+"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+"line": "67"},{
+"class": "java.lang.Throwable",
+"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+"line": "274"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<java.lang.Throwable: java.lang.String detailMessage>",
+"location": {
+  "file": "",
+  "class": "java.lang.Throwable",
+  "method": "<java.lang.Throwable: java.lang.String getMessage()>",
+  "line": "384"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testCreateDefinition_NonEmpty()>",
+"line": "69"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack9 = virtualinvoke $stack7.<org.datasift.EInvalidData: java.lang.String getMessage()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testCreateDefinition_NonEmpty()>",
+  "line": "69"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testCreateDefinition_NonEmpty()>",
+"line": "69"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack10 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('EInvalidData: ')",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testCreateDefinition_NonEmpty()>",
+  "line": "69"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testCreateDefinition_NonEmpty()>",
+"line": "69"}]
+}]
+}
+}
+
+]

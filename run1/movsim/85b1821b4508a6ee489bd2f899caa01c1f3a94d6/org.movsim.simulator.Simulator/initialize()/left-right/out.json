@@ -1,0 +1,64 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "HashMap.<java.util.HashMap: int size> - HashMap.<java.util.HashMap: int size>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "HashMap.<java.util.HashMap: int size> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.HashMap",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.movsim.simulator.Simulator",
+	"method": "initialize",
+	"line": 115
+},{
+	"class": "org.slf4j.impl.Log4jLoggerAdapter",
+	"method": "error",
+	"line": 517
+},{
+	"class": "org.slf4j.helpers.MessageFormatter",
+	"method": "format",
+	"line": 124
+},{
+	"class": "org.slf4j.helpers.MessageFormatter",
+	"method": "arrayFormat",
+	"line": 224
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "HashMap.<java.util.HashMap: int size> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.HashMap",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.movsim.simulator.Simulator",
+	"method": "initialize",
+	"line": 134
+},{
+	"class": "org.movsim.simulator.vehicles.VehicleGenerator",
+	"method": "<init>",
+	"line": 123
+},{
+	"class": "org.movsim.input.InputData",
+	"method": "createVehicleInputDataMap",
+	"line": 74
+}]
+			}
+		]
+	}
+}
+
+]

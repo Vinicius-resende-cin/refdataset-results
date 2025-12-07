@@ -1,0 +1,39 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.util.HashMap: void <init>()> - <java.util.HashMap: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u2 = new java.util.HashMap",
+"location": {
+  "file": "",
+  "class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+  "method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+  "line": "153"
+},
+"stackTrace": [{
+"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+"line": "153"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $u2.<java.util.HashMap: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+  "method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+  "line": "153"
+},
+"stackTrace": [{
+"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+"line": "153"}]
+}]
+}
+}
+
+]

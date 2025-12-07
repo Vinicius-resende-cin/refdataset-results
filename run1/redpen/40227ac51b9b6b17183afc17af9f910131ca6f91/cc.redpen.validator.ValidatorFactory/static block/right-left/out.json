@@ -1,0 +1,76 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> - <java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<clinit>",
+					"line": 3701
+				},
+				"stackTrace": [{
+	"class": "cc.redpen.validator.ValidatorFactory",
+	"method": "<clinit>",
+	"line": 56
+},{
+	"class": "cc.redpen.validator.ValidatorFactory",
+	"method": "registerValidator",
+	"line": 44
+},{
+	"class": "cc.redpen.validator.ValidatorFactory",
+	"method": "createValidator",
+	"line": 141
+},{
+	"class": "java.lang.Class",
+	"method": "newInstance",
+	"line": 727
+},{
+	"class": "java.lang.Class",
+	"method": "<clinit>",
+	"line": 3701
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<clinit>",
+					"line": 3701
+				},
+				"stackTrace": [{
+	"class": "cc.redpen.validator.ValidatorFactory",
+	"method": "<clinit>",
+	"line": 87
+},{
+	"class": "cc.redpen.validator.ValidatorFactory",
+	"method": "registerValidator",
+	"line": 44
+},{
+	"class": "cc.redpen.validator.ValidatorFactory",
+	"method": "createValidator",
+	"line": 141
+},{
+	"class": "java.lang.Class",
+	"method": "newInstance",
+	"line": 727
+},{
+	"class": "java.lang.Class",
+	"method": "<clinit>",
+	"line": 3701
+}]
+			}
+		]
+	}
+}
+
+]

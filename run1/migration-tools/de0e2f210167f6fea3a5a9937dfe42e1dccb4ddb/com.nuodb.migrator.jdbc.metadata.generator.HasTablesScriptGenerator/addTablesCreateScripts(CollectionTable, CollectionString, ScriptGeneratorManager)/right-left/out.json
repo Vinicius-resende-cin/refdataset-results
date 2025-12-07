@@ -1,0 +1,436 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "sequence - sequence",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "sequence = (com.nuodb.migrator.jdbc.metadata.Sequence) $stack131",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+					"method": "addTablesCreateScripts",
+					"line": 183
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 183
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "sequence = (com.nuodb.migrator.jdbc.metadata.Sequence) $stack131",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+					"method": "addTablesCreateScripts",
+					"line": 183
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 183
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "<java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER> - <java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "<java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER> = $stack1",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<clinit>",
+					"line": 2064
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 214
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.IndexUtils",
+	"method": "getNonRepeatingIndexes",
+	"line": 67
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "apply",
+	"line": 215
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "apply",
+	"line": 228
+},{
+	"class": "java.lang.String",
+	"method": "<clinit>",
+	"line": 2064
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "<java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER> = $stack1",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<clinit>",
+					"line": 2064
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 214
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.IndexUtils",
+	"method": "getNonRepeatingIndexes",
+	"line": 67
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "apply",
+	"line": 215
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "apply",
+	"line": 228
+},{
+	"class": "java.lang.String",
+	"method": "<clinit>",
+	"line": 2064
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "uniqueInCreateTable - uniqueInCreateTable",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "uniqueInCreateTable = $stack91#75_6",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+					"method": "addTablesCreateScripts",
+					"line": 235
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 235
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "uniqueInCreateTable = $stack91#75_6",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+					"method": "addTablesCreateScripts",
+					"line": 235
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 235
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "createSequences - createSequences",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "createSequences = $stack137",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+					"method": "addTablesCreateScripts",
+					"line": 170
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 170
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "createSequences = $stack137",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+					"method": "addTablesCreateScripts",
+					"line": 170
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 170
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "<java.util.Formatter: java.text.DecimalFormatSymbols DFS> - <java.util.Formatter: java.text.DecimalFormatSymbols DFS>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "<java.util.Formatter: java.text.DecimalFormatSymbols DFS> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.Formatter",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "apply",
+	"line": 228
+},{
+	"class": "java.lang.String",
+	"method": "format",
+	"line": 4390
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "<java.util.Formatter: java.text.DecimalFormatSymbols DFS> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.Formatter",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "apply",
+	"line": 228
+},{
+	"class": "java.lang.String",
+	"method": "format",
+	"line": 4390
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "<java.util.Formatter: java.text.DecimalFormatSymbols DFS> - <java.util.Formatter: java.text.DecimalFormatSymbols DFS>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "<java.util.Formatter: java.text.DecimalFormatSymbols DFS> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.Formatter",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "apply",
+	"line": 215
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "apply",
+	"line": 228
+},{
+	"class": "java.lang.String",
+	"method": "format",
+	"line": 4390
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "<java.util.Formatter: java.text.DecimalFormatSymbols DFS> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.Formatter",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "apply",
+	"line": 215
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "apply",
+	"line": 228
+},{
+	"class": "java.lang.String",
+	"method": "format",
+	"line": 4390
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1: com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator this$0> - this.<com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1: com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator this$0>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1: com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator this$0> = this$0",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+					"method": "<init>",
+					"line": 215
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 214
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "<init>",
+	"line": 215
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1: com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator this$0> = this$0",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+					"method": "<init>",
+					"line": 215
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 214
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator$1",
+	"method": "<init>",
+	"line": 215
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "index - index",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "index = (com.nuodb.migrator.jdbc.metadata.Index) $stack81",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+					"method": "addTablesCreateScripts",
+					"line": 214
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 214
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "index = (com.nuodb.migrator.jdbc.metadata.Index) $stack81",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+					"method": "addTablesCreateScripts",
+					"line": 214
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 214
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "table_1 - table_1",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "table_1 = (com.nuodb.migrator.jdbc.metadata.Table) $stack126",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+					"method": "addTablesCreateScripts",
+					"line": 179
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 179
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "table_1 = (com.nuodb.migrator.jdbc.metadata.Table) $stack126",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+					"method": "addTablesCreateScripts",
+					"line": 179
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.HasTablesScriptGenerator",
+	"method": "addTablesCreateScripts",
+	"line": 179
+}]
+			}
+		]
+	}
+}
+
+]

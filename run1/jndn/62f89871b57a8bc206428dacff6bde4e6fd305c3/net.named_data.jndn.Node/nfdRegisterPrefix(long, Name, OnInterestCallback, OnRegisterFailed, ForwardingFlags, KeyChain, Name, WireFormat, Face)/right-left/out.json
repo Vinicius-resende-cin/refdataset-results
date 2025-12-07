@@ -1,0 +1,60 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<net.named_data.jndn.ForwardingFlags: boolean advertise_> - this.<net.named_data.jndn.ForwardingFlags: boolean advertise_>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<net.named_data.jndn.ForwardingFlags: boolean advertise_> = 0",
+				"location": {
+					"file": "",
+					"class": "net.named_data.jndn.ForwardingFlags",
+					"method": "<init>",
+					"line": 255
+				},
+				"stackTrace": [{
+	"class": "net.named_data.jndn.Node",
+	"method": "nfdRegisterPrefix",
+	"line": 1379
+},{
+	"class": "net.named_data.jndn.ControlParameters",
+	"method": "setForwardingFlags",
+	"line": 247
+},{
+	"class": "net.named_data.jndn.ForwardingFlags",
+	"method": "<init>",
+	"line": 255
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<net.named_data.jndn.ForwardingFlags: boolean advertise_> = 0",
+				"location": {
+					"file": "",
+					"class": "net.named_data.jndn.ForwardingFlags",
+					"method": "<init>",
+					"line": 255
+				},
+				"stackTrace": [{
+	"class": "net.named_data.jndn.Node",
+	"method": "nfdRegisterPrefix",
+	"line": 1379
+},{
+	"class": "net.named_data.jndn.ControlParameters",
+	"method": "setForwardingFlags",
+	"line": 247
+},{
+	"class": "net.named_data.jndn.ForwardingFlags",
+	"method": "<init>",
+	"line": 255
+}]
+			}
+		]
+	}
+}
+
+]

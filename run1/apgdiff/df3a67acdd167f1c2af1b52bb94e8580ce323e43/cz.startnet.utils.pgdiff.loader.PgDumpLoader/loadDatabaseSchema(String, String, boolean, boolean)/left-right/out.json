@@ -1,0 +1,68 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "escape#23 - escape#23",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "escape#23 = this.<cz.startnet.utils.pgdiff.parsers.Parser: int position>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.Parser",
+					"method": "parseString",
+					"line": 289
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+	"method": "loadDatabaseSchema",
+	"line": 289
+},{
+	"class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+	"method": "loadDatabaseSchema",
+	"line": 220
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateTableParser",
+	"method": "parse",
+	"line": 99
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.Parser",
+	"method": "parseString",
+	"line": 289
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "escape#23 = this.<cz.startnet.utils.pgdiff.parsers.Parser: int position>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.Parser",
+					"method": "parseString",
+					"line": 289
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+	"method": "loadDatabaseSchema",
+	"line": 289
+},{
+	"class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+	"method": "loadDatabaseSchema",
+	"line": 220
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateTableParser",
+	"method": "parse",
+	"line": 99
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.Parser",
+	"method": "parseString",
+	"line": 289
+}]
+			}
+		]
+	}
+}
+
+]

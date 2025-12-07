@@ -1,0 +1,190 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> - <java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<clinit>",
+					"line": 3701
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+	"method": "findOffsetsPostRotate",
+	"line": 194
+},{
+	"class": "org.openpnp.util.MovableUtils",
+	"method": "moveToLocationAtSafeZ",
+	"line": 27
+},{
+	"class": "org.openpnp.util.MovableUtils",
+	"method": "moveToLocationAtSafeZ",
+	"line": 22
+},{
+	"class": "java.lang.Double",
+	"method": "<clinit>",
+	"line": 317
+},{
+	"class": "java.lang.Class",
+	"method": "<clinit>",
+	"line": 3701
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<clinit>",
+					"line": 3701
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+	"method": "findOffsetsPostRotate",
+	"line": 194
+},{
+	"class": "org.openpnp.util.MovableUtils",
+	"method": "moveToLocationAtSafeZ",
+	"line": 27
+},{
+	"class": "org.openpnp.util.MovableUtils",
+	"method": "moveToLocationAtSafeZ",
+	"line": 22
+},{
+	"class": "java.lang.Double",
+	"method": "<clinit>",
+	"line": 317
+},{
+	"class": "java.lang.Class",
+	"method": "<clinit>",
+	"line": 3701
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<org.openpnp.model.Location: double x> - this.<org.openpnp.model.Location: double x>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<org.openpnp.model.Location: double x> = x",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.model.Location",
+					"method": "<init>",
+					"line": 61
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+	"method": "findOffsetsPostRotate",
+	"line": 213
+},{
+	"class": "org.openpnp.model.Location",
+	"method": "derive",
+	"line": 282
+},{
+	"class": "org.openpnp.model.Location",
+	"method": "<init>",
+	"line": 61
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<org.openpnp.model.Location: double x> = x",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.model.Location",
+					"method": "<init>",
+					"line": 61
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+	"method": "findOffsetsPostRotate",
+	"line": 213
+},{
+	"class": "org.openpnp.model.Location",
+	"method": "derive",
+	"line": 282
+},{
+	"class": "org.openpnp.model.Location",
+	"method": "<init>",
+	"line": 61
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "$i0 - $i0",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "$i0 = (int) $stack7",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+					"method": "angleNorm",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+	"method": "findOffsetsPostRotate",
+	"line": 210
+},{
+	"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+	"method": "angleNorm",
+	"line": 299
+},{
+	"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+	"method": "angleNorm",
+	"line": -1
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "$i0 = (int) $stack7",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+					"method": "angleNorm",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+	"method": "findOffsetsPostRotate",
+	"line": 210
+},{
+	"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+	"method": "angleNorm",
+	"line": 299
+},{
+	"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+	"method": "angleNorm",
+	"line": -1
+}]
+			}
+		]
+	}
+}
+
+]

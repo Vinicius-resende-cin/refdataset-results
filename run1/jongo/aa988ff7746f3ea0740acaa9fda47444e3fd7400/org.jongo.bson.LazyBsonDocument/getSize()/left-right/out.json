@@ -1,0 +1,39 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.nio.ByteBuffer: java.nio.ByteBuffer wrap(byte[])> - <java.nio.ByteBuffer: java.nio.ByteBuffer order(java.nio.ByteOrder)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "buffer = staticinvoke <java.nio.ByteBuffer: java.nio.ByteBuffer wrap(byte[])>($stack2)",
+"location": {
+  "file": "",
+  "class": "org.jongo.bson.LazyBsonDocument",
+  "method": "<org.jongo.bson.LazyBsonDocument: int getSize()>",
+  "line": "33"
+},
+"stackTrace": [{
+"class": "org.jongo.bson.LazyBsonDocument",
+"method": "<org.jongo.bson.LazyBsonDocument: int getSize()>",
+"line": "33"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke buffer.<java.nio.ByteBuffer: java.nio.ByteBuffer order(java.nio.ByteOrder)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.jongo.bson.LazyBsonDocument",
+  "method": "<org.jongo.bson.LazyBsonDocument: int getSize()>",
+  "line": "34"
+},
+"stackTrace": [{
+"class": "org.jongo.bson.LazyBsonDocument",
+"method": "<org.jongo.bson.LazyBsonDocument: int getSize()>",
+"line": "34"}]
+}]
+}
+}
+
+]

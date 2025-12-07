@@ -1,0 +1,407 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<hudson.plugins.ec2.EC2PrivateKey: hudson.util.Secret privateKey> - this.<hudson.plugins.ec2.EC2PrivateKey: hudson.util.Secret privateKey>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<hudson.plugins.ec2.EC2PrivateKey: hudson.util.Secret privateKey> = $stack3",
+				"location": {
+					"file": "",
+					"class": "hudson.plugins.ec2.EC2PrivateKey",
+					"method": "<init>",
+					"line": 67
+				},
+				"stackTrace": [{
+	"class": "hudson.plugins.ec2.EC2Cloud",
+	"method": "resolvePrivateKey",
+	"line": 209
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "fetchFromDisk",
+	"line": 159
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "fetchFromDisk",
+	"line": 166
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<init>",
+	"line": 67
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<hudson.plugins.ec2.EC2PrivateKey: hudson.util.Secret privateKey> = $stack3",
+				"location": {
+					"file": "",
+					"class": "hudson.plugins.ec2.EC2PrivateKey",
+					"method": "<init>",
+					"line": 67
+				},
+				"stackTrace": [{
+	"class": "hudson.plugins.ec2.EC2Cloud",
+	"method": "resolvePrivateKey",
+	"line": 216
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<init>",
+	"line": 67
+}]
+			}
+		]
+	}
+}
+
+,
+
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)> - <java.lang.Object: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u0 = new hudson.plugins.ec2.EC2PrivateKey",
+"location": {
+  "file": "",
+  "class": "hudson.plugins.ec2.EC2Cloud",
+  "method": "<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>",
+  "line": "216"
+},
+"stackTrace": [{
+"class": "hudson.plugins.ec2.EC2Cloud",
+"method": "<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>",
+"line": "216"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: hudson.plugins.ec2.EC2PrivateKey",
+"location": {
+  "file": "",
+  "class": "hudson.plugins.ec2.EC2PrivateKey",
+  "method": "<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "hudson.plugins.ec2.EC2Cloud",
+"method": "<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>",
+"line": "209"},{
+"class": "hudson.plugins.ec2.EC2PrivateKey",
+"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>",
+"line": "159"},{
+"class": "hudson.plugins.ec2.EC2PrivateKey",
+"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>",
+"line": "166"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "hudson.plugins.ec2.EC2PrivateKey",
+  "method": "<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "hudson.plugins.ec2.EC2Cloud",
+"method": "<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>",
+"line": "209"},{
+"class": "hudson.plugins.ec2.EC2PrivateKey",
+"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>",
+"line": "159"},{
+"class": "hudson.plugins.ec2.EC2PrivateKey",
+"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>",
+"line": "166"},{
+"class": "hudson.plugins.ec2.EC2PrivateKey",
+"method": "<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>",
+"line": "66"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>,privateKey = interfaceinvoke privateKeyCredential.<com.cloudbees.jenkins.plugins.sshcredentials.SSHUserPrivateKey: java.lang.String getPrivateKey()>(),214,SourceNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, privateKey = interfaceinvoke privateKeyCredential.<com.cloudbees.jenkins.plugins.sshcredentials.SSHUserPrivateKey: java.lang.String getPrivateKey()>(), 214)) => Node(<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>,privateKey := @parameter0: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,ret = $stack6,3780,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, ret = $stack6, 3780)) SINK=>BASE: Node(<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>,$stack7 = staticinvoke <java.nio.file.Files: java.lang.String readString(java.nio.file.Path,java.nio.charset.Charset)>($stack6, $stack5),166,SourceNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, $stack7 = staticinvoke <java.nio.file.Files: java.lang.String readString(java.nio.file.Path,java.nio.charset.Charset)>($stack6, $stack5), 166)) => Node(<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>,privateKey := @parameter0: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = staticinvoke <java.nio.file.Files: java.lang.String readString(java.nio.file.Path,java.nio.charset.Charset)>($stack6, $stack5)",
+				"location": {
+					"file": "",
+					"class": "hudson.plugins.ec2.EC2PrivateKey",
+					"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>",
+					"line": 166
+				},
+				"stackTrace": [{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>",
+	"line": 166
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3780
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "privateKey = interfaceinvoke privateKeyCredential.<com.cloudbees.jenkins.plugins.sshcredentials.SSHUserPrivateKey: java.lang.String getPrivateKey()>()",
+				"location": {
+					"file": "",
+					"class": "hudson.plugins.ec2.EC2Cloud",
+					"method": "<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>",
+					"line": 214
+				},
+				"stackTrace": [{
+	"class": "hudson.plugins.ec2.EC2Cloud",
+	"method": "<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>",
+	"line": 214
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3780
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3779
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3780
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "ret = $stack6",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String trim()>",
+					"line": 3780
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>,privateKey = interfaceinvoke privateKeyCredential.<com.cloudbees.jenkins.plugins.sshcredentials.SSHUserPrivateKey: java.lang.String getPrivateKey()>(),214,SourceNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, privateKey = interfaceinvoke privateKeyCredential.<com.cloudbees.jenkins.plugins.sshcredentials.SSHUserPrivateKey: java.lang.String getPrivateKey()>(), 214)) => Node(<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>,privateKey := @parameter0: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67)) => Node(<java.lang.String: java.lang.String trim()>,$stack5 = this.<java.lang.String: byte[] value>,3779,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, $stack5 = this.<java.lang.String: byte[] value>, 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringLatin1: java.lang.String trim(byte[])>($stack5),3779,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringLatin1: java.lang.String trim(byte[])>($stack5), 3779)) SINK=>BASE: Node(<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>,$stack0 = <hudson.plugins.ec2.EC2Cloud: java.lang.String SSH_PRIVATE_KEY_FILEPATH>,159,SourceNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack1 = staticinvoke <java.lang.System: java.lang.String getProperty(java.lang.String,java.lang.String)>($stack0, ''), 159)) => Node(<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>,$stack1 = staticinvoke <java.lang.System: java.lang.String getProperty(java.lang.String,java.lang.String)>($stack0, ''),159,SourceNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack1 = staticinvoke <java.lang.System: java.lang.String getProperty(java.lang.String,java.lang.String)>($stack0, ''), 159)) => Node(<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>,filepath := @parameter0: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159)) => Node(<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>,$stack6 = staticinvoke <java.nio.file.Paths: java.nio.file.Path get(java.lang.String,java.lang.String[])>(filepath, $stack4),166,SourceNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, $stack6 = staticinvoke <java.nio.file.Paths: java.nio.file.Path get(java.lang.String,java.lang.String[])>(filepath, $stack4), 166)) => Node(<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>,$stack7 = staticinvoke <java.nio.file.Files: java.lang.String readString(java.nio.file.Path,java.nio.charset.Charset)>($stack6, $stack5),166,SourceNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, $stack7 = staticinvoke <java.nio.file.Files: java.lang.String readString(java.nio.file.Path,java.nio.charset.Charset)>($stack6, $stack5), 166)) => Node(<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>,privateKey := @parameter0: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67)) => Node(<java.lang.String: java.lang.String trim()>,$stack5 = this.<java.lang.String: byte[] value>,3779,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, $stack5 = this.<java.lang.String: byte[] value>, 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringLatin1: java.lang.String trim(byte[])>($stack5),3779,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringLatin1: java.lang.String trim(byte[])>($stack5), 3779))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack0 = <hudson.plugins.ec2.EC2Cloud: java.lang.String SSH_PRIVATE_KEY_FILEPATH>",
+				"location": {
+					"file": "",
+					"class": "hudson.plugins.ec2.EC2PrivateKey",
+					"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>",
+					"line": 159
+				},
+				"stackTrace": [{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>",
+	"line": 159
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>",
+	"line": 159
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>",
+	"line": -1
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>",
+	"line": 166
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>",
+	"line": 166
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3779
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3779
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "privateKey = interfaceinvoke privateKeyCredential.<com.cloudbees.jenkins.plugins.sshcredentials.SSHUserPrivateKey: java.lang.String getPrivateKey()>()",
+				"location": {
+					"file": "",
+					"class": "hudson.plugins.ec2.EC2Cloud",
+					"method": "<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>",
+					"line": 214
+				},
+				"stackTrace": [{
+	"class": "hudson.plugins.ec2.EC2Cloud",
+	"method": "<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>",
+	"line": 214
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3779
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3779
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack6 = staticinvoke <java.lang.StringLatin1: java.lang.String trim(byte[])>($stack5)",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String trim()>",
+					"line": 3779
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>,privateKey = interfaceinvoke privateKeyCredential.<com.cloudbees.jenkins.plugins.sshcredentials.SSHUserPrivateKey: java.lang.String getPrivateKey()>(),214,SourceNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, privateKey = interfaceinvoke privateKeyCredential.<com.cloudbees.jenkins.plugins.sshcredentials.SSHUserPrivateKey: java.lang.String getPrivateKey()>(), 214)) => Node(<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>,privateKey := @parameter0: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = $stack6,3781,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67)) SINK=>BASE: Node(<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>,$stack7 = staticinvoke <java.nio.file.Files: java.lang.String readString(java.nio.file.Path,java.nio.charset.Charset)>($stack6, $stack5),166,SourceNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, $stack7 = staticinvoke <java.nio.file.Files: java.lang.String readString(java.nio.file.Path,java.nio.charset.Charset)>($stack6, $stack5), 166)) => Node(<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>,privateKey := @parameter0: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = $stack6,3781,SinkNode, path: (<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>, $stack15 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>(), 209) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk()>, $stack2 = staticinvoke <hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>($stack1), 159) => (<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>, specialinvoke $stack3.<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>($stack7), 166) => (<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>, $stack2 = virtualinvoke privateKey.<java.lang.String: java.lang.String trim()>(), 67))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = staticinvoke <java.nio.file.Files: java.lang.String readString(java.nio.file.Path,java.nio.charset.Charset)>($stack6, $stack5)",
+				"location": {
+					"file": "",
+					"class": "hudson.plugins.ec2.EC2PrivateKey",
+					"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>",
+					"line": 166
+				},
+				"stackTrace": [{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: hudson.plugins.ec2.EC2PrivateKey fetchFromDisk(java.lang.String)>",
+	"line": 166
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3780
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3779
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3781
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "privateKey = interfaceinvoke privateKeyCredential.<com.cloudbees.jenkins.plugins.sshcredentials.SSHUserPrivateKey: java.lang.String getPrivateKey()>()",
+				"location": {
+					"file": "",
+					"class": "hudson.plugins.ec2.EC2Cloud",
+					"method": "<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>",
+					"line": 214
+				},
+				"stackTrace": [{
+	"class": "hudson.plugins.ec2.EC2Cloud",
+	"method": "<hudson.plugins.ec2.EC2Cloud: hudson.plugins.ec2.EC2PrivateKey resolvePrivateKey()>",
+	"line": 214
+},{
+	"class": "hudson.plugins.ec2.EC2PrivateKey",
+	"method": "<hudson.plugins.ec2.EC2PrivateKey: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3780
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3779
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3781
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack4 = $stack6",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String trim()>",
+					"line": 3781
+				}
+			}
+		]
+	}
+}
+
+]

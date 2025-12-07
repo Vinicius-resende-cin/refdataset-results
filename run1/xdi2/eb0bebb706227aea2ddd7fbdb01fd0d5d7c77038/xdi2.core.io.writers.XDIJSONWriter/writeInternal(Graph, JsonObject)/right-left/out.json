@@ -1,0 +1,162 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<xdi2.core.util.iterators.SelectingNotImpliedStatementIterator: void <init>(java.util.Iterator)> - <java.lang.Object: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack14 = new xdi2.core.util.iterators.SelectingNotImpliedStatementIterator",
+"location": {
+  "file": "",
+  "class": "xdi2.core.io.writers.XDIJSONWriter",
+  "method": "<xdi2.core.io.writers.XDIJSONWriter: void writeInternal(xdi2.core.Graph,com.google.gson.JsonObject)>",
+  "line": "78"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONWriter",
+"method": "<xdi2.core.io.writers.XDIJSONWriter: void writeInternal(xdi2.core.Graph,com.google.gson.JsonObject)>",
+"line": "78"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: xdi2.core.util.iterators.SelectingNotImpliedStatementIterator",
+"location": {
+  "file": "",
+  "class": "xdi2.core.util.iterators.SelectingNotImpliedStatementIterator",
+  "method": "<xdi2.core.util.iterators.SelectingNotImpliedStatementIterator: void <init>(java.util.Iterator)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONWriter",
+"method": "<xdi2.core.io.writers.XDIJSONWriter: void writeInternal(xdi2.core.Graph,com.google.gson.JsonObject)>",
+"line": "78"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: xdi2.core.util.iterators.SelectingIterator",
+"location": {
+  "file": "",
+  "class": "xdi2.core.util.iterators.SelectingIterator",
+  "method": "<xdi2.core.util.iterators.SelectingIterator: void <init>(java.util.Iterator)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONWriter",
+"method": "<xdi2.core.io.writers.XDIJSONWriter: void writeInternal(xdi2.core.Graph,com.google.gson.JsonObject)>",
+"line": "78"},{
+"class": "xdi2.core.util.iterators.SelectingNotImpliedStatementIterator",
+"method": "<xdi2.core.util.iterators.SelectingNotImpliedStatementIterator: void <init>(java.util.Iterator)>",
+"line": "21"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: xdi2.core.util.iterators.LookaheadIterator",
+"location": {
+  "file": "",
+  "class": "xdi2.core.util.iterators.LookaheadIterator",
+  "method": "<xdi2.core.util.iterators.LookaheadIterator: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONWriter",
+"method": "<xdi2.core.io.writers.XDIJSONWriter: void writeInternal(xdi2.core.Graph,com.google.gson.JsonObject)>",
+"line": "78"},{
+"class": "xdi2.core.util.iterators.SelectingNotImpliedStatementIterator",
+"method": "<xdi2.core.util.iterators.SelectingNotImpliedStatementIterator: void <init>(java.util.Iterator)>",
+"line": "21"},{
+"class": "xdi2.core.util.iterators.SelectingIterator",
+"method": "<xdi2.core.util.iterators.SelectingIterator: void <init>(java.util.Iterator)>",
+"line": "14"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: xdi2.core.util.iterators.ReadOnlyIterator",
+"location": {
+  "file": "",
+  "class": "xdi2.core.util.iterators.ReadOnlyIterator",
+  "method": "<xdi2.core.util.iterators.ReadOnlyIterator: void <init>(java.util.Iterator)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONWriter",
+"method": "<xdi2.core.io.writers.XDIJSONWriter: void writeInternal(xdi2.core.Graph,com.google.gson.JsonObject)>",
+"line": "70"},{
+"class": "xdi2.core.util.iterators.CompositeIterator",
+"method": "<xdi2.core.util.iterators.CompositeIterator: void <init>(java.util.Iterator)>",
+"line": "15"},{
+"class": "xdi2.core.util.iterators.DescendingIterator",
+"method": "<xdi2.core.util.iterators.DescendingIterator: void <init>(java.util.Iterator)>",
+"line": "19"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: xdi2.core.util.iterators.WrappingIterator",
+"location": {
+  "file": "",
+  "class": "xdi2.core.util.iterators.WrappingIterator",
+  "method": "<xdi2.core.util.iterators.WrappingIterator: void <init>(java.util.Iterator)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONWriter",
+"method": "<xdi2.core.io.writers.XDIJSONWriter: void writeInternal(xdi2.core.Graph,com.google.gson.JsonObject)>",
+"line": "70"},{
+"class": "xdi2.core.util.iterators.CompositeIterator",
+"method": "<xdi2.core.util.iterators.CompositeIterator: void <init>(java.util.Iterator)>",
+"line": "15"},{
+"class": "xdi2.core.util.iterators.DescendingIterator",
+"method": "<xdi2.core.util.iterators.DescendingIterator: void <init>(java.util.Iterator)>",
+"line": "19"},{
+"class": "xdi2.core.util.iterators.ReadOnlyIterator",
+"method": "<xdi2.core.util.iterators.ReadOnlyIterator: void <init>(java.util.Iterator)>",
+"line": "14"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: xdi2.core.util.iterators.IterableIterator",
+"location": {
+  "file": "",
+  "class": "xdi2.core.util.iterators.IterableIterator",
+  "method": "<xdi2.core.util.iterators.IterableIterator: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONWriter",
+"method": "<xdi2.core.io.writers.XDIJSONWriter: void writeInternal(xdi2.core.Graph,com.google.gson.JsonObject)>",
+"line": "66"},{
+"class": "xdi2.core.util.iterators.MappingContextNodeStatementIterator",
+"method": "<xdi2.core.util.iterators.MappingContextNodeStatementIterator: void <init>(java.util.Iterator)>",
+"line": "18"},{
+"class": "xdi2.core.util.iterators.MappingIterator",
+"method": "<xdi2.core.util.iterators.MappingIterator: void <init>(java.util.Iterator)>",
+"line": "14"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "xdi2.core.util.iterators.IterableIterator",
+  "method": "<xdi2.core.util.iterators.IterableIterator: void <init>()>",
+  "line": "5"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONWriter",
+"method": "<xdi2.core.io.writers.XDIJSONWriter: void writeInternal(xdi2.core.Graph,com.google.gson.JsonObject)>",
+"line": "66"},{
+"class": "xdi2.core.util.iterators.MappingContextNodeStatementIterator",
+"method": "<xdi2.core.util.iterators.MappingContextNodeStatementIterator: void <init>(java.util.Iterator)>",
+"line": "18"},{
+"class": "xdi2.core.util.iterators.MappingIterator",
+"method": "<xdi2.core.util.iterators.MappingIterator: void <init>(java.util.Iterator)>",
+"line": "14"},{
+"class": "xdi2.core.util.iterators.IterableIterator",
+"method": "<xdi2.core.util.iterators.IterableIterator: void <init>()>",
+"line": "5"}]
+}]
+}
+}
+
+]

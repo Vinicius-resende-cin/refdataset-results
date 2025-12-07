@@ -1,0 +1,167 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "callback - callback",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "callback = lengthof e",
+				"location": {
+					"file": "",
+					"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+					"method": "search",
+					"line": 460
+				},
+				"stackTrace": [{
+	"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+	"method": "search",
+	"line": 460
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "callback = lengthof e",
+				"location": {
+					"file": "",
+					"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+					"method": "search",
+					"line": 460
+				},
+				"stackTrace": [{
+	"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+	"method": "search",
+	"line": 460
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "body - body",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "body = 0",
+				"location": {
+					"file": "",
+					"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+					"method": "search",
+					"line": 460
+				},
+				"stackTrace": [{
+	"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+	"method": "search",
+	"line": 460
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "body = 0",
+				"location": {
+					"file": "",
+					"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+					"method": "search",
+					"line": 460
+				},
+				"stackTrace": [{
+	"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+	"method": "search",
+	"line": 460
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "queryString - queryString",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "queryString = e[body]",
+				"location": {
+					"file": "",
+					"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+					"method": "search",
+					"line": 460
+				},
+				"stackTrace": [{
+	"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+	"method": "search",
+	"line": 460
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "queryString = e[body]",
+				"location": {
+					"file": "",
+					"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+					"method": "search",
+					"line": 460
+				},
+				"stackTrace": [{
+	"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+	"method": "search",
+	"line": 460
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "body - body",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "body = body + 1",
+				"location": {
+					"file": "",
+					"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+					"method": "search",
+					"line": 460
+				},
+				"stackTrace": [{
+	"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+	"method": "search",
+	"line": 460
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "body = body + 1",
+				"location": {
+					"file": "",
+					"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+					"method": "search",
+					"line": 460
+				},
+				"stackTrace": [{
+	"class": "com.github.rnewson.couchdb.lucene.DatabaseIndexer",
+	"method": "search",
+	"line": 460
+}]
+			}
+		]
+	}
+}
+
+]

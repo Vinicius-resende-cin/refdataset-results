@@ -1,0 +1,91 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>,$stack177 = interfaceinvoke apiOperation.<io.swagger.annotations.ApiOperation: io.swagger.annotations.ResponseHeader[] responseHeaders()>(),162,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>, $stack177 = interfaceinvoke apiOperation.<io.swagger.annotations.ApiOperation: io.swagger.annotations.ResponseHeader[] responseHeaders()>(), 162)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map parseResponseHeaders(io.swagger.annotations.ResponseHeader[])>,headers := @parameter0: io.swagger.annotations.ResponseHeader[],-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>, defaultResponseHeaders = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: java.util.Map parseResponseHeaders(io.swagger.annotations.ResponseHeader[])>($stack177), 162)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map parseResponseHeaders(io.swagger.annotations.ResponseHeader[])>,header = headers[l5],157,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>, defaultResponseHeaders = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: java.util.Map parseResponseHeaders(io.swagger.annotations.ResponseHeader[])>($stack177), 162) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map parseResponseHeaders(io.swagger.annotations.ResponseHeader[])>, header = headers[l5], 157)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map parseResponseHeaders(io.swagger.annotations.ResponseHeader[])>,$stack10 = interfaceinvoke header.<io.swagger.annotations.ResponseHeader: java.lang.String name()>(),158,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>, defaultResponseHeaders = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: java.util.Map parseResponseHeaders(io.swagger.annotations.ResponseHeader[])>($stack177), 162) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map parseResponseHeaders(io.swagger.annotations.ResponseHeader[])>, $stack10 = interfaceinvoke header.<io.swagger.annotations.ResponseHeader: java.lang.String name()>(), 158)) => Node(<java.lang.String: boolean isEmpty()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>, $stack176 = virtualinvoke $stack175.<java.lang.String: boolean isEmpty()>(), 158)) => Node(<java.lang.String: boolean isEmpty()>,$stack1 = this.<java.lang.String: byte[] value>,1532,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>, $stack176 = virtualinvoke $stack175.<java.lang.String: boolean isEmpty()>(), 158) => (<java.lang.String: boolean isEmpty()>, $stack1 = this.<java.lang.String: byte[] value>, 1532)) => Node(<java.lang.String: boolean isEmpty()>,$stack2 = lengthof $stack1,1532,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>, $stack176 = virtualinvoke $stack175.<java.lang.String: boolean isEmpty()>(), 158) => (<java.lang.String: boolean isEmpty()>, $stack2 = lengthof $stack1, 1532)) SINK=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>,$stack56 = interfaceinvoke parameter.<io.swagger.models.parameters.Parameter: java.lang.String getName()>(),306,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>, $stack56 = interfaceinvoke parameter.<io.swagger.models.parameters.Parameter: java.lang.String getName()>(), 306)) => Node(<java.lang.String: boolean isEmpty()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>, $stack176 = virtualinvoke $stack175.<java.lang.String: boolean isEmpty()>(), 158)) => Node(<java.lang.String: boolean isEmpty()>,$stack1 = this.<java.lang.String: byte[] value>,1532,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>, $stack176 = virtualinvoke $stack175.<java.lang.String: boolean isEmpty()>(), 158) => (<java.lang.String: boolean isEmpty()>, $stack1 = this.<java.lang.String: byte[] value>, 1532)) => Node(<java.lang.String: boolean isEmpty()>,$stack2 = lengthof $stack1,1532,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>, $stack176 = virtualinvoke $stack175.<java.lang.String: boolean isEmpty()>(), 158) => (<java.lang.String: boolean isEmpty()>, $stack2 = lengthof $stack1, 1532))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack56 = interfaceinvoke parameter.<io.swagger.models.parameters.Parameter: java.lang.String getName()>()",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>",
+					"line": 306
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>",
+	"line": 306
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isEmpty()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isEmpty()>",
+	"line": 1532
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isEmpty()>",
+	"line": 1532
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack177 = interfaceinvoke apiOperation.<io.swagger.annotations.ApiOperation: io.swagger.annotations.ResponseHeader[] responseHeaders()>()",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>",
+					"line": 162
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader: io.swagger.models.Operation parseMethod(java.lang.reflect.Method)>",
+	"line": 162
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map parseResponseHeaders(io.swagger.annotations.ResponseHeader[])>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map parseResponseHeaders(io.swagger.annotations.ResponseHeader[])>",
+	"line": 157
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map parseResponseHeaders(io.swagger.annotations.ResponseHeader[])>",
+	"line": 158
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isEmpty()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isEmpty()>",
+	"line": 1532
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isEmpty()>",
+	"line": 1532
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = lengthof $stack1",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean isEmpty()>",
+					"line": 1532
+				}
+			}
+		]
+	}
+}
+
+]

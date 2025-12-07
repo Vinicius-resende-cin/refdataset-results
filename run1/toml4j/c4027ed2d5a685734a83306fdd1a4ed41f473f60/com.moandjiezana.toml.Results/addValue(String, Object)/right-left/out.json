@@ -1,0 +1,284 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)> - <java.lang.StringBuilder: java.lang.StringBuilder append(char)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = virtualinvoke $stack3.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('Duplicate key: ')",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "49"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "49"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = virtualinvoke $stack4.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(key)",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "50"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>(10)",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "50"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.moandjiezana.toml.Results$Errors: java.lang.StringBuilder sb> - <java.lang.StringBuilder: java.lang.StringBuilder append(char)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = this.<com.moandjiezana.toml.Results$Errors: java.lang.StringBuilder sb>",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "48"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "48"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = virtualinvoke $stack3.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('Duplicate key: ')",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "49"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "49"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = virtualinvoke $stack4.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(key)",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "50"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>(10)",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "50"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.moandjiezana.toml.Results: com.moandjiezana.toml.Results$Errors errors> - <java.lang.StringBuilder: java.lang.StringBuilder append(char)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack11 = this.<com.moandjiezana.toml.Results: com.moandjiezana.toml.Results$Errors errors>",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results",
+  "method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+  "line": "150"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.moandjiezana.toml.Results$Errors",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = this.<com.moandjiezana.toml.Results$Errors: java.lang.StringBuilder sb>",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "48"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "48"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = virtualinvoke $stack3.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('Duplicate key: ')",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "49"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "49"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = virtualinvoke $stack4.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(key)",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "50"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>(10)",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "50"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)> - <java.lang.StringBuilder: java.lang.StringBuilder append(char)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = virtualinvoke $stack4.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(key)",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "50"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>(10)",
+"location": {
+  "file": "",
+  "class": "com.moandjiezana.toml.Results$Errors",
+  "method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "com.moandjiezana.toml.Results",
+"method": "<com.moandjiezana.toml.Results: void addValue(java.lang.String,java.lang.Object)>",
+"line": "150"},{
+"class": "com.moandjiezana.toml.Results$Errors",
+"method": "<com.moandjiezana.toml.Results$Errors: void duplicateKey(java.lang.String,int)>",
+"line": "50"}]
+}]
+}
+}
+
+]

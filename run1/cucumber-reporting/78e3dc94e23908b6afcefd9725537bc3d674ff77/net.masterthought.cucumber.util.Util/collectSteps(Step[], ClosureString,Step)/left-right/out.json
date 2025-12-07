@@ -1,0 +1,131 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <java.io.PrintStream: void println(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 := @caughtexception",
+"location": {
+  "file": "",
+  "class": "net.masterthought.cucumber.util.Util",
+  "method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+  "line": "107"
+},
+"stackTrace": [{
+"class": "net.masterthought.cucumber.util.Util",
+"method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+"line": "113"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack15 = virtualinvoke $stack12.<java.lang.Exception: java.lang.String getMessage()>()",
+"location": {
+  "file": "",
+  "class": "net.masterthought.cucumber.util.Util",
+  "method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+  "line": "114"
+},
+"stackTrace": [{
+"class": "net.masterthought.cucumber.util.Util",
+"method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+"line": "114"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack16 = virtualinvoke $stack13.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('Found error while tyring to collect steps: ')",
+"location": {
+  "file": "",
+  "class": "net.masterthought.cucumber.util.Util",
+  "method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+  "line": "114"
+},
+"stackTrace": [{
+"class": "net.masterthought.cucumber.util.Util",
+"method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+"line": "114"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack15)",
+"location": {
+  "file": "",
+  "class": "net.masterthought.cucumber.util.Util",
+  "method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+  "line": "114"
+},
+"stackTrace": [{
+"class": "net.masterthought.cucumber.util.Util",
+"method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+"line": "114"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack18 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "net.masterthought.cucumber.util.Util",
+  "method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+  "line": "114"
+},
+"stackTrace": [{
+"class": "net.masterthought.cucumber.util.Util",
+"method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+"line": "114"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack14.<java.io.PrintStream: void println(java.lang.String)>($stack18)",
+"location": {
+  "file": "",
+  "class": "net.masterthought.cucumber.util.Util",
+  "method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+  "line": "114"
+},
+"stackTrace": [{
+"class": "net.masterthought.cucumber.util.Util",
+"method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+"line": "114"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - unknown",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 := @caughtexception",
+"location": {
+  "file": "",
+  "class": "net.masterthought.cucumber.util.Util",
+  "method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+  "line": "107"
+},
+"stackTrace": [{
+"class": "net.masterthought.cucumber.util.Util",
+"method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+"line": "113"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "e#3 = $stack12",
+"location": {
+  "file": "",
+  "class": "net.masterthought.cucumber.util.Util",
+  "method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+  "line": "113"
+},
+"stackTrace": [{
+"class": "net.masterthought.cucumber.util.Util",
+"method": "<net.masterthought.cucumber.util.Util: java.util.List collectSteps(net.masterthought.cucumber.json.Step[],net.masterthought.cucumber.json.Closure)>",
+"line": "113"}]
+}]
+}
+}
+
+]

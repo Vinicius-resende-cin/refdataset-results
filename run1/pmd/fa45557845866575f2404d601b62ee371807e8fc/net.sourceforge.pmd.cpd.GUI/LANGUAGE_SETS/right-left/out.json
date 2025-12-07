@@ -1,0 +1,1185 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c> - <java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack6 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "40"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "40"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack10 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "41"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "41"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack13.<java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>(component, $stack12)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<javax.swing.JLabel: void <init>(java.lang.String,int)> - <java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = new javax.swing.JLabel",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+  "line": "56"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack13.<java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>(component, $stack12)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JCheckBox recurseCheckbox> - <net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = this.<net.sourceforge.pmd.cpd.GUI: javax.swing.JCheckBox recurseCheckbox>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GUI",
+  "method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+  "line": "124"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "124"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>(component, 1)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "34"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JCheckBox recurseCheckbox> - <java.awt.Container: java.awt.Component add(java.awt.Component)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = this.<net.sourceforge.pmd.cpd.GUI: javax.swing.JCheckBox recurseCheckbox>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GUI",
+  "method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+  "line": "124"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "124"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack14.<java.awt.Container: java.awt.Component add(java.awt.Component)>(component)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "44"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JTextField minimumLengthField> - <java.awt.Container: java.awt.Component add(java.awt.Component)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack11 = this.<net.sourceforge.pmd.cpd.GUI: javax.swing.JTextField minimumLengthField>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GUI",
+  "method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+  "line": "121"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "121"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack14.<java.awt.Container: java.awt.Component add(java.awt.Component)>(component)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "44"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c> - <java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "39"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "39"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack10 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "41"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "41"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack13.<java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>(component, $stack12)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GridBagHelper: int labelAlignment> - <javax.swing.JLabel: void <init>(java.lang.String,int)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = this.<net.sourceforge.pmd.cpd.GridBagHelper: int labelAlignment>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+  "line": "56"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $stack2.<javax.swing.JLabel: void <init>(java.lang.String,int)>(label, $stack3)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+  "line": "56"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JTextField minimumLengthField> - <net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack11 = this.<net.sourceforge.pmd.cpd.GUI: javax.swing.JTextField minimumLengthField>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GUI",
+  "method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+  "line": "121"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "121"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>(component, 1)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "34"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<javax.swing.JLabel: void <init>(java.lang.String,int)> - <net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = new javax.swing.JLabel",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+  "line": "56"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>(component, 1)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "34"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<javax.swing.JLabel: void <init>(java.lang.String,int)> - <java.awt.Container: java.awt.Component add(java.awt.Component)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = new javax.swing.JLabel",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+  "line": "56"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack14.<java.awt.Container: java.awt.Component add(java.awt.Component)>(component)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "44"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c> - <java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack11 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "42"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack13.<java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>(component, $stack12)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JCheckBox recurseCheckbox> - <java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = this.<net.sourceforge.pmd.cpd.GUI: javax.swing.JCheckBox recurseCheckbox>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GUI",
+  "method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+  "line": "124"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "124"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack13.<java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>(component, $stack12)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagLayout gridbag> - <java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack13 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagLayout gridbag>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack13.<java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>(component, $stack12)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.Container container> - <java.awt.Container: java.awt.Component add(java.awt.Component)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack14 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.Container container>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "44"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack14.<java.awt.Container: java.awt.Component add(java.awt.Component)>(component)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "44"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JTextField minimumLengthField> - <java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack11 = this.<net.sourceforge.pmd.cpd.GUI: javax.swing.JTextField minimumLengthField>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GUI",
+  "method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+  "line": "121"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "121"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "component := @parameter0: java.awt.Component",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack13.<java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>(component, $stack12)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c> - <java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack10 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "41"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "41"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = this.<net.sourceforge.pmd.cpd.GridBagHelper: java.awt.GridBagConstraints c>",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack13.<java.awt.GridBagLayout: void setConstraints(java.awt.Component,java.awt.GridBagConstraints)>(component, $stack12)",
+"location": {
+  "file": "",
+  "class": "net.sourceforge.pmd.cpd.GridBagHelper",
+  "method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "net.sourceforge.pmd.cpd.GUI",
+"method": "<net.sourceforge.pmd.cpd.GUI: javax.swing.JPanel makeSettingsPanel(javax.swing.JButton,javax.swing.JButton,javax.swing.JButton)>",
+"line": "115"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void addLabel(java.lang.String)>",
+"line": "56"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component)>",
+"line": "34"},{
+"class": "net.sourceforge.pmd.cpd.GridBagHelper",
+"method": "<net.sourceforge.pmd.cpd.GridBagHelper: void add(java.awt.Component,int)>",
+"line": "43"}]
+}]
+}
+}
+
+]

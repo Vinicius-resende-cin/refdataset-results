@@ -1,0 +1,103 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>,$stack18 = interfaceinvoke client.<org.apache.accumulo.core.client.AccumuloClient: org.apache.accumulo.core.client.admin.TableOperations tableOperations()>(),582,SourceNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, $stack18 = interfaceinvoke client.<org.apache.accumulo.core.client.AccumuloClient: org.apache.accumulo.core.client.admin.TableOperations tableOperations()>(), 582)) => Node(<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>,locs = interfaceinvoke $stack18.<org.apache.accumulo.core.client.admin.TableOperations: org.apache.accumulo.core.client.admin.Locations locate(java.lang.String,java.util.Collection)>($stack17, $stack16),582,SourceNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, locs = interfaceinvoke $stack18.<org.apache.accumulo.core.client.admin.TableOperations: org.apache.accumulo.core.client.admin.Locations locate(java.lang.String,java.util.Collection)>($stack17, $stack16), 582)) => Node(<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>,$stack19 = interfaceinvoke locs.<org.apache.accumulo.core.client.admin.Locations: java.util.Map groupByTablet()>(),584,SinkNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, $stack19 = interfaceinvoke locs.<org.apache.accumulo.core.client.admin.Locations: java.util.Map groupByTablet()>(), 584)) => Node(<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>,$stack20 = interfaceinvoke $stack19.<java.util.Map: java.util.Set keySet()>(),584,SinkNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, $stack20 = interfaceinvoke $stack19.<java.util.Map: java.util.Set keySet()>(), 584)) SINK=>BASE: Node(<org.apache.accumulo.harness.SharedMiniClusterBase: org.apache.accumulo.miniclusterImpl.MiniAccumuloClusterImpl getCluster()>,$stack0 = <org.apache.accumulo.harness.SharedMiniClusterBase: org.apache.accumulo.miniclusterImpl.MiniAccumuloClusterImpl cluster>,164,SourceNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, $stack4 = staticinvoke <org.apache.accumulo.test.functional.ManagerAssignmentIT: java.util.Properties getClientProps()>(), 571) => (<org.apache.accumulo.harness.SharedMiniClusterBase: java.util.Properties getClientProps()>, $stack0 = staticinvoke <org.apache.accumulo.harness.SharedMiniClusterBase: org.apache.accumulo.miniclusterImpl.MiniAccumuloClusterImpl getCluster()>(), 172)) => Node(<org.apache.accumulo.harness.SharedMiniClusterBase: java.util.Properties getClientProps()>,$stack0 = staticinvoke <org.apache.accumulo.harness.SharedMiniClusterBase: org.apache.accumulo.miniclusterImpl.MiniAccumuloClusterImpl getCluster()>(),172,SinkNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, $stack4 = staticinvoke <org.apache.accumulo.test.functional.ManagerAssignmentIT: java.util.Properties getClientProps()>(), 571) => (<org.apache.accumulo.harness.SharedMiniClusterBase: java.util.Properties getClientProps()>, $stack0 = staticinvoke <org.apache.accumulo.harness.SharedMiniClusterBase: org.apache.accumulo.miniclusterImpl.MiniAccumuloClusterImpl getCluster()>(), 172)) => Node(<org.apache.accumulo.harness.SharedMiniClusterBase: java.util.Properties getClientProps()>,$stack1 = virtualinvoke $stack0.<org.apache.accumulo.miniclusterImpl.MiniAccumuloClusterImpl: java.util.Properties getClientProperties()>(),172,SinkNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, $stack4 = staticinvoke <org.apache.accumulo.test.functional.ManagerAssignmentIT: java.util.Properties getClientProps()>(), 571)) => Node(<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>,$stack4 = staticinvoke <org.apache.accumulo.test.functional.ManagerAssignmentIT: java.util.Properties getClientProps()>(),571,SinkNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, $stack4 = staticinvoke <org.apache.accumulo.test.functional.ManagerAssignmentIT: java.util.Properties getClientProps()>(), 571)) => Node(<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>,$stack6 = interfaceinvoke $stack5.<org.apache.accumulo.core.client.AccumuloClient$PropertyOptions: org.apache.accumulo.core.client.AccumuloClient$FromOptions 'from'(java.util.Properties)>($stack4),571,SinkNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, $stack6 = interfaceinvoke $stack5.<org.apache.accumulo.core.client.AccumuloClient$PropertyOptions: org.apache.accumulo.core.client.AccumuloClient$FromOptions 'from'(java.util.Properties)>($stack4), 571)) => Node(<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>,$stack7 = interfaceinvoke $stack6.<org.apache.accumulo.core.client.AccumuloClient$FromOptions: java.lang.Object build()>(),571,SinkNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, $stack7 = interfaceinvoke $stack6.<org.apache.accumulo.core.client.AccumuloClient$FromOptions: java.lang.Object build()>(), 571)) => Node(<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>,client = (org.apache.accumulo.core.client.AccumuloClient) $stack7,571,SinkNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, client = (org.apache.accumulo.core.client.AccumuloClient) $stack7, 571)) => Node(<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>,$stack18 = interfaceinvoke client.<org.apache.accumulo.core.client.AccumuloClient: org.apache.accumulo.core.client.admin.TableOperations tableOperations()>(),582,SourceNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, $stack18 = interfaceinvoke client.<org.apache.accumulo.core.client.AccumuloClient: org.apache.accumulo.core.client.admin.TableOperations tableOperations()>(), 582)) => Node(<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>,locs = interfaceinvoke $stack18.<org.apache.accumulo.core.client.admin.TableOperations: org.apache.accumulo.core.client.admin.Locations locate(java.lang.String,java.util.Collection)>($stack17, $stack16),582,SourceNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, locs = interfaceinvoke $stack18.<org.apache.accumulo.core.client.admin.TableOperations: org.apache.accumulo.core.client.admin.Locations locate(java.lang.String,java.util.Collection)>($stack17, $stack16), 582)) => Node(<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>,$stack22 = staticinvoke <org.apache.accumulo.test.functional.ManagerAssignmentIT$getTabletLocation__30: java.util.function.Function bootstrap$(org.apache.accumulo.core.client.admin.Locations)>(locs),584,SinkNode, path: (<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>, $stack22 = staticinvoke <org.apache.accumulo.test.functional.ManagerAssignmentIT$getTabletLocation__30: java.util.function.Function bootstrap$(org.apache.accumulo.core.client.admin.Locations)>(locs), 584))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack0 = <org.apache.accumulo.harness.SharedMiniClusterBase: org.apache.accumulo.miniclusterImpl.MiniAccumuloClusterImpl cluster>",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.harness.SharedMiniClusterBase",
+					"method": "<org.apache.accumulo.harness.SharedMiniClusterBase: org.apache.accumulo.miniclusterImpl.MiniAccumuloClusterImpl getCluster()>",
+					"line": 164
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.harness.SharedMiniClusterBase",
+	"method": "<org.apache.accumulo.harness.SharedMiniClusterBase: org.apache.accumulo.miniclusterImpl.MiniAccumuloClusterImpl getCluster()>",
+	"line": 164
+},{
+	"class": "org.apache.accumulo.harness.SharedMiniClusterBase",
+	"method": "<org.apache.accumulo.harness.SharedMiniClusterBase: java.util.Properties getClientProps()>",
+	"line": 172
+},{
+	"class": "org.apache.accumulo.harness.SharedMiniClusterBase",
+	"method": "<org.apache.accumulo.harness.SharedMiniClusterBase: java.util.Properties getClientProps()>",
+	"line": 172
+},{
+	"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+	"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+	"line": 571
+},{
+	"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+	"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+	"line": 571
+},{
+	"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+	"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+	"line": 571
+},{
+	"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+	"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+	"line": 571
+},{
+	"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+	"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+	"line": 582
+},{
+	"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+	"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+	"line": 582
+},{
+	"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+	"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+	"line": 584
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack18 = interfaceinvoke client.<org.apache.accumulo.core.client.AccumuloClient: org.apache.accumulo.core.client.admin.TableOperations tableOperations()>()",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+					"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+					"line": 582
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+	"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+	"line": 582
+},{
+	"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+	"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+	"line": 582
+},{
+	"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+	"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+	"line": 584
+},{
+	"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+	"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+	"line": 584
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack20 = interfaceinvoke $stack19.<java.util.Map: java.util.Set keySet()>()",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.test.functional.ManagerAssignmentIT",
+					"method": "<org.apache.accumulo.test.functional.ManagerAssignmentIT: void testShutdownOnlyTServerWithoutUserTable()>",
+					"line": 584
+				}
+			}
+		]
+	}
+}
+
+]

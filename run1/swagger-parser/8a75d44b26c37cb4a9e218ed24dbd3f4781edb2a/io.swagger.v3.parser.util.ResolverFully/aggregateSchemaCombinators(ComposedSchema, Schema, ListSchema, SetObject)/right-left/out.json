@@ -1,0 +1,1043 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getType()> - <io.swagger.v3.oas.models.media.Schema: io.swagger.v3.oas.models.SpecVersion specVersion>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.swagger.v3.oas.models.media.Schema: java.lang.String type>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: java.lang.String getType()>",
+  "line": "1113"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack75 = virtualinvoke resolved#24.<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getType()>()",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack111 = staticinvoke <io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>($stack75, $stack74)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSchema := @parameter1: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "386"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack5 = this.<io.swagger.v3.oas.models.media.Schema: io.swagger.v3.oas.models.SpecVersion specVersion>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "2001"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"},{
+"class": "io.swagger.v3.oas.models.media.Schema",
+"method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+"line": "2001"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getType()> - <io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.swagger.v3.oas.models.media.Schema: java.lang.String type>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: java.lang.String getType()>",
+  "line": "1113"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack75 = virtualinvoke resolved#24.<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getType()>()",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack111 = staticinvoke <io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>($stack75, $stack74)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSchema := @parameter1: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "386"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack7 = this.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "2007"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"},{
+"class": "io.swagger.v3.oas.models.media.Schema",
+"method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+"line": "2007"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getType()> - <io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.swagger.v3.oas.models.media.Schema: java.lang.String type>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: java.lang.String getType()>",
+  "line": "1113"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack75 = virtualinvoke resolved#24.<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getType()>()",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack111 = staticinvoke <io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>($stack75, $stack74)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSchema := @parameter1: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "386"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = this.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "2004"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"},{
+"class": "io.swagger.v3.oas.models.media.Schema",
+"method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+"line": "2004"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getFormat()> - <io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.swagger.v3.oas.models.media.Schema: java.lang.String format>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: java.lang.String getFormat()>",
+  "line": "1228"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack74 = virtualinvoke resolved#24.<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getFormat()>()",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "format := @parameter1: java.lang.String",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.SchemaTypeUtil",
+  "method": "<io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack56 = virtualinvoke $stack55.<io.swagger.v3.oas.models.media.NumberSchema: io.swagger.v3.oas.models.media.Schema format(java.lang.String)>(format)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.SchemaTypeUtil",
+  "method": "<io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack111 = staticinvoke <io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>($stack75, $stack74)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSchema := @parameter1: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "386"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions> = $stack9",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "2005"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"},{
+"class": "io.swagger.v3.oas.models.media.Schema",
+"method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+"line": "2005"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getType()> - <io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.swagger.v3.oas.models.media.Schema: java.lang.String type>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: java.lang.String getType()>",
+  "line": "1113"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack75 = virtualinvoke resolved#24.<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getType()>()",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack111 = staticinvoke <io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>($stack75, $stack74)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSchema := @parameter1: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "386"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions> = $stack9",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "2005"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"},{
+"class": "io.swagger.v3.oas.models.media.Schema",
+"method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+"line": "2005"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getFormat()> - <io.swagger.v3.oas.models.media.Schema: io.swagger.v3.oas.models.SpecVersion specVersion>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.swagger.v3.oas.models.media.Schema: java.lang.String format>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: java.lang.String getFormat()>",
+  "line": "1228"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack74 = virtualinvoke resolved#24.<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getFormat()>()",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "format := @parameter1: java.lang.String",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.SchemaTypeUtil",
+  "method": "<io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack56 = virtualinvoke $stack55.<io.swagger.v3.oas.models.media.NumberSchema: io.swagger.v3.oas.models.media.Schema format(java.lang.String)>(format)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.SchemaTypeUtil",
+  "method": "<io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack111 = staticinvoke <io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>($stack75, $stack74)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSchema := @parameter1: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "386"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack5 = this.<io.swagger.v3.oas.models.media.Schema: io.swagger.v3.oas.models.SpecVersion specVersion>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "2001"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"},{
+"class": "io.swagger.v3.oas.models.media.Schema",
+"method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+"line": "2001"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getFormat()> - <io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.swagger.v3.oas.models.media.Schema: java.lang.String format>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: java.lang.String getFormat()>",
+  "line": "1228"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack74 = virtualinvoke resolved#24.<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getFormat()>()",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "format := @parameter1: java.lang.String",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.SchemaTypeUtil",
+  "method": "<io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack56 = virtualinvoke $stack55.<io.swagger.v3.oas.models.media.NumberSchema: io.swagger.v3.oas.models.media.Schema format(java.lang.String)>(format)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.SchemaTypeUtil",
+  "method": "<io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack111 = staticinvoke <io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>($stack75, $stack74)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSchema := @parameter1: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "386"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack7 = this.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "2007"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"},{
+"class": "io.swagger.v3.oas.models.media.Schema",
+"method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+"line": "2007"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getFormat()> - <io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.swagger.v3.oas.models.media.Schema: java.lang.String format>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: java.lang.String getFormat()>",
+  "line": "1228"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack74 = virtualinvoke resolved#24.<io.swagger.v3.oas.models.media.ComposedSchema: java.lang.String getFormat()>()",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "format := @parameter1: java.lang.String",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.SchemaTypeUtil",
+  "method": "<io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack56 = virtualinvoke $stack55.<io.swagger.v3.oas.models.media.NumberSchema: io.swagger.v3.oas.models.media.Schema format(java.lang.String)>(format)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.SchemaTypeUtil",
+  "method": "<io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack111 = staticinvoke <io.swagger.v3.parser.util.SchemaTypeUtil: io.swagger.v3.oas.models.media.Schema createSchema(java.lang.String,java.lang.String)>($stack75, $stack74)",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+  "line": "382"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "382"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSchema := @parameter1: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.parser.util.ResolverFully",
+  "method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "386"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: io.swagger.v3.oas.models.media.Schema",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = this.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+"location": {
+  "file": "",
+  "class": "io.swagger.v3.oas.models.media.Schema",
+  "method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+  "line": "2004"
+},
+"stackTrace": [{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: void aggregateSchemaCombinators(io.swagger.v3.oas.models.media.ComposedSchema,io.swagger.v3.oas.models.media.Schema,java.util.List,java.util.Set)>",
+"line": "495"},{
+"class": "io.swagger.v3.parser.util.ResolverFully",
+"method": "<io.swagger.v3.parser.util.ResolverFully: io.swagger.v3.oas.models.media.Schema resolveSchema(io.swagger.v3.oas.models.media.Schema)>",
+"line": "412"},{
+"class": "io.swagger.v3.oas.models.media.Schema",
+"method": "<io.swagger.v3.oas.models.media.Schema: void addExtension(java.lang.String,java.lang.Object)>",
+"line": "2004"}]
+}]
+}
+}
+
+]

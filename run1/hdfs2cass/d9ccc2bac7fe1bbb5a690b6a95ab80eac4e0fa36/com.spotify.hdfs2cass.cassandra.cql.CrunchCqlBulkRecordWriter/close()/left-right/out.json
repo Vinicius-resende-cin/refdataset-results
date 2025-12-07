@@ -1,0 +1,1510 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "interrupted - interrupted",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "interrupted = 0",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "getUninterruptibly",
+					"line": 131
+				},
+				"stackTrace": [{
+	"class": "com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter",
+	"method": "close",
+	"line": 161
+},{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "getUninterruptibly",
+	"line": 131
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "interrupted = 0",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "getUninterruptibly",
+					"line": 131
+				},
+				"stackTrace": [{
+	"class": "com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter",
+	"method": "close",
+	"line": 161
+},{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "getUninterruptibly",
+	"line": 131
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "ThrowableInformation.<org.apache.log4j.spi.ThrowableInformation: java.lang.Throwable throwable> - ThrowableInformation.<org.apache.log4j.spi.ThrowableInformation: java.lang.Throwable throwable>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "ThrowableInformation.<org.apache.log4j.spi.ThrowableInformation: java.lang.Throwable throwable> = null",
+				"location": {
+					"file": "",
+					"class": "org.apache.log4j.spi.ThrowableInformation",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter",
+	"method": "close",
+	"line": 165
+},{
+	"class": "org.slf4j.impl.Log4jLoggerAdapter",
+	"method": "info",
+	"line": 304
+},{
+	"class": "org.apache.log4j.Category",
+	"method": "log",
+	"line": 856
+},{
+	"class": "org.apache.log4j.Category",
+	"method": "forcedLog",
+	"line": 391
+},{
+	"class": "org.apache.log4j.spi.LoggingEvent",
+	"method": "<init>",
+	"line": 165
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "ThrowableInformation.<org.apache.log4j.spi.ThrowableInformation: java.lang.Throwable throwable> = null",
+				"location": {
+					"file": "",
+					"class": "org.apache.log4j.spi.ThrowableInformation",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter",
+	"method": "close",
+	"line": 165
+},{
+	"class": "org.slf4j.impl.Log4jLoggerAdapter",
+	"method": "info",
+	"line": 304
+},{
+	"class": "org.apache.log4j.Category",
+	"method": "log",
+	"line": 856
+},{
+	"class": "org.apache.log4j.Category",
+	"method": "forcedLog",
+	"line": 391
+},{
+	"class": "org.apache.log4j.spi.LoggingEvent",
+	"method": "<init>",
+	"line": 165
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "streamState - streamState",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "streamState = (org.apache.cassandra.streaming.StreamState) $stack14",
+				"location": {
+					"file": "",
+					"class": "com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter",
+					"method": "close",
+					"line": 161
+				},
+				"stackTrace": [{
+	"class": "com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter",
+	"method": "close",
+	"line": 161
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "streamState = (org.apache.cassandra.streaming.StreamState) $stack14",
+				"location": {
+					"file": "",
+					"class": "com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter",
+					"method": "close",
+					"line": 161
+				},
+				"stackTrace": [{
+	"class": "com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter",
+	"method": "close",
+	"line": 161
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<org.apache.log4j.spi.LoggingEvent: org.apache.log4j.Priority level> - this.<org.apache.log4j.spi.LoggingEvent: org.apache.log4j.Priority level>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<org.apache.log4j.spi.LoggingEvent: org.apache.log4j.Priority level> = level",
+				"location": {
+					"file": "",
+					"class": "org.apache.log4j.spi.LoggingEvent",
+					"method": "<init>",
+					"line": 162
+				},
+				"stackTrace": [{
+	"class": "com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter",
+	"method": "close",
+	"line": 163
+},{
+	"class": "org.slf4j.impl.Log4jLoggerAdapter",
+	"method": "warn",
+	"line": 400
+},{
+	"class": "org.apache.log4j.Category",
+	"method": "log",
+	"line": 856
+},{
+	"class": "org.apache.log4j.Category",
+	"method": "forcedLog",
+	"line": 391
+},{
+	"class": "org.apache.log4j.spi.LoggingEvent",
+	"method": "<init>",
+	"line": 162
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<org.apache.log4j.spi.LoggingEvent: org.apache.log4j.Priority level> = level",
+				"location": {
+					"file": "",
+					"class": "org.apache.log4j.spi.LoggingEvent",
+					"method": "<init>",
+					"line": 162
+				},
+				"stackTrace": [{
+	"class": "com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter",
+	"method": "close",
+	"line": 163
+},{
+	"class": "org.slf4j.impl.Log4jLoggerAdapter",
+	"method": "warn",
+	"line": 400
+},{
+	"class": "org.apache.log4j.Category",
+	"method": "log",
+	"line": 856
+},{
+	"class": "org.apache.log4j.Category",
+	"method": "forcedLog",
+	"line": 391
+},{
+	"class": "org.apache.log4j.spi.LoggingEvent",
+	"method": "<init>",
+	"line": 162
+}]
+			}
+		]
+	}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,b = this.<java.lang.Thread: sun.nio.ch.Interruptible nioBlocker>,1724,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, b = this.<java.lang.Thread: sun.nio.ch.Interruptible nioBlocker>, 1724)) SINK=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,b = this.<java.lang.Thread: sun.nio.ch.Interruptible nioBlocker>,1724,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, b = this.<java.lang.Thread: sun.nio.ch.Interruptible nioBlocker>, 1724))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1724
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1724
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "b = this.<java.lang.Thread: sun.nio.ch.Interruptible nioBlocker>",
+				"location": {
+					"file": "",
+					"class": "java.lang.Thread",
+					"method": "<java.lang.Thread: void interrupt()>",
+					"line": 1724
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void checkAccess()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, virtualinvoke this.<java.lang.Thread: void checkAccess()>(), 1714)) => Node(<java.lang.Thread: void checkAccess()>,virtualinvoke security.<java.lang.SecurityManager: void checkAccess(java.lang.Thread)>(this),2288,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, virtualinvoke this.<java.lang.Thread: void checkAccess()>(), 1714) => (<java.lang.Thread: void checkAccess()>, virtualinvoke security.<java.lang.SecurityManager: void checkAccess(java.lang.Thread)>(this), 2288)) SINK=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void checkAccess()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, virtualinvoke this.<java.lang.Thread: void checkAccess()>(), 1714)) => Node(<java.lang.Thread: void checkAccess()>,virtualinvoke security.<java.lang.SecurityManager: void checkAccess(java.lang.Thread)>(this),2288,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, virtualinvoke this.<java.lang.Thread: void checkAccess()>(), 1714) => (<java.lang.Thread: void checkAccess()>, virtualinvoke security.<java.lang.SecurityManager: void checkAccess(java.lang.Thread)>(this), 2288))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void checkAccess()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void checkAccess()>",
+	"line": 2288
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void checkAccess()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void checkAccess()>",
+	"line": 2288
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke security.<java.lang.SecurityManager: void checkAccess(java.lang.Thread)>(this)",
+				"location": {
+					"file": "",
+					"class": "java.lang.Thread",
+					"method": "<java.lang.Thread: void checkAccess()>",
+					"line": 2288
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2,213,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2, 213)) SINK=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2,213,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2, 213))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 213
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 213
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 213
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,virtualinvoke this.<java.lang.Thread: void checkAccess()>(),1714,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, virtualinvoke this.<java.lang.Thread: void checkAccess()>(), 1714)) SINK=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,virtualinvoke this.<java.lang.Thread: void checkAccess()>(),1714,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, virtualinvoke this.<java.lang.Thread: void checkAccess()>(), 1714))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1714
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1714
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke this.<java.lang.Thread: void checkAccess()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Thread",
+					"method": "<java.lang.Thread: void interrupt()>",
+					"line": 1714
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),69,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) SINK=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage),209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, $stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),69,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage)",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": 69
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": 69
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s)",
+				"location": {
+					"file": "",
+					"class": "java.lang.NullPointerException",
+					"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+					"line": 69
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.String detailMessage> = message,274,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.String detailMessage> = message, 274)) SINK=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage),209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, $stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.String detailMessage> = message,274,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.String detailMessage> = message, 274))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage)",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 274
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 274
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.lang.String detailMessage> = message",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 274
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,virtualinvoke this.<java.lang.Thread: void interrupt0()>(),1719,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, virtualinvoke this.<java.lang.Thread: void interrupt0()>(), 1719)) SINK=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,virtualinvoke this.<java.lang.Thread: void interrupt0()>(),1719,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, virtualinvoke this.<java.lang.Thread: void interrupt0()>(), 1719))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1719
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1719
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke this.<java.lang.Thread: void interrupt0()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Thread",
+					"method": "<java.lang.Thread: void interrupt()>",
+					"line": 1719
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,interfaceinvoke b.<sun.nio.ch.Interruptible: void interrupt(java.lang.Thread)>(this),1726,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, interfaceinvoke b.<sun.nio.ch.Interruptible: void interrupt(java.lang.Thread)>(this), 1726)) SINK=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,b = this.<java.lang.Thread: sun.nio.ch.Interruptible nioBlocker>,1724,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, b = this.<java.lang.Thread: sun.nio.ch.Interruptible nioBlocker>, 1724)) => Node(<java.lang.Thread: void interrupt()>,interfaceinvoke b.<sun.nio.ch.Interruptible: void interrupt(java.lang.Thread)>(this),1726,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, interfaceinvoke b.<sun.nio.ch.Interruptible: void interrupt(java.lang.Thread)>(this), 1726))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1724
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1726
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1726
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "interfaceinvoke b.<sun.nio.ch.Interruptible: void interrupt(java.lang.Thread)>(this)",
+				"location": {
+					"file": "",
+					"class": "java.lang.Thread",
+					"method": "<java.lang.Thread: void interrupt()>",
+					"line": 1726
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.Throwable cause> = this,200,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.Throwable cause> = this, 200)) SINK=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.Throwable cause> = this,200,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.Throwable cause> = this, 200))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 200
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 200
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.lang.Throwable cause> = this",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 200
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(),273,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 273)) SINK=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(),273,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 273))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 273
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 273
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 273
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this.<java.lang.Thread: boolean interrupted> = 1,1718,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, this.<java.lang.Thread: boolean interrupted> = 1, 1718)) SINK=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this.<java.lang.Thread: boolean interrupted> = 1,1718,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, this.<java.lang.Thread: boolean interrupted> = 1, 1718))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1718
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1718
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Thread: boolean interrupted> = 1",
+				"location": {
+					"file": "",
+					"class": "java.lang.Thread",
+					"method": "<java.lang.Thread: void interrupt()>",
+					"line": 1718
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) SINK=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage),209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, $stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage)",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": 63
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": 63
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message)",
+				"location": {
+					"file": "",
+					"class": "java.lang.RuntimeException",
+					"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+					"line": 63
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Object: void <init>()>(),272,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Object: void <init>()>(), 272)) SINK=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Object: void <init>()>(),272,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Object: void <init>()>(), 272))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 272
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 272
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 272
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,$stack6 = this.<java.lang.Thread: java.lang.Object interruptLock>,1723,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, $stack6 = this.<java.lang.Thread: java.lang.Object interruptLock>, 1723)) SINK=>BASE: Node(<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>,$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(),142,SourceNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, $stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,this := @this: java.lang.Thread,-1,SimpleNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142)) => Node(<java.lang.Thread: void interrupt()>,$stack6 = this.<java.lang.Thread: java.lang.Object interruptLock>,1723,SinkNode, path: (<com.spotify.hdfs2cass.cassandra.cql.CrunchCqlBulkRecordWriter: void close()>, $stack14 = staticinvoke <hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>(future), 161) => (<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>, virtualinvoke $stack4.<java.lang.Thread: void interrupt()>(), 142) => (<java.lang.Thread: void interrupt()>, $stack6 = this.<java.lang.Thread: java.lang.Object interruptLock>, 1723))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1723
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack4 = staticinvoke <java.lang.Thread: java.lang.Thread currentThread()>()",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+					"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.util.concurrent.Uninterruptibles",
+	"method": "<hdfs2cass.com.google.common.util.concurrent.Uninterruptibles: java.lang.Object getUninterruptibly(java.util.concurrent.Future)>",
+	"line": 142
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": -1
+},{
+	"class": "java.lang.Thread",
+	"method": "<java.lang.Thread: void interrupt()>",
+	"line": 1723
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack6 = this.<java.lang.Thread: java.lang.Object interruptLock>",
+				"location": {
+					"file": "",
+					"class": "java.lang.Thread",
+					"method": "<java.lang.Thread: void interrupt()>",
+					"line": 1723
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3,234,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3, 234)) SINK=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3,234,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3, 234))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 234
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 234
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 234
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack2 = new java.lang.NullPointerException,209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message),67,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) SINK=>BASE: Node(<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>,$stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage),209,SourceNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, $stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage), 209)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message),67,SinkNode, path: (<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>, specialinvoke $stack2.<java.lang.NullPointerException: void <init>(java.lang.String)>($stack3), 209) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(errorMessage)",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": 67
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "hdfs2cass.com.google.common.base.Preconditions",
+					"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "hdfs2cass.com.google.common.base.Preconditions",
+	"method": "<hdfs2cass.com.google.common.base.Preconditions: java.lang.Object checkNotNull(java.lang.Object,java.lang.Object)>",
+	"line": 209
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": 67
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message)",
+				"location": {
+					"file": "",
+					"class": "java.lang.Exception",
+					"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+					"line": 67
+				}
+			}
+		]
+	}
+}
+
+]

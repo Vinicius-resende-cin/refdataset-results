@@ -1,0 +1,263 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>,$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>,17,SourceNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 464)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,$stack28 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(),472,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack28 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 472)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,virtualinvoke doc.<de.komoot.photon.PhotonDoc: void setStreet(java.util.Map)>($stack28),472,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, virtualinvoke doc.<de.komoot.photon.PhotonDoc: void setStreet(java.util.Map)>($stack28), 472)) SINK=>BASE: Node(<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>,$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>,17,SourceNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 464)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,$stack28 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(),472,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack28 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 472)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,virtualinvoke doc.<de.komoot.photon.PhotonDoc: void setStreet(java.util.Map)>($stack28),472,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, virtualinvoke doc.<de.komoot.photon.PhotonDoc: void setStreet(java.util.Map)>($stack28), 472))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.model.AddressRow",
+					"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+					"line": 17
+				},
+				"stackTrace": [{
+	"class": "de.komoot.photon.nominatim.model.AddressRow",
+	"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+	"line": 17
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 472
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 472
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.model.AddressRow",
+					"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+					"line": 17
+				},
+				"stackTrace": [{
+	"class": "de.komoot.photon.nominatim.model.AddressRow",
+	"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+	"line": 17
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 472
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 472
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke doc.<de.komoot.photon.PhotonDoc: void setStreet(java.util.Map)>($stack28)",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.NominatimConnector",
+					"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+					"line": 472
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>,$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>,17,SourceNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 464)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,$stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(),464,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 464)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,virtualinvoke doc.<de.komoot.photon.PhotonDoc: void setCity(java.util.Map)>($stack33),464,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, virtualinvoke doc.<de.komoot.photon.PhotonDoc: void setCity(java.util.Map)>($stack33), 464)) SINK=>BASE: Node(<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>,$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>,17,SourceNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 464)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,$stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(),464,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 464)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,virtualinvoke doc.<de.komoot.photon.PhotonDoc: void setCity(java.util.Map)>($stack33),464,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, virtualinvoke doc.<de.komoot.photon.PhotonDoc: void setCity(java.util.Map)>($stack33), 464))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.model.AddressRow",
+					"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+					"line": 17
+				},
+				"stackTrace": [{
+	"class": "de.komoot.photon.nominatim.model.AddressRow",
+	"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+	"line": 17
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 464
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 464
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.model.AddressRow",
+					"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+					"line": 17
+				},
+				"stackTrace": [{
+	"class": "de.komoot.photon.nominatim.model.AddressRow",
+	"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+	"line": 17
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 464
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 464
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke doc.<de.komoot.photon.PhotonDoc: void setCity(java.util.Map)>($stack33)",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.NominatimConnector",
+					"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+					"line": 464
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>,$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>,17,SourceNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 464)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,$stack19 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(),487,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack19 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 487)) SINK=>BASE: Node(<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>,$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>,17,SourceNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 464)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,$stack19 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(),487,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack19 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 487))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.model.AddressRow",
+					"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+					"line": 17
+				},
+				"stackTrace": [{
+	"class": "de.komoot.photon.nominatim.model.AddressRow",
+	"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+	"line": 17
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 487
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.model.AddressRow",
+					"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+					"line": 17
+				},
+				"stackTrace": [{
+	"class": "de.komoot.photon.nominatim.model.AddressRow",
+	"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+	"line": 17
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 487
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack19 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>()",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.NominatimConnector",
+					"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+					"line": 487
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>,$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>,17,SourceNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 464)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,$stack14 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(),493,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack14 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 493)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,interfaceinvoke $stack15.<java.util.Set: boolean add(java.lang.Object)>($stack14),493,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, interfaceinvoke $stack15.<java.util.Set: boolean add(java.lang.Object)>($stack14), 493)) SINK=>BASE: Node(<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>,$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>,17,SourceNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack33 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 464)) => Node(<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>,$stack14 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(),493,SinkNode, path: (<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>, $stack14 = virtualinvoke address.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>(), 493))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.model.AddressRow",
+					"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+					"line": 17
+				},
+				"stackTrace": [{
+	"class": "de.komoot.photon.nominatim.model.AddressRow",
+	"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+	"line": 17
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 493
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<de.komoot.photon.nominatim.model.AddressRow: java.util.Map name>",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.model.AddressRow",
+					"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+					"line": 17
+				},
+				"stackTrace": [{
+	"class": "de.komoot.photon.nominatim.model.AddressRow",
+	"method": "<de.komoot.photon.nominatim.model.AddressRow: java.util.Map getName()>",
+	"line": 17
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 493
+},{
+	"class": "de.komoot.photon.nominatim.NominatimConnector",
+	"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+	"line": 493
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "interfaceinvoke $stack15.<java.util.Set: boolean add(java.lang.Object)>($stack14)",
+				"location": {
+					"file": "",
+					"class": "de.komoot.photon.nominatim.NominatimConnector",
+					"method": "<de.komoot.photon.nominatim.NominatimConnector: void completePlace(de.komoot.photon.PhotonDoc)>",
+					"line": 493
+				}
+			}
+		]
+	}
+}
+
+]

@@ -1,0 +1,131 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<jakarta.servlet.http.Part: java.io.InputStream getInputStream()> - <org.structr.web.entity.File: void callOnUploadHandler(org.structr.common.SecurityContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack71 = interfaceinvoke p.<jakarta.servlet.http.Part: java.io.InputStream getInputStream()>()",
+"location": {
+  "file": "",
+  "class": "org.structr.web.servlet.UploadServlet",
+  "method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+  "line": "313"
+},
+"stackTrace": [{
+"class": "org.structr.web.servlet.UploadServlet",
+"method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+"line": "313"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack78 = staticinvoke <org.structr.web.common.FileHelper: org.structr.web.entity.File createFile(org.structr.common.SecurityContext,java.io.InputStream,java.lang.String,java.lang.Class,java.lang.String,org.structr.web.entity.Folder)>(fex, $stack71, contentType#34, jsonInput#49, $stack99, uploadFolder)",
+"location": {
+  "file": "",
+  "class": "org.structr.web.servlet.UploadServlet",
+  "method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+  "line": "315"
+},
+"stackTrace": [{
+"class": "org.structr.web.servlet.UploadServlet",
+"method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+"line": "315"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "input#53 = $stack78",
+"location": {
+  "file": "",
+  "class": "org.structr.web.servlet.UploadServlet",
+  "method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+  "line": "315"
+},
+"stackTrace": [{
+"class": "org.structr.web.servlet.UploadServlet",
+"method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+"line": "315"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke input#53.<org.structr.web.entity.File: void callOnUploadHandler(org.structr.common.SecurityContext)>(fex)",
+"location": {
+  "file": "",
+  "class": "org.structr.web.servlet.UploadServlet",
+  "method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+  "line": "349"
+},
+"stackTrace": [{
+"class": "org.structr.web.servlet.UploadServlet",
+"method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+"line": "349"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.String: java.lang.String replaceAll(java.lang.String,java.lang.String)> - <org.structr.web.entity.File: void callOnUploadHandler(org.structr.common.SecurityContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack99 = virtualinvoke $stack55.<java.lang.String: java.lang.String replaceAll(java.lang.String,java.lang.String)>('\\\\', '/')",
+"location": {
+  "file": "",
+  "class": "org.structr.web.servlet.UploadServlet",
+  "method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+  "line": "289"
+},
+"stackTrace": [{
+"class": "org.structr.web.servlet.UploadServlet",
+"method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+"line": "289"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack78 = staticinvoke <org.structr.web.common.FileHelper: org.structr.web.entity.File createFile(org.structr.common.SecurityContext,java.io.InputStream,java.lang.String,java.lang.Class,java.lang.String,org.structr.web.entity.Folder)>(fex, $stack71, contentType#34, jsonInput#49, $stack99, uploadFolder)",
+"location": {
+  "file": "",
+  "class": "org.structr.web.servlet.UploadServlet",
+  "method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+  "line": "315"
+},
+"stackTrace": [{
+"class": "org.structr.web.servlet.UploadServlet",
+"method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+"line": "315"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "input#53 = $stack78",
+"location": {
+  "file": "",
+  "class": "org.structr.web.servlet.UploadServlet",
+  "method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+  "line": "315"
+},
+"stackTrace": [{
+"class": "org.structr.web.servlet.UploadServlet",
+"method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+"line": "315"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke input#53.<org.structr.web.entity.File: void callOnUploadHandler(org.structr.common.SecurityContext)>(fex)",
+"location": {
+  "file": "",
+  "class": "org.structr.web.servlet.UploadServlet",
+  "method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+  "line": "349"
+},
+"stackTrace": [{
+"class": "org.structr.web.servlet.UploadServlet",
+"method": "<org.structr.web.servlet.UploadServlet: void doPost(jakarta.servlet.http.HttpServletRequest,jakarta.servlet.http.HttpServletResponse)>",
+"line": "349"}]
+}]
+}
+}
+
+]

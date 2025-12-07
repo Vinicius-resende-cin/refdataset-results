@@ -1,0 +1,83 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "datagrams - datagrams",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "datagrams = newarray (java.nio.ByteBuffer)[$stack6]",
+				"location": {
+					"file": "",
+					"class": "org.graylog2.GelfMessage",
+					"method": "toDatagrams",
+					"line": 83
+				},
+				"stackTrace": [{
+	"class": "org.graylog2.GelfMessage",
+	"method": "toDatagrams",
+	"line": 83
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "datagrams = newarray (java.nio.ByteBuffer)[$stack6]",
+				"location": {
+					"file": "",
+					"class": "org.graylog2.GelfMessage",
+					"method": "toDatagrams",
+					"line": 83
+				},
+				"stackTrace": [{
+	"class": "org.graylog2.GelfMessage",
+	"method": "toDatagrams",
+	"line": 83
+}]
+			}
+		]
+	}
+}
+
+,
+
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - unknown",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "datagrams = newarray (java.nio.ByteBuffer)[$stack6]",
+"location": {
+  "file": "",
+  "class": "org.graylog2.GelfMessage",
+  "method": "<org.graylog2.GelfMessage: java.nio.ByteBuffer[] toDatagrams()>",
+  "line": "83"
+},
+"stackTrace": [{
+"class": "org.graylog2.GelfMessage",
+"method": "<org.graylog2.GelfMessage: java.nio.ByteBuffer[] toDatagrams()>",
+"line": "83"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack10 = datagrams[0]",
+"location": {
+  "file": "",
+  "class": "org.graylog2.GelfMessage",
+  "method": "<org.graylog2.GelfMessage: java.nio.ByteBuffer[] toDatagrams()>",
+  "line": "88"
+},
+"stackTrace": [{
+"class": "org.graylog2.GelfMessage",
+"method": "<org.graylog2.GelfMessage: java.nio.ByteBuffer[] toDatagrams()>",
+"line": "88"}]
+}]
+}
+}
+
+]

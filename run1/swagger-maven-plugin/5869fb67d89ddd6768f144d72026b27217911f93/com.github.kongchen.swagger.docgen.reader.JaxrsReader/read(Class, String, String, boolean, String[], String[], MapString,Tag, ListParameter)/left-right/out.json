@@ -1,0 +1,907 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>,$stack8 = new java.util.ArrayList,183,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls), 115)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls),115,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls), 115)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,method = (java.lang.reflect.Method) $stack34,116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, method = (java.lang.reflect.Method) $stack34, 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>,method := @parameter1: java.lang.reflect.Method,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>,responseClassType = virtualinvoke method.<java.lang.reflect.Method: java.lang.reflect.Type getGenericReturnType()>(),335,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>, responseClassType = virtualinvoke method.<java.lang.reflect.Method: java.lang.reflect.Type getGenericReturnType()>(), 335)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>,$r0 = (java.lang.reflect.Type) responseClassType,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>, $r0 = (java.lang.reflect.Type) responseClassType, -1)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>,cls := @parameter0: java.lang.reflect.Type,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>, $stack88 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: boolean isPrimitive(java.lang.reflect.Type)>($r0), 347)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>,property = virtualinvoke $stack4.<io.swagger.converter.ModelConverters: io.swagger.models.properties.Property readAsProperty(java.lang.reflect.Type)>(cls),297,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>, $stack88 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: boolean isPrimitive(java.lang.reflect.Type)>($r0), 347) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>, property = virtualinvoke $stack4.<io.swagger.converter.ModelConverters: io.swagger.models.properties.Property readAsProperty(java.lang.reflect.Type)>(cls), 297)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>,$stack5 = interfaceinvoke property.<io.swagger.models.properties.Property: java.lang.String getType()>(),300,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>, $stack88 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: boolean isPrimitive(java.lang.reflect.Type)>($r0), 347) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>, $stack5 = interfaceinvoke property.<io.swagger.models.properties.Property: java.lang.String getType()>(), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack42 = virtualinvoke parentPath.<java.lang.String: boolean equals(java.lang.Object)>('/'), 237) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack3 = anObject instanceof java.lang.String, 1863)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack42 = virtualinvoke parentPath.<java.lang.String: boolean equals(java.lang.Object)>('/'), 237) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) SINK=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,parentPathValue = null,139,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,parentPath := @parameter2: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack42 = virtualinvoke parentPath.<java.lang.String: boolean equals(java.lang.Object)>('/'), 237)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack42 = virtualinvoke parentPath.<java.lang.String: boolean equals(java.lang.Object)>('/'), 237) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "parentPathValue = null",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+					"line": 139
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 139
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>",
+					"line": 183
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>",
+	"line": 183
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 115
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>",
+	"line": 335
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>",
+	"line": 297
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>",
+	"line": 300
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "aString = (java.lang.String) anObject",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1861
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>,$stack8 = new java.util.ArrayList,183,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls), 115)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls),115,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls), 115)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,method = (java.lang.reflect.Method) $stack34,116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, method = (java.lang.reflect.Method) $stack34, 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack36 = staticinvoke <org.springframework.core.'annotation'.AnnotationUtils: java.lang.'annotation'.Annotation findAnnotation(java.lang.reflect.Method,java.lang.Class)>(method, class 'Ljavax/ws/rs/Path;'),121,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack36 = staticinvoke <org.springframework.core.'annotation'.AnnotationUtils: java.lang.'annotation'.Annotation findAnnotation(java.lang.reflect.Method,java.lang.Class)>(method, class 'Ljavax/ws/rs/Path;'), 121)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack91 = (javax.ws.rs.Path) $stack36,121,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack91 = (javax.ws.rs.Path) $stack36, 121)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,methodPath = $stack91,121,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, methodPath = $stack91, 121)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$r0 = (javax.ws.rs.Path) methodPath,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $r0 = (javax.ws.rs.Path) methodPath, -1)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,methodLevelPath := @parameter1: javax.ws.rs.Path,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,methodPath = interfaceinvoke methodLevelPath.<javax.ws.rs.Path: java.lang.String value()>(),251,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, methodPath = interfaceinvoke methodLevelPath.<javax.ws.rs.Path: java.lang.String value()>(), 251)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack28 = virtualinvoke methodPath.<java.lang.String: int length()>(),256,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack28 = virtualinvoke methodPath.<java.lang.String: int length()>(), 256)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack29 = $stack28 - 1,256,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack29 = $stack28 - 1, 256)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,methodPath = virtualinvoke methodPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack29),256,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, methodPath = virtualinvoke methodPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack29), 256)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack6 = new java.lang.StringBuilder,236,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, specialinvoke $stack6.<java.lang.StringBuilder: void <init>()>(), 236)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack32 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(),252,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack32 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(), 252)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack44 = virtualinvoke parentPath.<java.lang.String: boolean endsWith(java.lang.String)>('/'), 241)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4),2342,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack44 = virtualinvoke parentPath.<java.lang.String: boolean endsWith(java.lang.String)>('/'), 241)) SINK=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack13 = virtualinvoke methodPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack12),265,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue),141,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>,operationPath := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2), 144)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>,$stack3 = staticinvoke <io.swagger.util.PathUtils: java.lang.String parsePath(java.lang.String,java.util.Map)>(operationPath, regexMap),132,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2), 144)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2),144,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2), 144)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>,operationPath := @parameter5: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>($stack62, httpMethod, $stack67, tags, method, updatedMethodPath, operation), 167)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,parentPath := @parameter1: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, parentPathValue = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(parentPath), 123)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,parentPathValue = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(parentPath),123,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, parentPathValue = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(parentPath), 123)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,parentPath := @parameter2: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<java.lang.String: java.lang.String substring(int,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, parentPath = virtualinvoke parentPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack47), 242)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,parentPath = virtualinvoke parentPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack47),242,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, parentPath = virtualinvoke parentPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack47), 242)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack6 = new java.lang.StringBuilder,236,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, specialinvoke $stack6.<java.lang.StringBuilder: void <init>()>(), 236)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack22 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(),260,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack22 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(), 260)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/'),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/'), 262)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack22),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack22), 262)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,methodPath = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.String toString()>(),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack44 = virtualinvoke parentPath.<java.lang.String: boolean endsWith(java.lang.String)>('/'), 241)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: int length()>,$stack2 = virtualinvoke this.<java.lang.String: byte coder()>(),1519,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: int length()>,$i0 = (int) $stack2,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $i0 = (int) $stack2, -1)) => Node(<java.lang.String: int length()>,$stack4 = $stack3 >> $i0,1519,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack3 = virtualinvoke this.<java.lang.String: int length()>(),2342,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack44 = virtualinvoke parentPath.<java.lang.String: boolean endsWith(java.lang.String)>('/'), 241) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack4 = $stack3 - $stack2,2342,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack44 = virtualinvoke parentPath.<java.lang.String: boolean endsWith(java.lang.String)>('/'), 241) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack4 = $stack3 - $stack2, 2342))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack13 = virtualinvoke methodPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack12)",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+					"line": 265
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 265
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 141
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>",
+	"line": 132
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 144
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 123
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String substring(int,int)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 242
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 236
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 260
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: byte coder()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: byte coder()>",
+	"line": 4813
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+	"line": 2342
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+	"line": 2342
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>",
+					"line": 183
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>",
+	"line": 183
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 115
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 121
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 121
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 121
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 251
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 256
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 256
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 256
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 236
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 252
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+	"line": 2342
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4)",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+					"line": 2342
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>,$stack8 = new java.util.ArrayList,183,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls), 115)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls),115,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls), 115)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,method = (java.lang.reflect.Method) $stack34,116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, method = (java.lang.reflect.Method) $stack34, 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String extractOperationMethod(io.swagger.annotations.ApiOperation,java.lang.reflect.Method,java.util.Iterator)>,method := @parameter1: java.lang.reflect.Method,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, httpMethod = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String extractOperationMethod(io.swagger.annotations.ApiOperation,java.lang.reflect.Method,java.util.Iterator)>(apiOperation, method, $stack39), 146)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String extractOperationMethod(io.swagger.annotations.ApiOperation,java.lang.reflect.Method,java.util.Iterator)>,$stack24 = interfaceinvoke $stack23.<io.swagger.jaxrs.ext.SwaggerExtension: java.lang.String extractOperationMethod(io.swagger.annotations.ApiOperation,java.lang.reflect.Method,java.util.Iterator)>(apiOperation, method, chain),522,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, httpMethod = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String extractOperationMethod(io.swagger.annotations.ApiOperation,java.lang.reflect.Method,java.util.Iterator)>(apiOperation, method, $stack39), 146)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,httpMethod = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String extractOperationMethod(io.swagger.annotations.ApiOperation,java.lang.reflect.Method,java.util.Iterator)>(apiOperation, method, $stack39),146,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, httpMethod = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String extractOperationMethod(io.swagger.annotations.ApiOperation,java.lang.reflect.Method,java.util.Iterator)>(apiOperation, method, $stack39), 146)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method),148,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>,operation := @parameter6: io.swagger.models.Operation,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>($stack62, httpMethod, $stack67, tags, method, updatedMethodPath, operation), 167)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>,$stack10 = virtualinvoke operation.<io.swagger.models.Operation: java.util.List getParameters()>(),223,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>($stack62, httpMethod, $stack67, tags, method, updatedMethodPath, operation), 167) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>, $stack10 = virtualinvoke operation.<io.swagger.models.Operation: java.util.List getParameters()>(), 223)) SINK=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,parentPathValue = null,139,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,parentPath := @parameter2: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<java.lang.String: java.lang.String substring(int,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, parentPath = virtualinvoke parentPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack47), 242)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,parentPath = virtualinvoke parentPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack47),242,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, parentPath = virtualinvoke parentPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack47), 242)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack6 = new java.lang.StringBuilder,236,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, specialinvoke $stack6.<java.lang.StringBuilder: void <init>()>(), 236)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack22 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(),260,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack22 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(), 260)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/'),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/'), 262)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack22),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack22), 262)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,methodPath = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.String toString()>(),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack11 = virtualinvoke methodPath.<java.lang.String: int length()>(),265,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack11 = virtualinvoke methodPath.<java.lang.String: int length()>(), 265)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack12 = $stack11 - 1,265,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack12 = $stack11 - 1, 265)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack13 = virtualinvoke methodPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack12),265,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue),141,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>,operationPath := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2), 144)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>,$stack3 = staticinvoke <io.swagger.util.PathUtils: java.lang.String parsePath(java.lang.String,java.util.Map)>(operationPath, regexMap),132,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2), 144)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2),144,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2), 144)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>,operationPath := @parameter5: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>($stack62, httpMethod, $stack67, tags, method, updatedMethodPath, operation), 167)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>,virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>(responseClass, operationPath, httpMethod, 1, apiConsumes, apiProduces, tags, $stack10),223,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>($stack62, httpMethod, $stack67, tags, method, updatedMethodPath, operation), 167) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>, virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>(responseClass, operationPath, httpMethod, 1, apiConsumes, apiProduces, tags, $stack10), 223))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "parentPathValue = null",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+					"line": 139
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 139
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String substring(int,int)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 242
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 236
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 260
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 265
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 265
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 265
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 141
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>",
+	"line": 132
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 144
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>",
+	"line": 223
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>",
+					"line": 183
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>",
+	"line": 183
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 115
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String extractOperationMethod(io.swagger.annotations.ApiOperation,java.lang.reflect.Method,java.util.Iterator)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String extractOperationMethod(io.swagger.annotations.ApiOperation,java.lang.reflect.Method,java.util.Iterator)>",
+	"line": 522
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 146
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 148
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>",
+	"line": 223
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack10 = virtualinvoke operation.<io.swagger.models.Operation: java.util.List getParameters()>()",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>",
+					"line": 223
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>,$stack8 = new java.util.ArrayList,183,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls), 115)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls),115,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls), 115)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,method = (java.lang.reflect.Method) $stack34,116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, method = (java.lang.reflect.Method) $stack34, 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>,method := @parameter1: java.lang.reflect.Method,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>,responseClassType = virtualinvoke method.<java.lang.reflect.Method: java.lang.reflect.Type getGenericReturnType()>(),335,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>, responseClassType = virtualinvoke method.<java.lang.reflect.Method: java.lang.reflect.Type getGenericReturnType()>(), 335)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>,$r0 = (java.lang.reflect.Type) responseClassType,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>, $r0 = (java.lang.reflect.Type) responseClassType, -1)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>,cls := @parameter0: java.lang.reflect.Type,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>, $stack88 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: boolean isPrimitive(java.lang.reflect.Type)>($r0), 347)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>,property = virtualinvoke $stack4.<io.swagger.converter.ModelConverters: io.swagger.models.properties.Property readAsProperty(java.lang.reflect.Type)>(cls),297,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>, $stack88 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: boolean isPrimitive(java.lang.reflect.Type)>($r0), 347) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>, property = virtualinvoke $stack4.<io.swagger.converter.ModelConverters: io.swagger.models.properties.Property readAsProperty(java.lang.reflect.Type)>(cls), 297)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>,$stack5 = interfaceinvoke property.<io.swagger.models.properties.Property: java.lang.String getType()>(),300,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, operation = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>(httpMethod, method), 148) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>, $stack88 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: boolean isPrimitive(java.lang.reflect.Type)>($r0), 347) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>, $stack5 = interfaceinvoke property.<io.swagger.models.properties.Property: java.lang.String getType()>(), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack42 = virtualinvoke parentPath.<java.lang.String: boolean equals(java.lang.Object)>('/'), 237) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack3 = anObject instanceof java.lang.String, 1863)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack3 = anObject instanceof java.lang.String,1863,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack42 = virtualinvoke parentPath.<java.lang.String: boolean equals(java.lang.Object)>('/'), 237) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack3 = anObject instanceof java.lang.String, 1863)) SINK=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,parentPathValue = null,139,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,parentPath := @parameter2: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack42 = virtualinvoke parentPath.<java.lang.String: boolean equals(java.lang.Object)>('/'), 237)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack42 = virtualinvoke parentPath.<java.lang.String: boolean equals(java.lang.Object)>('/'), 237) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5),1863,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack42 = virtualinvoke parentPath.<java.lang.String: boolean equals(java.lang.Object)>('/'), 237) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5), 1863))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "parentPathValue = null",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+					"line": 139
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 139
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>",
+					"line": 183
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>",
+	"line": 183
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 115
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>",
+	"line": 335
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>",
+	"line": 297
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: boolean isPrimitive(java.lang.reflect.Type)>",
+	"line": 300
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack3 = anObject instanceof java.lang.String",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1863
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls),115,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls), 115)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,method = (java.lang.reflect.Method) $stack34,116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, method = (java.lang.reflect.Method) $stack34, 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>($stack62, httpMethod, $stack67, tags, method, updatedMethodPath, operation),167,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>($stack62, httpMethod, $stack67, tags, method, updatedMethodPath, operation), 167)) SINK=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack37 = interfaceinvoke classLevelPath.<javax.ws.rs.Path: java.lang.String value()>(),248,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack37 = interfaceinvoke classLevelPath.<javax.ws.rs.Path: java.lang.String value()>(), 248)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack6 = new java.lang.StringBuilder,236,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, specialinvoke $stack6.<java.lang.StringBuilder: void <init>()>(), 236)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack22 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(),260,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack22 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(), 260)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/'),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/'), 262)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack22),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack22), 262)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,methodPath = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.String toString()>(),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack11 = virtualinvoke methodPath.<java.lang.String: int length()>(),265,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack11 = virtualinvoke methodPath.<java.lang.String: int length()>(), 265)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack12 = $stack11 - 1,265,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack12 = $stack11 - 1, 265)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack13 = virtualinvoke methodPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack12),265,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue),141,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>,operationPath := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2), 144)) => Node(<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>,$stack3 = staticinvoke <io.swagger.util.PathUtils: java.lang.String parsePath(java.lang.String,java.util.Map)>(operationPath, regexMap),132,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2), 144)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2),144,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, updatedMethodPath = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>($stack85, $u2), 144)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>($stack62, httpMethod, $stack67, tags, method, updatedMethodPath, operation),167,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>($stack62, httpMethod, $stack67, tags, method, updatedMethodPath, operation), 167))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack37 = interfaceinvoke classLevelPath.<javax.ws.rs.Path: java.lang.String value()>()",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+					"line": 248
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 248
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 236
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 260
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 265
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 265
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 265
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 141
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.lang.String parseOperationPath(java.lang.String,java.util.Map)>",
+	"line": 132
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 144
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 167
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls)",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+					"line": 115
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 115
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 167
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: void handleSubResource(java.lang.String[],java.lang.String,java.lang.String[],java.util.Map,java.lang.reflect.Method,java.lang.String,io.swagger.models.Operation)>($stack62, httpMethod, $stack67, tags, method, updatedMethodPath, operation)",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+					"line": 167
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>,$stack8 = new java.util.ArrayList,183,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls), 115)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls),115,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, filteredMethods = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>(cls), 115)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, l15 = interfaceinvoke filteredMethods.<java.util.List: java.util.Iterator iterator()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(),116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack34 = interfaceinvoke l15.<java.util.Iterator: java.lang.Object next()>(), 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,method = (java.lang.reflect.Method) $stack34,116,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, method = (java.lang.reflect.Method) $stack34, 116)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack36 = staticinvoke <org.springframework.core.'annotation'.AnnotationUtils: java.lang.'annotation'.Annotation findAnnotation(java.lang.reflect.Method,java.lang.Class)>(method, class 'Ljavax/ws/rs/Path;'),121,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack36 = staticinvoke <org.springframework.core.'annotation'.AnnotationUtils: java.lang.'annotation'.Annotation findAnnotation(java.lang.reflect.Method,java.lang.Class)>(method, class 'Ljavax/ws/rs/Path;'), 121)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$stack91 = (javax.ws.rs.Path) $stack36,121,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack91 = (javax.ws.rs.Path) $stack36, 121)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,methodPath = $stack91,121,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, methodPath = $stack91, 121)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,$r0 = (javax.ws.rs.Path) methodPath,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $r0 = (javax.ws.rs.Path) methodPath, -1)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,methodLevelPath := @parameter1: javax.ws.rs.Path,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,methodPath = interfaceinvoke methodLevelPath.<javax.ws.rs.Path: java.lang.String value()>(),251,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, methodPath = interfaceinvoke methodLevelPath.<javax.ws.rs.Path: java.lang.String value()>(), 251)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack28 = virtualinvoke methodPath.<java.lang.String: int length()>(),256,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack28 = virtualinvoke methodPath.<java.lang.String: int length()>(), 256)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack29 = $stack28 - 1,256,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack29 = $stack28 - 1, 256)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,methodPath = virtualinvoke methodPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack29),256,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, methodPath = virtualinvoke methodPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack29), 256)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack6 = new java.lang.StringBuilder,236,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, specialinvoke $stack6.<java.lang.StringBuilder: void <init>()>(), 236)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack32 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(),252,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack32 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(), 252)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack44 = virtualinvoke parentPath.<java.lang.String: boolean endsWith(java.lang.String)>('/'), 241)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) => Node(<java.lang.String: int length()>,$stack3 = lengthof $stack1,1519,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack3 = lengthof $stack1, 1519)) => Node(<java.lang.String: int length()>,$stack4 = $stack3 >> $i0,1519,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) SINK=>BASE: Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>,parentPathValue = null,139,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,parentPath := @parameter2: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<java.lang.String: java.lang.String substring(int,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, parentPath = virtualinvoke parentPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack47), 242)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,parentPath = virtualinvoke parentPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack47),242,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, parentPath = virtualinvoke parentPath.<java.lang.String: java.lang.String substring(int,int)>(0, $stack47), 242)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack6 = new java.lang.StringBuilder,236,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, specialinvoke $stack6.<java.lang.StringBuilder: void <init>()>(), 236)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack22 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(),260,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack22 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.String toString()>(), 260)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/'),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/'), 262)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,$stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack22),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack22), 262)) => Node(<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>,methodPath = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.String toString()>(),262,SourceNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, $stack85 = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>($stack102, $r0, parentPathValue), 141) => (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>, $stack44 = virtualinvoke parentPath.<java.lang.String: boolean endsWith(java.lang.String)>('/'), 241)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) => Node(<java.lang.String: int length()>,$stack3 = lengthof $stack1,1519,SinkNode, path: (<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>, tags = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>(parentTags, $stack99), 104) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Map updateTagsForApi(java.util.Map,io.swagger.annotations.Api)>, $stack7 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>(api), 282) => (<com.github.kongchen.swagger.docgen.reader.AbstractReader: java.util.Set extractTags(io.swagger.annotations.Api)>, tagString#5 = virtualinvoke $stack9.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('/', ''), 254) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack3 = lengthof $stack1, 1519))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "parentPathValue = null",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+					"line": 139
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 139
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String substring(int,int)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 242
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 236
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 260
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 262
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+					"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>",
+					"line": 183
+				},
+				"stackTrace": [{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.util.List getFilteredMethods(java.lang.Class)>",
+	"line": 183
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 115
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 116
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 121
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 121
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": 121
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Swagger read(java.lang.Class,java.lang.String,java.lang.String,boolean,java.lang.String[],java.lang.String[],java.util.Map,java.util.List)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": -1
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 251
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 256
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 256
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 256
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 236
+},{
+	"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+	"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: java.lang.String getPath(javax.ws.rs.Path,javax.ws.rs.Path,java.lang.String)>",
+	"line": 252
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack4 = $stack3 >> $i0",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: int length()>",
+					"line": 1519
+				}
+			}
+		]
+	}
+}
+
+]

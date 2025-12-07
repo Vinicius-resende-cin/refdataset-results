@@ -1,0 +1,731 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "HashMap.<java.util.HashMap: int size> - HashMap.<java.util.HashMap: int size>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "HashMap.<java.util.HashMap: int size> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.HashMap",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.movsim.simulator.Simulator",
+	"method": "initialize",
+	"line": 115
+},{
+	"class": "org.slf4j.impl.Log4jLoggerAdapter",
+	"method": "error",
+	"line": 517
+},{
+	"class": "org.slf4j.helpers.MessageFormatter",
+	"method": "format",
+	"line": 124
+},{
+	"class": "org.slf4j.helpers.MessageFormatter",
+	"method": "arrayFormat",
+	"line": 224
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "HashMap.<java.util.HashMap: int size> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.HashMap",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.movsim.simulator.Simulator",
+	"method": "initialize",
+	"line": 134
+},{
+	"class": "org.movsim.simulator.vehicles.VehicleGenerator",
+	"method": "<init>",
+	"line": 123
+},{
+	"class": "org.movsim.input.InputData",
+	"method": "createVehicleInputDataMap",
+	"line": 74
+}]
+			}
+		]
+	}
+}
+
+,
+
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.movsim.simulator.Simulator: org.movsim.input.InputData inputData> - <org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack20 = this.<org.movsim.simulator.Simulator: org.movsim.input.InputData inputData>",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "100"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "100"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.movsim.input.InputData",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.InputData",
+  "method": "<org.movsim.input.InputData: org.movsim.input.ProjectMetaData getProjectMetaData()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "100"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.input.InputData: org.movsim.input.ProjectMetaData projectMetaData>",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.InputData",
+  "method": "<org.movsim.input.InputData: org.movsim.input.ProjectMetaData getProjectMetaData()>",
+  "line": "91"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "100"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "projectMetaData = virtualinvoke $stack20.<org.movsim.input.InputData: org.movsim.input.ProjectMetaData getProjectMetaData()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "100"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "100"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.movsim.input.ProjectMetaData",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.ProjectMetaData",
+  "method": "<org.movsim.input.ProjectMetaData: java.lang.String getXodrPath()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "104"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.input.ProjectMetaData: java.lang.String xodrPath>",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.ProjectMetaData",
+  "method": "<org.movsim.input.ProjectMetaData: java.lang.String getXodrPath()>",
+  "line": "121"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "104"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "xodrPath = virtualinvoke projectMetaData.<org.movsim.input.ProjectMetaData: java.lang.String getXodrPath()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "104"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "104"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack22 = new java.lang.StringBuilder",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack23 = virtualinvoke $stack22.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(xodrPath)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack24 = virtualinvoke $stack23.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(xodrFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "xmlFileName = virtualinvoke $stack24.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack59.<org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>('failed to load ', xmlFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "115"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "115"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.movsim.input.ProjectMetaData: java.lang.String getXodrPath()> - <org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "xodrPath = virtualinvoke projectMetaData.<org.movsim.input.ProjectMetaData: java.lang.String getXodrPath()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "104"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "104"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack22 = new java.lang.StringBuilder",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack23 = virtualinvoke $stack22.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(xodrPath)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack24 = virtualinvoke $stack23.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(xodrFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "xmlFileName = virtualinvoke $stack24.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack59.<org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>('failed to load ', xmlFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "115"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "115"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.movsim.input.InputData: org.movsim.input.ProjectMetaData getProjectMetaData()> - <org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.input.InputData: org.movsim.input.ProjectMetaData projectMetaData>",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.InputData",
+  "method": "<org.movsim.input.InputData: org.movsim.input.ProjectMetaData getProjectMetaData()>",
+  "line": "91"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "100"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "projectMetaData = virtualinvoke $stack20.<org.movsim.input.InputData: org.movsim.input.ProjectMetaData getProjectMetaData()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "100"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "100"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.movsim.input.ProjectMetaData",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.ProjectMetaData",
+  "method": "<org.movsim.input.ProjectMetaData: java.lang.String getXodrPath()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "104"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.input.ProjectMetaData: java.lang.String xodrPath>",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.ProjectMetaData",
+  "method": "<org.movsim.input.ProjectMetaData: java.lang.String getXodrPath()>",
+  "line": "121"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "104"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "xodrPath = virtualinvoke projectMetaData.<org.movsim.input.ProjectMetaData: java.lang.String getXodrPath()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "104"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "104"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack22 = new java.lang.StringBuilder",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack23 = virtualinvoke $stack22.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(xodrPath)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack24 = virtualinvoke $stack23.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(xodrFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "xmlFileName = virtualinvoke $stack24.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack59.<org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>('failed to load ', xmlFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "115"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "115"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.movsim.input.ProjectMetaData: java.lang.String getXodrFilename()> - <org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "xodrFileName = virtualinvoke projectMetaData.<org.movsim.input.ProjectMetaData: java.lang.String getXodrFilename()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "103"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "103"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack24 = virtualinvoke $stack23.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(xodrFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "xmlFileName = virtualinvoke $stack24.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack59.<org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>('failed to load ', xmlFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "115"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "115"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.movsim.input.ProjectMetaData: java.lang.String getXodrFilename()> - <org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.input.ProjectMetaData: java.lang.String xodrFileName>",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.ProjectMetaData",
+  "method": "<org.movsim.input.ProjectMetaData: java.lang.String getXodrFilename()>",
+  "line": "114"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "103"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "xodrFileName = virtualinvoke projectMetaData.<org.movsim.input.ProjectMetaData: java.lang.String getXodrFilename()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "103"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "103"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack24 = virtualinvoke $stack23.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(xodrFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "xmlFileName = virtualinvoke $stack24.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack59.<org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>('failed to load ', xmlFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "115"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "115"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.movsim.input.ProjectMetaData: java.lang.String getXodrPath()> - <org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.input.ProjectMetaData: java.lang.String xodrPath>",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.ProjectMetaData",
+  "method": "<org.movsim.input.ProjectMetaData: java.lang.String getXodrPath()>",
+  "line": "121"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "104"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "xodrPath = virtualinvoke projectMetaData.<org.movsim.input.ProjectMetaData: java.lang.String getXodrPath()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "104"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "104"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack22 = new java.lang.StringBuilder",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack23 = virtualinvoke $stack22.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(xodrPath)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack24 = virtualinvoke $stack23.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(xodrFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "xmlFileName = virtualinvoke $stack24.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "111"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack59.<org.slf4j.Logger: void error(java.lang.String,java.lang.Object)>('failed to load ', xmlFileName)",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: void initialize()>",
+  "line": "115"
+},
+"stackTrace": [{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: void initialize()>",
+"line": "115"}]
+}]
+}
+}
+
+]

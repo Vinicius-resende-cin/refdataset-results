@@ -1,0 +1,839 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack15 = new java.lang.RuntimeException,98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.Throwable cause> = this,200,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.Throwable cause> = this, 200)) SINK=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack15 = new java.lang.RuntimeException,98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.Throwable cause> = this,200,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.Throwable cause> = this, 200))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack15 = new java.lang.RuntimeException",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 98
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 200
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack15 = new java.lang.RuntimeException",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 98
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 200
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.lang.Throwable cause> = this",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 200
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack14 = new java.lang.StringBuilder,94,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack14.<java.lang.StringBuilder: void <init>(java.lang.String)>('No constructor taking:\n'), 94)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(),98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message),67,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) SINK=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(),98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message),67,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>()",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 98
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": 67
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack14 = new java.lang.StringBuilder",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 94
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 94
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": 67
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message)",
+				"location": {
+					"file": "",
+					"class": "java.lang.Exception",
+					"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+					"line": 67
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack15 = new java.lang.RuntimeException,98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3,234,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3, 234)) SINK=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack15 = new java.lang.RuntimeException,98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3,234,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3, 234))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack15 = new java.lang.RuntimeException",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 98
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 234
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack15 = new java.lang.RuntimeException",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 98
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 234
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 234
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>,$stack19 = (java.lang.Object[]) $stack18,33,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, $stack19 = (java.lang.Object[]) $stack18, 33)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,args := @parameter1: java.lang.Object[],-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,parameterTypes#22 = args[ctor#21],95,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, parameterTypes#22 = args[ctor#21], 95)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack17 = virtualinvoke parameterTypes#22.<java.lang.Object: java.lang.Class getClass()>(),96,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack17 = virtualinvoke parameterTypes#22.<java.lang.Object: java.lang.Class getClass()>(), 96)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack18 = virtualinvoke $stack17.<java.lang.Class: java.lang.String getName()>(), 96)) => Node(<java.lang.Class: java.lang.String getName()>,name = this.<java.lang.Class: java.lang.String name>,949,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack18 = virtualinvoke $stack17.<java.lang.Class: java.lang.String getName()>(), 96) => (<java.lang.Class: java.lang.String getName()>, name = this.<java.lang.Class: java.lang.String name>, 949)) SINK=>BASE: Node(<org.qlrm.mapper.ResultMapper: java.lang.Object createInstance(java.lang.reflect.Constructor,java.lang.Object[])>,object = args[l7],14,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, $stack12 = virtualinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.Object createInstance(java.lang.reflect.Constructor,java.lang.Object[])>(ctor, obj), 36) => (<org.qlrm.mapper.ResultMapper: java.lang.Object createInstance(java.lang.reflect.Constructor,java.lang.Object[])>, object = args[l7], 14)) => Node(<org.qlrm.mapper.ResultMapper: java.lang.Object createInstance(java.lang.reflect.Constructor,java.lang.Object[])>,$stack19 = virtualinvoke object.<java.lang.Object: java.lang.Class getClass()>(),15,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, $stack12 = virtualinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.Object createInstance(java.lang.reflect.Constructor,java.lang.Object[])>(ctor, obj), 36) => (<org.qlrm.mapper.ResultMapper: java.lang.Object createInstance(java.lang.reflect.Constructor,java.lang.Object[])>, $stack19 = virtualinvoke object.<java.lang.Object: java.lang.Class getClass()>(), 15)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack18 = virtualinvoke $stack17.<java.lang.Class: java.lang.String getName()>(), 96)) => Node(<java.lang.Class: java.lang.String getName()>,name = this.<java.lang.Class: java.lang.String name>,949,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack18 = virtualinvoke $stack17.<java.lang.Class: java.lang.String getName()>(), 96) => (<java.lang.Class: java.lang.String getName()>, name = this.<java.lang.Class: java.lang.String name>, 949))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "object = args[l7]",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.ResultMapper",
+					"method": "<org.qlrm.mapper.ResultMapper: java.lang.Object createInstance(java.lang.reflect.Constructor,java.lang.Object[])>",
+					"line": 14
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.ResultMapper",
+	"method": "<org.qlrm.mapper.ResultMapper: java.lang.Object createInstance(java.lang.reflect.Constructor,java.lang.Object[])>",
+	"line": 14
+},{
+	"class": "org.qlrm.mapper.ResultMapper",
+	"method": "<org.qlrm.mapper.ResultMapper: java.lang.Object createInstance(java.lang.reflect.Constructor,java.lang.Object[])>",
+	"line": 15
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 949
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack19 = (java.lang.Object[]) $stack18",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>",
+					"line": 33
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>",
+	"line": 33
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": -1
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 95
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 96
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 949
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "name = this.<java.lang.Class: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<java.lang.Class: java.lang.String getName()>",
+					"line": 949
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack14 = new java.lang.StringBuilder,94,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack14.<java.lang.StringBuilder: void <init>(java.lang.String)>('No constructor taking:\n'), 94)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(),98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) SINK=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack14 = new java.lang.StringBuilder,94,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack14.<java.lang.StringBuilder: void <init>(java.lang.String)>('No constructor taking:\n'), 94)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(),98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.lang.StringBuilder",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 94
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 94
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": 63
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack14 = new java.lang.StringBuilder",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 94
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 94
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": 63
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message)",
+				"location": {
+					"file": "",
+					"class": "java.lang.RuntimeException",
+					"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+					"line": 63
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>,$stack19 = (java.lang.Object[]) $stack18,33,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, $stack19 = (java.lang.Object[]) $stack18, 33)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,args := @parameter1: java.lang.Object[],-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,parameterTypes#22 = args[ctor#21],95,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, parameterTypes#22 = args[ctor#21], 95)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack17 = virtualinvoke parameterTypes#22.<java.lang.Object: java.lang.Class getClass()>(),96,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack17 = virtualinvoke parameterTypes#22.<java.lang.Object: java.lang.Class getClass()>(), 96)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack18 = virtualinvoke $stack17.<java.lang.Class: java.lang.String getName()>(), 96)) => Node(<java.lang.Class: java.lang.String getName()>,$stack2 = virtualinvoke this.<java.lang.Class: java.lang.String initClassName()>(),950,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack18 = virtualinvoke $stack17.<java.lang.Class: java.lang.String getName()>(), 96)) SINK=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,parameterTypes#22 = args[ctor#21],95,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, parameterTypes#22 = args[ctor#21], 95)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack17 = virtualinvoke parameterTypes#22.<java.lang.Object: java.lang.Class getClass()>(),96,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack17 = virtualinvoke parameterTypes#22.<java.lang.Object: java.lang.Class getClass()>(), 96)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack18 = virtualinvoke $stack17.<java.lang.Class: java.lang.String getName()>(), 96)) => Node(<java.lang.Class: java.lang.String getName()>,$stack2 = virtualinvoke this.<java.lang.Class: java.lang.String initClassName()>(),950,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack18 = virtualinvoke $stack17.<java.lang.Class: java.lang.String getName()>(), 96))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "parameterTypes#22 = args[ctor#21]",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 95
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 95
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 96
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 950
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack19 = (java.lang.Object[]) $stack18",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>",
+					"line": 33
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>",
+	"line": 33
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": -1
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 95
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 96
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 950
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = virtualinvoke this.<java.lang.Class: java.lang.String initClassName()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<java.lang.Class: java.lang.String getName()>",
+					"line": 950
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack15 = new java.lang.RuntimeException,98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Object: void <init>()>(),272,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Object: void <init>()>(), 272)) SINK=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack15 = new java.lang.RuntimeException,98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Object: void <init>()>(),272,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Object: void <init>()>(), 272))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack15 = new java.lang.RuntimeException",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 98
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 272
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack15 = new java.lang.RuntimeException",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 98
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 272
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 272
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack15 = new java.lang.RuntimeException,98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2,213,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2, 213)) SINK=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack15 = new java.lang.RuntimeException,98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2,213,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2, 213))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack15 = new java.lang.RuntimeException",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 98
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 213
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack15 = new java.lang.RuntimeException",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 98
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 213
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 213
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack15 = new java.lang.RuntimeException,98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(),273,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 273)) SINK=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack15 = new java.lang.RuntimeException,98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(),273,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 273))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack15 = new java.lang.RuntimeException",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 98
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 273
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack15 = new java.lang.RuntimeException",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 98
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 273
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 273
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack14 = new java.lang.StringBuilder,94,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack14.<java.lang.StringBuilder: void <init>(java.lang.String)>('No constructor taking:\n'), 94)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(),98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.String detailMessage> = message,274,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.String detailMessage> = message, 274)) SINK=>BASE: Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack14 = new java.lang.StringBuilder,94,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack14.<java.lang.StringBuilder: void <init>(java.lang.String)>('No constructor taking:\n'), 94)) => Node(<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>,$stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(),98,SourceNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, $stack16 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.String toString()>(), 98)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98)) => Node(<java.lang.Exception: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67)) => Node(<java.lang.Throwable: void <init>(java.lang.String)>,this.<java.lang.Throwable: java.lang.String detailMessage> = message,274,SinkNode, path: (<org.qlrm.mapper.JpaResultMapper: java.util.List list(javax.persistence.Query,java.lang.Class)>, ctor = specialinvoke this.<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>(clazz, $stack19), 33) => (<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>, specialinvoke $stack15.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack16), 98) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63) => (<java.lang.Exception: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String)>(message), 67) => (<java.lang.Throwable: void <init>(java.lang.String)>, this.<java.lang.Throwable: java.lang.String detailMessage> = message, 274))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.lang.StringBuilder",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 94
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 94
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 274
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack14 = new java.lang.StringBuilder",
+				"location": {
+					"file": "",
+					"class": "org.qlrm.mapper.JpaResultMapper",
+					"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+					"line": 94
+				},
+				"stackTrace": [{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 94
+},{
+	"class": "org.qlrm.mapper.JpaResultMapper",
+	"method": "<org.qlrm.mapper.JpaResultMapper: java.lang.reflect.Constructor findConstructor(java.lang.Class,java.lang.Object[])>",
+	"line": 98
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Exception",
+	"method": "<java.lang.Exception: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+	"line": 274
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.lang.String detailMessage> = message",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.String)>",
+					"line": 274
+				}
+			}
+		]
+	}
+}
+
+]

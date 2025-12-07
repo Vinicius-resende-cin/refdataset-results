@@ -1,0 +1,64 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<cz.habarta.typescript.generator.parser.SourceType: java.lang.String usedInMember> - this.<cz.habarta.typescript.generator.parser.SourceType: java.lang.String usedInMember>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<cz.habarta.typescript.generator.parser.SourceType: java.lang.String usedInMember> = usedInMember",
+				"location": {
+					"file": "",
+					"class": "cz.habarta.typescript.generator.parser.SourceType",
+					"method": "<init>",
+					"line": 20
+				},
+				"stackTrace": [{
+	"class": "cz.habarta.typescript.generator.Input",
+	"method": "fromClassNamesAndJaxrsApplication",
+	"line": 43
+},{
+	"class": "cz.habarta.typescript.generator.Input",
+	"method": "fromClassNamePatterns",
+	"line": 89
+},{
+	"class": "cz.habarta.typescript.generator.Input",
+	"method": "fromClassNames",
+	"line": 100
+},{
+	"class": "cz.habarta.typescript.generator.parser.SourceType",
+	"method": "<init>",
+	"line": 20
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<cz.habarta.typescript.generator.parser.SourceType: java.lang.String usedInMember> = usedInMember",
+				"location": {
+					"file": "",
+					"class": "cz.habarta.typescript.generator.parser.SourceType",
+					"method": "<init>",
+					"line": 20
+				},
+				"stackTrace": [{
+	"class": "cz.habarta.typescript.generator.Input",
+	"method": "fromClassNamesAndJaxrsApplication",
+	"line": 46
+},{
+	"class": "cz.habarta.typescript.generator.Input",
+	"method": "fromClassNames",
+	"line": 100
+},{
+	"class": "cz.habarta.typescript.generator.parser.SourceType",
+	"method": "<init>",
+	"line": 20
+}]
+			}
+		]
+	}
+}
+
+]

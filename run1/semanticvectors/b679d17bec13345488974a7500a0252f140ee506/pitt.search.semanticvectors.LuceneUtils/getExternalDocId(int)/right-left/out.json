@@ -1,0 +1,39 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - unknown",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack15 := @caughtexception",
+"location": {
+  "file": "",
+  "class": "pitt.search.semanticvectors.LuceneUtils",
+  "method": "<pitt.search.semanticvectors.LuceneUtils: java.lang.String getExternalDocId(int)>",
+  "line": "191"
+},
+"stackTrace": [{
+"class": "pitt.search.semanticvectors.LuceneUtils",
+"method": "<pitt.search.semanticvectors.LuceneUtils: java.lang.String getExternalDocId(int)>",
+"line": "196"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "e = $stack15",
+"location": {
+  "file": "",
+  "class": "pitt.search.semanticvectors.LuceneUtils",
+  "method": "<pitt.search.semanticvectors.LuceneUtils: java.lang.String getExternalDocId(int)>",
+  "line": "196"
+},
+"stackTrace": [{
+"class": "pitt.search.semanticvectors.LuceneUtils",
+"method": "<pitt.search.semanticvectors.LuceneUtils: java.lang.String getExternalDocId(int)>",
+"line": "196"}]
+}]
+}
+}
+
+]

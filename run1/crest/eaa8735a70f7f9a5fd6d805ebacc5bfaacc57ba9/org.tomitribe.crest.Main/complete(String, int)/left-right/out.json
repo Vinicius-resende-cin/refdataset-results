@@ -1,0 +1,67 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>,s = (java.lang.String) $stack25,241,SourceNode, path: (<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>, s = (java.lang.String) $stack25, 241)) => Node(<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>,$stack29 = virtualinvoke $stack28.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(s),243,SinkNode, path: (<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>, $stack29 = virtualinvoke $stack28.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(s), 243)) => Node(<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>,$stack30 = virtualinvoke $stack29.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' '),243,SinkNode, path: (<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>, $stack30 = virtualinvoke $stack29.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' '), 243)) SINK=>BASE: Node(<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>,$stack7 = new java.util.ArrayList,221,SourceNode, path: (<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>, specialinvoke $stack7.<java.util.ArrayList: void <init>()>(), 221)) => Node(<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>,interfaceinvoke $stack7.<java.util.List: boolean add(java.lang.Object)>($stack31),243,SinkNode, path: (<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>, interfaceinvoke $stack7.<java.util.List: boolean add(java.lang.Object)>($stack31), 243))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.Main",
+					"method": "<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>",
+					"line": 221
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.Main",
+	"method": "<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>",
+	"line": 221
+},{
+	"class": "org.tomitribe.crest.Main",
+	"method": "<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>",
+	"line": 243
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "s = (java.lang.String) $stack25",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.Main",
+					"method": "<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>",
+					"line": 241
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.Main",
+	"method": "<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>",
+	"line": 241
+},{
+	"class": "org.tomitribe.crest.Main",
+	"method": "<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>",
+	"line": 243
+},{
+	"class": "org.tomitribe.crest.Main",
+	"method": "<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>",
+	"line": 243
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack30 = virtualinvoke $stack29.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' ')",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.Main",
+					"method": "<org.tomitribe.crest.Main: java.util.Collection complete(java.lang.String,int)>",
+					"line": 243
+				}
+			}
+		]
+	}
+}
+
+]

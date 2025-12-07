@@ -1,0 +1,39 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)> - <java.lang.String: int length()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "address = '0'",
+"location": {
+  "file": "",
+  "class": "fi.helsinki.cs.titokone.Compiler",
+  "method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+  "line": "889"
+},
+"stackTrace": [{
+"class": "fi.helsinki.cs.titokone.Compiler",
+"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+"line": "948"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack107 = virtualinvoke address.<java.lang.String: int length()>()",
+"location": {
+  "file": "",
+  "class": "fi.helsinki.cs.titokone.Compiler",
+  "method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+  "line": "1031"
+},
+"stackTrace": [{
+"class": "fi.helsinki.cs.titokone.Compiler",
+"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+"line": "1031"}]
+}]
+}
+}
+
+]

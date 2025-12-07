@@ -1,0 +1,317 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.fusesource.hawtjni.generator.model.JNIFieldAccessor: java.lang.String getter()> - <java.io.PrintStream: void print(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack155 = interfaceinvoke $stack191.<org.fusesource.hawtjni.generator.model.JNIFieldAccessor: java.lang.String getter()>()",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.StructsGenerator",
+  "method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+  "line": "523"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "523"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "str := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.JNIGenerator",
+  "method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "470"},{
+"class": "org.fusesource.hawtjni.generator.JNIGenerator",
+"method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+"line": "208"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack2.<java.io.PrintStream: void print(java.lang.String)>(str)",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.JNIGenerator",
+  "method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+  "line": "208"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "470"},{
+"class": "org.fusesource.hawtjni.generator.JNIGenerator",
+"method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+"line": "208"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.fusesource.hawtjni.generator.JNIGenerator: java.io.PrintStream output> - <java.io.PrintStream: void print(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<org.fusesource.hawtjni.generator.JNIGenerator: java.io.PrintStream output>",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.JNIGenerator",
+  "method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+  "line": "208"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "470"},{
+"class": "org.fusesource.hawtjni.generator.JNIGenerator",
+"method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+"line": "208"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack2.<java.io.PrintStream: void print(java.lang.String)>(str)",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.JNIGenerator",
+  "method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+  "line": "208"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "470"},{
+"class": "org.fusesource.hawtjni.generator.JNIGenerator",
+"method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+"line": "208"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.fusesource.hawtjni.generator.model.JNIField: org.fusesource.hawtjni.generator.model.JNIFieldAccessor getAccessor()> - <java.io.PrintStream: void print(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack191 = interfaceinvoke field.<org.fusesource.hawtjni.generator.model.JNIField: org.fusesource.hawtjni.generator.model.JNIFieldAccessor getAccessor()>()",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.StructsGenerator",
+  "method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+  "line": "491"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "491"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack94 = interfaceinvoke $stack191.<org.fusesource.hawtjni.generator.model.JNIFieldAccessor: java.lang.String getter()>()",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.StructsGenerator",
+  "method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+  "line": "571"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "571"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String[] split(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "517"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "517"},{
+"class": "java.lang.String",
+"method": "<java.lang.String: java.lang.String[] split(java.lang.String)>",
+"line": "3447"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = virtualinvoke $stack11.<java.util.regex.Pattern: java.lang.String[] splitWithDelimiters(java.lang.CharSequence,int)>(this, limit)",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>",
+  "line": "3357"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "517"},{
+"class": "java.lang.String",
+"method": "<java.lang.String: java.lang.String[] split(java.lang.String)>",
+"line": "3447"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke this.<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>(regex, 0, 0)",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String[] split(java.lang.String)>",
+  "line": "3447"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "517"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack95 = virtualinvoke $stack94.<java.lang.String: java.lang.String[] split(java.lang.String)>('\\(')",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.StructsGenerator",
+  "method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+  "line": "571"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "571"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "getterStart_2 = $stack95[0]",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.StructsGenerator",
+  "method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+  "line": "571"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "571"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack96 = new java.lang.StringBuilder",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.StructsGenerator",
+  "method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+  "line": "572"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "572"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack97 = virtualinvoke $stack96.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(getterStart_2)",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.StructsGenerator",
+  "method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+  "line": "572"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "572"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack98 = virtualinvoke $stack97.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('(')",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.StructsGenerator",
+  "method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+  "line": "572"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "572"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack99 = virtualinvoke $stack98.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.StructsGenerator",
+  "method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+  "line": "572"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "572"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "str := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.JNIGenerator",
+  "method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "470"},{
+"class": "org.fusesource.hawtjni.generator.JNIGenerator",
+"method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+"line": "208"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack2.<java.io.PrintStream: void print(java.lang.String)>(str)",
+"location": {
+  "file": "",
+  "class": "org.fusesource.hawtjni.generator.JNIGenerator",
+  "method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+  "line": "208"
+},
+"stackTrace": [{
+"class": "org.fusesource.hawtjni.generator.StructsGenerator",
+"method": "<org.fusesource.hawtjni.generator.StructsGenerator: void generateSetFields(org.fusesource.hawtjni.generator.model.JNIClass)>",
+"line": "470"},{
+"class": "org.fusesource.hawtjni.generator.JNIGenerator",
+"method": "<org.fusesource.hawtjni.generator.JNIGenerator: void output(java.lang.String)>",
+"line": "208"}]
+}]
+}
+}
+
+]

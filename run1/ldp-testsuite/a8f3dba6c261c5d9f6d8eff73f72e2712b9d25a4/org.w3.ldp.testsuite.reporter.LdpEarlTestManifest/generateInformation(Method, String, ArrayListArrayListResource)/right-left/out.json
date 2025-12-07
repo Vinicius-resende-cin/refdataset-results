@@ -1,0 +1,690 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)> - <com.hp.hpl.jena.rdf.model.Resource: com.hp.hpl.jena.rdf.model.Resource addProperty(com.hp.hpl.jena.rdf.model.Property,com.hp.hpl.jena.rdf.model.RDFNode)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack11 = virtualinvoke $stack10.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+  "method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+  "line": "98"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "165"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('http://www.w3c.org/ns/ldp/test#')",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack35 = virtualinvoke $stack34.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(testCaseName)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack186 = virtualinvoke $stack35.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack192 = interfaceinvoke $stack39.<com.hp.hpl.jena.rdf.model.Model: com.hp.hpl.jena.rdf.model.Resource createResource(java.lang.String)>($stack186)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "184"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "184"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack192.<com.hp.hpl.jena.rdf.model.Resource: com.hp.hpl.jena.rdf.model.Resource addProperty(com.hp.hpl.jena.rdf.model.Property,com.hp.hpl.jena.rdf.model.RDFNode)>($stack79, $stack82)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "260"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "260"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.String: java.lang.String substring(int,int)> - <com.hp.hpl.jena.rdf.model.Resource: com.hp.hpl.jena.rdf.model.Resource addProperty(com.hp.hpl.jena.rdf.model.Property,com.hp.hpl.jena.rdf.model.RDFNode)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "methodName = virtualinvoke methodName.<java.lang.String: java.lang.String substring(int,int)>(4, $stack12)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+  "method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+  "line": "96"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"},{
+"class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+"method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+"line": "96"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack10 = virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(methodName)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+  "method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+  "line": "98"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"},{
+"class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+"method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+"line": "98"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack11 = virtualinvoke $stack10.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+  "method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+  "line": "98"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "165"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('http://www.w3c.org/ns/ldp/test#')",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack35 = virtualinvoke $stack34.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(testCaseName)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack186 = virtualinvoke $stack35.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack192 = interfaceinvoke $stack39.<com.hp.hpl.jena.rdf.model.Model: com.hp.hpl.jena.rdf.model.Resource createResource(java.lang.String)>($stack186)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "184"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "184"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack192.<com.hp.hpl.jena.rdf.model.Resource: com.hp.hpl.jena.rdf.model.Resource addProperty(com.hp.hpl.jena.rdf.model.Property,com.hp.hpl.jena.rdf.model.RDFNode)>($stack79, $stack82)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "260"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "260"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)> - <com.hp.hpl.jena.rdf.model.Resource: com.hp.hpl.jena.rdf.model.Resource addProperty(com.hp.hpl.jena.rdf.model.Property,com.hp.hpl.jena.rdf.model.RDFNode)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "165"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('http://www.w3c.org/ns/ldp/test#')",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack35 = virtualinvoke $stack34.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(testCaseName)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack186 = virtualinvoke $stack35.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack192 = interfaceinvoke $stack39.<com.hp.hpl.jena.rdf.model.Model: com.hp.hpl.jena.rdf.model.Resource createResource(java.lang.String)>($stack186)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "184"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "184"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack192.<com.hp.hpl.jena.rdf.model.Resource: com.hp.hpl.jena.rdf.model.Resource addProperty(com.hp.hpl.jena.rdf.model.Property,com.hp.hpl.jena.rdf.model.RDFNode)>($stack79, $stack82)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "260"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "260"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.String: java.lang.String substring(int,int)> - <com.hp.hpl.jena.rdf.model.Resource: com.hp.hpl.jena.rdf.model.Resource addProperty(com.hp.hpl.jena.rdf.model.Property,com.hp.hpl.jena.rdf.model.RDFNode)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "className#3 = virtualinvoke className#3.<java.lang.String: java.lang.String substring(int,int)>(0, $stack17)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+  "method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+  "line": "93"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"},{
+"class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+"method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+"line": "93"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack8 = virtualinvoke $stack7.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(className#3)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+  "method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+  "line": "98"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"},{
+"class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+"method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+"line": "98"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('-')",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+  "method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+  "line": "98"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"},{
+"class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+"method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+"line": "98"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack10 = virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(methodName)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+  "method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+  "line": "98"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"},{
+"class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+"method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+"line": "98"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack11 = virtualinvoke $stack10.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+  "method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+  "line": "98"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "165"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "165"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('http://www.w3c.org/ns/ldp/test#')",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack35 = virtualinvoke $stack34.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(testCaseName)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack186 = virtualinvoke $stack35.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "181"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "181"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack192 = interfaceinvoke $stack39.<com.hp.hpl.jena.rdf.model.Model: com.hp.hpl.jena.rdf.model.Resource createResource(java.lang.String)>($stack186)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "184"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "184"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack192.<com.hp.hpl.jena.rdf.model.Resource: com.hp.hpl.jena.rdf.model.Resource addProperty(com.hp.hpl.jena.rdf.model.Property,com.hp.hpl.jena.rdf.model.RDFNode)>($stack79, $stack82)",
+"location": {
+  "file": "",
+  "class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+  "method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+  "line": "260"
+},
+"stackTrace": [{
+"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+"line": "260"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>,$stack24 = virtualinvoke method.<java.lang.reflect.Method: java.lang.String getName()>(),165,SourceNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, $stack24 = virtualinvoke method.<java.lang.reflect.Method: java.lang.String getName()>(), 165)) => Node(<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>,methodName := @parameter1: java.lang.String,-1,SimpleNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722)) => Node(<java.lang.String: int length()>,$stack2 = virtualinvoke this.<java.lang.String: byte coder()>(),1519,SinkNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: int length()>,$i0 = (int) $stack2,-1,SimpleNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722) => (<java.lang.String: int length()>, $i0 = (int) $stack2, -1)) => Node(<java.lang.String: int length()>,$stack4 = $stack3 >> $i0,1519,SinkNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722)) SINK=>BASE: Node(<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>,$stack4 = virtualinvoke method.<java.lang.reflect.Method: java.lang.Class getDeclaringClass()>(),10,SourceNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, $stack81 = staticinvoke <org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>(method), 261) => (<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>, $stack4 = virtualinvoke method.<java.lang.reflect.Method: java.lang.Class getDeclaringClass()>(), 10)) => Node(<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>,$stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.String getCanonicalName()>(),10,SourceNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, $stack81 = staticinvoke <org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>(method), 261) => (<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.String getCanonicalName()>(), 10)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, $stack81 = staticinvoke <org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>(method), 261) => (<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>, $stack6 = virtualinvoke $stack5.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('.', '/'), 10)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack4 = virtualinvoke method.<java.lang.reflect.Method: java.lang.Class getDeclaringClass()>()",
+				"location": {
+					"file": "",
+					"class": "org.w3.ldp.testsuite.reporter.ReportUtils",
+					"method": "<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>",
+					"line": 10
+				},
+				"stackTrace": [{
+	"class": "org.w3.ldp.testsuite.reporter.ReportUtils",
+	"method": "<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>",
+	"line": 10
+},{
+	"class": "org.w3.ldp.testsuite.reporter.ReportUtils",
+	"method": "<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>",
+	"line": 10
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack24 = virtualinvoke method.<java.lang.reflect.Method: java.lang.String getName()>()",
+				"location": {
+					"file": "",
+					"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+					"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+					"line": 165
+				},
+				"stackTrace": [{
+	"class": "org.w3.ldp.testsuite.reporter.LdpEarlTestManifest",
+	"method": "<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>",
+	"line": 165
+},{
+	"class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+	"method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack4 = $stack3 >> $i0",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: int length()>",
+					"line": 1519
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>,className#3 = virtualinvoke className.<java.lang.String: java.lang.String substring(int)>($stack4),90,SourceNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, className#3 = virtualinvoke className.<java.lang.String: java.lang.String substring(int)>($stack4), 90)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722)) => Node(<java.lang.String: int length()>,$stack2 = virtualinvoke this.<java.lang.String: byte coder()>(),1519,SinkNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: int length()>,$i0 = (int) $stack2,-1,SimpleNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722) => (<java.lang.String: int length()>, $i0 = (int) $stack2, -1)) => Node(<java.lang.String: int length()>,$stack4 = $stack3 >> $i0,1519,SinkNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722)) SINK=>BASE: Node(<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>,$stack4 = virtualinvoke method.<java.lang.reflect.Method: java.lang.Class getDeclaringClass()>(),10,SourceNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, $stack81 = staticinvoke <org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>(method), 261) => (<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>, $stack4 = virtualinvoke method.<java.lang.reflect.Method: java.lang.Class getDeclaringClass()>(), 10)) => Node(<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>,$stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.String getCanonicalName()>(),10,SourceNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, $stack81 = staticinvoke <org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>(method), 261) => (<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.String getCanonicalName()>(), 10)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, $stack81 = staticinvoke <org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>(method), 261) => (<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>, $stack6 = virtualinvoke $stack5.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('.', '/'), 10)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: com.hp.hpl.jena.rdf.model.Resource generateInformation(java.lang.reflect.Method,java.lang.String,java.util.ArrayList)>, testCaseName = virtualinvoke this.<org.w3.ldp.testsuite.reporter.LdpEarlTestManifest: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>(className, $stack24), 165) => (<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke className.<java.lang.String: int lastIndexOf(java.lang.String)>('.'), 90) => (<java.lang.String: int lastIndexOf(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: int length()>(), 2722) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack4 = virtualinvoke method.<java.lang.reflect.Method: java.lang.Class getDeclaringClass()>()",
+				"location": {
+					"file": "",
+					"class": "org.w3.ldp.testsuite.reporter.ReportUtils",
+					"method": "<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>",
+					"line": 10
+				},
+				"stackTrace": [{
+	"class": "org.w3.ldp.testsuite.reporter.ReportUtils",
+	"method": "<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>",
+	"line": 10
+},{
+	"class": "org.w3.ldp.testsuite.reporter.ReportUtils",
+	"method": "<org.w3.ldp.testsuite.reporter.ReportUtils: java.lang.String getJavadocLink(java.lang.reflect.Method)>",
+	"line": 10
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "className#3 = virtualinvoke className.<java.lang.String: java.lang.String substring(int)>($stack4)",
+				"location": {
+					"file": "",
+					"class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+					"method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+					"line": 90
+				},
+				"stackTrace": [{
+	"class": "org.w3.ldp.testsuite.reporter.AbstractEarlReporter",
+	"method": "<org.w3.ldp.testsuite.reporter.AbstractEarlReporter: java.lang.String createTestCaseName(java.lang.String,java.lang.String)>",
+	"line": 90
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack4 = $stack3 >> $i0",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: int length()>",
+					"line": 1519
+				}
+			}
+		]
+	}
+}
+
+]

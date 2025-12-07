@@ -1,0 +1,76 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer: void <init>(org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$1)> - <com.fasterxml.jackson.databind.JsonDeserializer: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = new org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer",
+"location": {
+  "file": "",
+  "class": "org.jongo.marshall.jackson.bson4jackson.BsonDeserializers",
+  "method": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers: void <init>()>",
+  "line": "52"
+},
+"stackTrace": [{
+"class": "org.jongo.marshall.jackson.bson4jackson.BsonDeserializers",
+"method": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers: void <init>()>",
+"line": "52"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer",
+"location": {
+  "file": "",
+  "class": "org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer",
+  "method": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer: void <init>(org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$1)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.jongo.marshall.jackson.bson4jackson.BsonDeserializers",
+"method": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers: void <init>()>",
+"line": "52"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer",
+"location": {
+  "file": "",
+  "class": "org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer",
+  "method": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.jongo.marshall.jackson.bson4jackson.BsonDeserializers",
+"method": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers: void <init>()>",
+"line": "52"},{
+"class": "org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer",
+"method": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer: void <init>(org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$1)>",
+"line": "180"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<com.fasterxml.jackson.databind.JsonDeserializer: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer",
+  "method": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer: void <init>()>",
+  "line": "180"
+},
+"stackTrace": [{
+"class": "org.jongo.marshall.jackson.bson4jackson.BsonDeserializers",
+"method": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers: void <init>()>",
+"line": "52"},{
+"class": "org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer",
+"method": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer: void <init>(org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$1)>",
+"line": "180"},{
+"class": "org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer",
+"method": "<org.jongo.marshall.jackson.bson4jackson.BsonDeserializers$Decimal128Deserializer: void <init>()>",
+"line": "180"}]
+}]
+}
+}
+
+]

@@ -1,0 +1,44 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<se.michaelthelin.spotify.SpotifyHttpManager: org.apache.hc.client5.http.io.HttpClientConnectionManager connectionManager> - this.<se.michaelthelin.spotify.SpotifyHttpManager: org.apache.hc.client5.http.io.HttpClientConnectionManager connectionManager>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<se.michaelthelin.spotify.SpotifyHttpManager: org.apache.hc.client5.http.io.HttpClientConnectionManager connectionManager> = $stack6",
+				"location": {
+					"file": "",
+					"class": "se.michaelthelin.spotify.SpotifyHttpManager",
+					"method": "<init>",
+					"line": 55
+				},
+				"stackTrace": [{
+	"class": "se.michaelthelin.spotify.SpotifyHttpManager",
+	"method": "<init>",
+	"line": 55
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<se.michaelthelin.spotify.SpotifyHttpManager: org.apache.hc.client5.http.io.HttpClientConnectionManager connectionManager> = $stack6",
+				"location": {
+					"file": "",
+					"class": "se.michaelthelin.spotify.SpotifyHttpManager",
+					"method": "<init>",
+					"line": 55
+				},
+				"stackTrace": [{
+	"class": "se.michaelthelin.spotify.SpotifyHttpManager",
+	"method": "<init>",
+	"line": 55
+}]
+			}
+		]
+	}
+}
+
+]

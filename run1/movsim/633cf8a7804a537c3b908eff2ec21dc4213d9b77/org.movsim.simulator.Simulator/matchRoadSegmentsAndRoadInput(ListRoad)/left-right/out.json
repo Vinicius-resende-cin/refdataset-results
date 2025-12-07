@@ -1,0 +1,76 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "String.<java.lang.String: boolean hashIsZero> - this.<java.lang.String: boolean hashIsZero>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "String.<java.lang.String: boolean hashIsZero> = null",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.movsim.simulator.Simulator",
+	"method": "matchRoadSegmentsAndRoadInput",
+	"line": 203
+},{
+	"class": "org.slf4j.impl.Log4jLoggerAdapter",
+	"method": "info",
+	"line": 323
+},{
+	"class": "org.slf4j.helpers.MessageFormatter",
+	"method": "format",
+	"line": 124
+},{
+	"class": "org.slf4j.helpers.MessageFormatter",
+	"method": "arrayFormat",
+	"line": 209
+},{
+	"class": "java.lang.StringBuffer",
+	"method": "toString",
+	"line": 739
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<java.lang.String: boolean hashIsZero> = 1",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "hashCode",
+					"line": 2372
+				},
+				"stackTrace": [{
+	"class": "org.movsim.simulator.Simulator",
+	"method": "matchRoadSegmentsAndRoadInput",
+	"line": 204
+},{
+	"class": "com.google.common.base.Preconditions",
+	"method": "checkNotNull",
+	"line": 208
+},{
+	"class": "java.lang.String",
+	"method": "valueOf",
+	"line": 4465
+},{
+	"class": "java.lang.Object",
+	"method": "toString",
+	"line": 257
+},{
+	"class": "java.lang.String",
+	"method": "hashCode",
+	"line": 2372
+}]
+			}
+		]
+	}
+}
+
+]

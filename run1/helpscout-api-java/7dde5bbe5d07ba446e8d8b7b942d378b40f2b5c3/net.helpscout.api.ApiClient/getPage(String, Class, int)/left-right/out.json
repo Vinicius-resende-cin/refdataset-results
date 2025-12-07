@@ -1,0 +1,44 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "a - a",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "a = (java.util.Map$Entry) $stack16",
+				"location": {
+					"file": "",
+					"class": "net.helpscout.api.ApiClient",
+					"method": "getPage",
+					"line": 369
+				},
+				"stackTrace": [{
+	"class": "net.helpscout.api.ApiClient",
+	"method": "getPage",
+	"line": 369
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "a = (java.util.Map$Entry) $stack16",
+				"location": {
+					"file": "",
+					"class": "net.helpscout.api.ApiClient",
+					"method": "getPage",
+					"line": 369
+				},
+				"stackTrace": [{
+	"class": "net.helpscout.api.ApiClient",
+	"method": "getPage",
+	"line": 369
+}]
+			}
+		]
+	}
+}
+
+]

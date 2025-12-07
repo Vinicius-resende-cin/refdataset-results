@@ -1,0 +1,2839 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.model.Location: double rotation> - <org.pmw.tinylog.Logger: void debug(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.model.Location: double rotation> = rotation",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "64"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+"line": "64"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.model.Location: double rotation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: double getRotation()>",
+  "line": "82"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2280"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location multiply(double,double,double,double)>",
+"line": "262"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke transform.<org.openpnp.model.Location: double getRotation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1042"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = neg $stack2",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1042"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack5 = virtualinvoke $stack4.<org.openpnp.model.Location: org.openpnp.model.Location rotateXy(double)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack4 = staticinvoke <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>(machineLocation, $stack3)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1078"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "textLocation = virtualinvoke $stack62.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>(partLocation, $stack61)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+  "line": "1320"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.openpnp.model.Location",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.openpnp.model.Location: double z>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack11 = $stack8 + $stack9",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "z := @parameter3: double",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.model.Location: double z> = z",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "63"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+"line": "63"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.model.Location: double z>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: double getZ()>",
+  "line": "78"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack222 = virtualinvoke bLocation.<org.openpnp.model.Location: double getZ()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack224 = staticinvoke <java.lang.Double: java.lang.Double valueOf(double)>($stack222)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack226 = virtualinvoke $stack225.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, $stack224, $stack223)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedPickLocation> = $stack226",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = x0.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedPickLocation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$400(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>",
+  "line": "1210"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack83 = staticinvoke <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$400(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>($stack77)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2298"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "runningPickLocation = $stack83",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2298"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack26 = virtualinvoke runningPickLocation.<org.openpnp.model.Location: double getRotation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack27 = $stack26 + $stack25",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack28 = staticinvoke <java.lang.Double: java.lang.Double valueOf(double)>($stack27)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "midPoint = virtualinvoke $stack29.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, null, $stack28)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(midPoint)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack35 = virtualinvoke $stack34.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "staticinvoke <org.pmw.tinylog.Logger: void debug(java.lang.String)>($stack35)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.model.Location: double rotation> - <org.pmw.tinylog.Logger: void debug(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack13 = this.<org.openpnp.model.Location: double rotation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+  "line": "355"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "355"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "rotation := @parameter4: double",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.model.Location: double rotation> = rotation",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "64"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+"line": "64"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.model.Location: double rotation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: double getRotation()>",
+  "line": "82"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2280"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location multiply(double,double,double,double)>",
+"line": "262"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke transform.<org.openpnp.model.Location: double getRotation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1042"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = neg $stack2",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1042"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack5 = virtualinvoke $stack4.<org.openpnp.model.Location: org.openpnp.model.Location rotateXy(double)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack4 = staticinvoke <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>(machineLocation, $stack3)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1078"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "textLocation = virtualinvoke $stack62.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>(partLocation, $stack61)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+  "line": "1320"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.openpnp.model.Location",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.openpnp.model.Location: double z>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack11 = $stack8 + $stack9",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "z := @parameter3: double",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.model.Location: double z> = z",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "63"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+"line": "63"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.model.Location: double z>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: double getZ()>",
+  "line": "78"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack222 = virtualinvoke bLocation.<org.openpnp.model.Location: double getZ()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack224 = staticinvoke <java.lang.Double: java.lang.Double valueOf(double)>($stack222)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack226 = virtualinvoke $stack225.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, $stack224, $stack223)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedPickLocation> = $stack226",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = x0.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedPickLocation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$400(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>",
+  "line": "1210"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack83 = staticinvoke <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$400(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>($stack77)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2298"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "runningPickLocation = $stack83",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2298"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack26 = virtualinvoke runningPickLocation.<org.openpnp.model.Location: double getRotation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack27 = $stack26 + $stack25",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack28 = staticinvoke <java.lang.Double: java.lang.Double valueOf(double)>($stack27)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "midPoint = virtualinvoke $stack29.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, null, $stack28)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(midPoint)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack35 = virtualinvoke $stack34.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "staticinvoke <org.pmw.tinylog.Logger: void debug(java.lang.String)>($stack35)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.Double: double doubleValue()> - <org.pmw.tinylog.Logger: void debug(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack13 = virtualinvoke rotation.<java.lang.Double: double doubleValue()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+  "line": "356"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "rotation := @parameter4: double",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.model.Location: double rotation> = rotation",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "64"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+"line": "64"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.model.Location: double rotation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: double getRotation()>",
+  "line": "82"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2280"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location multiply(double,double,double,double)>",
+"line": "262"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke transform.<org.openpnp.model.Location: double getRotation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1042"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = neg $stack2",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1042"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack5 = virtualinvoke $stack4.<org.openpnp.model.Location: org.openpnp.model.Location rotateXy(double)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack4 = staticinvoke <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>(machineLocation, $stack3)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1078"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "textLocation = virtualinvoke $stack62.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>(partLocation, $stack61)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+  "line": "1320"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.openpnp.model.Location",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.openpnp.model.Location: double z>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack11 = $stack8 + $stack9",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "z := @parameter3: double",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.model.Location: double z> = z",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "63"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+"line": "63"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.model.Location: double z>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: double getZ()>",
+  "line": "78"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack222 = virtualinvoke bLocation.<org.openpnp.model.Location: double getZ()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack224 = staticinvoke <java.lang.Double: java.lang.Double valueOf(double)>($stack222)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack226 = virtualinvoke $stack225.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, $stack224, $stack223)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedPickLocation> = $stack226",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = x0.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedPickLocation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$400(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>",
+  "line": "1210"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack83 = staticinvoke <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$400(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>($stack77)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2298"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "runningPickLocation = $stack83",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2298"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack26 = virtualinvoke runningPickLocation.<org.openpnp.model.Location: double getRotation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack27 = $stack26 + $stack25",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack28 = staticinvoke <java.lang.Double: java.lang.Double valueOf(double)>($stack27)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "midPoint = virtualinvoke $stack29.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, null, $stack28)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(midPoint)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack35 = virtualinvoke $stack34.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "staticinvoke <org.pmw.tinylog.Logger: void debug(java.lang.String)>($stack35)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location getLocation()> - <java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.machine.reference.ReferenceFeeder: org.openpnp.model.Location location>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.ReferenceFeeder",
+  "method": "<org.openpnp.machine.reference.ReferenceFeeder: org.openpnp.model.Location getLocation()>",
+  "line": "16"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2272"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack112 = virtualinvoke $stack110.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location getLocation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1574"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1574"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack114 = virtualinvoke $stack112.<org.openpnp.model.Location: org.openpnp.model.Location subtractWithRotation(org.openpnp.model.Location)>($stack111)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1575"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1575"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack115 = virtualinvoke $stack114.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, $stack113, null)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1575"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1575"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedVisionOffset> = $stack115",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1575"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1575"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack1 = x0.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedVisionOffset>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$700(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>",
+  "line": "1210"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2301"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack40 = staticinvoke <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$700(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>($stack77)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2303"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2303"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack41 = virtualinvoke $u2.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('new vision offset ')",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2303"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2303"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack42 = virtualinvoke $stack41.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>($stack40)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2303"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2303"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location getLocation()> - <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$700(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.machine.reference.ReferenceFeeder: org.openpnp.model.Location location>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.ReferenceFeeder",
+  "method": "<org.openpnp.machine.reference.ReferenceFeeder: org.openpnp.model.Location getLocation()>",
+  "line": "16"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2272"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack112 = virtualinvoke $stack110.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location getLocation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1574"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1574"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack114 = virtualinvoke $stack112.<org.openpnp.model.Location: org.openpnp.model.Location subtractWithRotation(org.openpnp.model.Location)>($stack111)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1575"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1575"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack115 = virtualinvoke $stack114.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, $stack113, null)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1575"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1575"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedVisionOffset> = $stack115",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1575"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1575"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack1 = x0.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedVisionOffset>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$700(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>",
+  "line": "1210"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2301"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.spi.Camera: org.openpnp.model.Location getLocation()> - <org.pmw.tinylog.Logger: void debug(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack8 = interfaceinvoke camera.<org.openpnp.spi.Camera: org.openpnp.model.Location getLocation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+  "line": "459"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.openpnp.model.Location",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack13 = this.<org.openpnp.model.Location: double rotation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+  "line": "355"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "355"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "rotation := @parameter4: double",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.model.Location: double rotation> = rotation",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "64"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+"line": "64"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.model.Location: double rotation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: double getRotation()>",
+  "line": "82"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2280"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location multiply(double,double,double,double)>",
+"line": "262"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke transform.<org.openpnp.model.Location: double getRotation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1042"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = neg $stack2",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1042"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack5 = virtualinvoke $stack4.<org.openpnp.model.Location: org.openpnp.model.Location rotateXy(double)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack4 = staticinvoke <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>(machineLocation, $stack3)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1078"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "textLocation = virtualinvoke $stack62.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>(partLocation, $stack61)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+  "line": "1320"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.openpnp.model.Location",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.openpnp.model.Location: double z>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack11 = $stack8 + $stack9",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "z := @parameter3: double",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.model.Location: double z> = z",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "63"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+"line": "63"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.model.Location: double z>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: double getZ()>",
+  "line": "78"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack222 = virtualinvoke bLocation.<org.openpnp.model.Location: double getZ()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack224 = staticinvoke <java.lang.Double: java.lang.Double valueOf(double)>($stack222)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack226 = virtualinvoke $stack225.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, $stack224, $stack223)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedPickLocation> = $stack226",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = x0.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedPickLocation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$400(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>",
+  "line": "1210"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack83 = staticinvoke <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$400(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>($stack77)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2298"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "runningPickLocation = $stack83",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2298"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack26 = virtualinvoke runningPickLocation.<org.openpnp.model.Location: double getRotation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack27 = $stack26 + $stack25",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack28 = staticinvoke <java.lang.Double: java.lang.Double valueOf(double)>($stack27)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "midPoint = virtualinvoke $stack29.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, null, $stack28)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(midPoint)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack35 = virtualinvoke $stack34.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "staticinvoke <org.pmw.tinylog.Logger: void debug(java.lang.String)>($stack35)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)> - <org.pmw.tinylog.Logger: void debug(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = new org.openpnp.model.Location",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+  "line": "352"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.openpnp.model.Location",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.model.Location: double rotation> = rotation",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "64"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+"line": "64"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.model.Location: double rotation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: double getRotation()>",
+  "line": "82"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2280"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location multiply(double,double,double,double)>",
+"line": "262"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke transform.<org.openpnp.model.Location: double getRotation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1042"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = neg $stack2",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1042"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack5 = virtualinvoke $stack4.<org.openpnp.model.Location: org.openpnp.model.Location rotateXy(double)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1042"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+"line": "1078"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack4 = staticinvoke <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location backwardTransform(org.openpnp.model.Location,org.openpnp.model.Location)>(machineLocation, $stack3)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>",
+  "line": "1078"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "textLocation = virtualinvoke $stack62.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: org.openpnp.model.Location transformMachineToFeederLocation(org.openpnp.model.Location,org.openpnp.model.Location)>(partLocation, $stack61)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+  "line": "1320"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1606"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: void drawPartNumbers(org.opencv.core.Mat,java.awt.Color)>",
+"line": "1320"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.openpnp.model.Location",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.openpnp.model.Location: double z>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack11 = $stack8 + $stack9",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "z := @parameter3: double",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.model.Location: double z> = z",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+  "line": "63"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2274"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void ensureCameraZ(org.openpnp.spi.Camera)>",
+"line": "459"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location deriveLengths(org.openpnp.model.Length,org.openpnp.model.Length,org.openpnp.model.Length,java.lang.Double)>",
+"line": "356"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: void <init>(org.openpnp.model.LengthUnit,double,double,double,double)>",
+"line": "63"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<org.openpnp.model.Location: double z>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.model.Location",
+  "method": "<org.openpnp.model.Location: double getZ()>",
+  "line": "78"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2279"},{
+"class": "org.openpnp.model.Location",
+"method": "<org.openpnp.model.Location: org.openpnp.model.Location add(org.openpnp.model.Location)>",
+"line": "222"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack222 = virtualinvoke bLocation.<org.openpnp.model.Location: double getZ()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack224 = staticinvoke <java.lang.Double: java.lang.Double valueOf(double)>($stack222)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack226 = virtualinvoke $stack225.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, $stack224, $stack223)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedPickLocation> = $stack226",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+  "line": "1565"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2295"},{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures invoke()>",
+"line": "1565"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = x0.<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location calibratedPickLocation>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$400(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>",
+  "line": "1210"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack83 = staticinvoke <org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures: org.openpnp.model.Location access$400(org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$FindFeatures)>($stack77)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2298"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "runningPickLocation = $stack83",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2298"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack26 = virtualinvoke runningPickLocation.<org.openpnp.model.Location: double getRotation()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack27 = $stack26 + $stack25",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack28 = staticinvoke <java.lang.Double: java.lang.Double valueOf(double)>($stack27)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "midPoint = virtualinvoke $stack29.<org.openpnp.model.Location: org.openpnp.model.Location derive(java.lang.Double,java.lang.Double,java.lang.Double,java.lang.Double)>(null, null, null, $stack28)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2281"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2281"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(midPoint)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack35 = virtualinvoke $stack34.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "staticinvoke <org.pmw.tinylog.Logger: void debug(java.lang.String)>($stack35)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+  "method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+  "line": "2282"
+},
+"stackTrace": [{
+"class": "org.openpnp.machine.reference.feeder.ReferencePushPullFeeder",
+"method": "<org.openpnp.machine.reference.feeder.ReferencePushPullFeeder: void performVisionOperations(org.openpnp.spi.Camera,org.openpnp.vision.pipeline.CvPipeline,boolean,boolean,boolean,org.openpnp.machine.reference.feeder.ReferencePushPullFeeder$OcrWrongPartAction,boolean,java.lang.StringBuilder)>",
+"line": "2282"}]
+}]
+}
+}
+
+]

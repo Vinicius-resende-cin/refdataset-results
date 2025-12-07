@@ -1,0 +1,131 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <org.hdiv.filter.ValidatorError: void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "requestState = $stack19[0]",
+"location": {
+  "file": "",
+  "class": "org.hdiv.filter.ValidatorHelperRequest",
+  "method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+  "line": "615"
+},
+"stackTrace": [{
+"class": "org.hdiv.filter.ValidatorHelperRequest",
+"method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+"line": "615"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $stack34.<org.hdiv.filter.ValidatorError: void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String)>($stack35, target, hdivParameter, requestState)",
+"location": {
+  "file": "",
+  "class": "org.hdiv.filter.ValidatorHelperRequest",
+  "method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+  "line": "644"
+},
+"stackTrace": [{
+"class": "org.hdiv.filter.ValidatorHelperRequest",
+"method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+"line": "644"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <org.hdiv.filter.ValidatorError: java.lang.String parameterValue>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "requestState = $stack19[0]",
+"location": {
+  "file": "",
+  "class": "org.hdiv.filter.ValidatorHelperRequest",
+  "method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+  "line": "615"
+},
+"stackTrace": [{
+"class": "org.hdiv.filter.ValidatorHelperRequest",
+"method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+"line": "615"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parameterValue := @parameter3: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.hdiv.filter.ValidatorError",
+  "method": "<org.hdiv.filter.ValidatorError: void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.hdiv.filter.ValidatorHelperRequest",
+"method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+"line": "628"},{
+"class": "org.hdiv.filter.ValidatorError",
+"method": "<org.hdiv.filter.ValidatorError: void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String)>",
+"line": "86"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.hdiv.filter.ValidatorError: java.lang.String parameterValue> = parameterValue",
+"location": {
+  "file": "",
+  "class": "org.hdiv.filter.ValidatorError",
+  "method": "<org.hdiv.filter.ValidatorError: void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String)>",
+  "line": "86"
+},
+"stackTrace": [{
+"class": "org.hdiv.filter.ValidatorHelperRequest",
+"method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+"line": "628"},{
+"class": "org.hdiv.filter.ValidatorError",
+"method": "<org.hdiv.filter.ValidatorError: void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String)>",
+"line": "86"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <org.hdiv.filter.ValidatorError: void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "requestState = $stack19[0]",
+"location": {
+  "file": "",
+  "class": "org.hdiv.filter.ValidatorHelperRequest",
+  "method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+  "line": "615"
+},
+"stackTrace": [{
+"class": "org.hdiv.filter.ValidatorHelperRequest",
+"method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+"line": "615"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $stack17.<org.hdiv.filter.ValidatorError: void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String)>('INVALID_HDIV_PARAMETER_VALUE', target, hdivParameter, requestState)",
+"location": {
+  "file": "",
+  "class": "org.hdiv.filter.ValidatorHelperRequest",
+  "method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+  "line": "628"
+},
+"stackTrace": [{
+"class": "org.hdiv.filter.ValidatorHelperRequest",
+"method": "<org.hdiv.filter.ValidatorHelperRequest: org.hdiv.filter.ValidatorHelperResult restoreState(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+"line": "628"}]
+}]
+}
+}
+
+]

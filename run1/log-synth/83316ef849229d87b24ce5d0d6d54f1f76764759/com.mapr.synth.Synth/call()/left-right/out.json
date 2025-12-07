@@ -1,0 +1,248 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> - <java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<clinit>",
+					"line": 3701
+				},
+				"stackTrace": [{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "call",
+	"line": 223
+},{
+	"class": "java.lang.Integer",
+	"method": "<clinit>",
+	"line": 95
+},{
+	"class": "java.lang.Class",
+	"method": "<clinit>",
+	"line": 3701
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<clinit>",
+					"line": 3701
+				},
+				"stackTrace": [{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "call",
+	"line": 223
+},{
+	"class": "java.lang.Integer",
+	"method": "<clinit>",
+	"line": 95
+},{
+	"class": "java.lang.Class",
+	"method": "<clinit>",
+	"line": 3701
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "writer#3 - writer#3",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "writer#3 = 0",
+				"location": {
+					"file": "",
+					"class": "com.mapr.synth.Synth$ReportingWorker",
+					"method": "generateFile",
+					"line": 281
+				},
+				"stackTrace": [{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "call",
+	"line": 223
+},{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "generateFile",
+	"line": 281
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "writer#3 = 0",
+				"location": {
+					"file": "",
+					"class": "com.mapr.synth.Synth$ReportingWorker",
+					"method": "generateFile",
+					"line": 281
+				},
+				"stackTrace": [{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "call",
+	"line": 223
+},{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "generateFile",
+	"line": 281
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "l8 - l8",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "l8 = $stack81",
+				"location": {
+					"file": "",
+					"class": "com.mapr.synth.Synth$ReportingWorker",
+					"method": "call",
+					"line": 223
+				},
+				"stackTrace": [{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "call",
+	"line": 223
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "l8 = $stack81",
+				"location": {
+					"file": "",
+					"class": "com.mapr.synth.Synth$ReportingWorker",
+					"method": "call",
+					"line": 223
+				},
+				"stackTrace": [{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "call",
+	"line": 223
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "PrintWriter.<java.io.PrintWriter: java.io.Writer out> - PrintWriter.<java.io.PrintWriter: java.io.Writer out>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "PrintWriter.<java.io.PrintWriter: java.io.Writer out> = null",
+				"location": {
+					"file": "",
+					"class": "java.io.PrintWriter",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "call",
+	"line": 247
+},{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "generateFile",
+	"line": 275
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "PrintWriter.<java.io.PrintWriter: java.io.Writer out> = null",
+				"location": {
+					"file": "",
+					"class": "java.io.PrintWriter",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "call",
+	"line": 247
+},{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "generateFile",
+	"line": 275
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<java.lang.Throwable: java.util.List suppressedExceptions> - this.<java.lang.Throwable: java.util.List suppressedExceptions>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack8",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "addSuppressed",
+					"line": 1104
+				},
+				"stackTrace": [{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "call",
+	"line": 223
+},{
+	"class": "java.lang.Throwable",
+	"method": "addSuppressed",
+	"line": 1104
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack8",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "addSuppressed",
+					"line": 1104
+				},
+				"stackTrace": [{
+	"class": "com.mapr.synth.Synth$ReportingWorker",
+	"method": "call",
+	"line": 223
+},{
+	"class": "java.lang.Throwable",
+	"method": "addSuppressed",
+	"line": 1104
+}]
+			}
+		]
+	}
+}
+
+]

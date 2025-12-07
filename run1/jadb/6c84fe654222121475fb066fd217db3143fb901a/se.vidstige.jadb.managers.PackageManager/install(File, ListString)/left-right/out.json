@@ -1,0 +1,1327 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>,$stack10 = new se.vidstige.jadb.AdbFilterInputStream,81,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>,s = virtualinvoke $stack4.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('rm', $stack3),47,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>($stack7), 60) => (<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>, s = virtualinvoke $stack4.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('rm', $stack3), 47)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,input := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,in := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,$stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer),17,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, $stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer), 17)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,input := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,in := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,$stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer),17,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, $stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer), 17)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,len = $stack4,17,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, len = $stack4, 17))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 17
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 17
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new se.vidstige.jadb.AdbFilterInputStream",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.JadbDevice",
+					"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+					"line": 81
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.JadbDevice",
+	"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+	"line": 81
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>",
+	"line": 47
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 17
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.Stream",
+					"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+					"line": 17
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>,transport = interfaceinvoke $stack2.<se.vidstige.jadb.ITransportFactory: se.vidstige.jadb.Transport createTransport()>(),49,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, transport = specialinvoke this.<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>(), 152)) => Node(<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>,transport = specialinvoke this.<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>(),78,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58) => (<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>, transport = specialinvoke this.<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>(), 78)) => Node(<se.vidstige.jadb.JadbDevice: void send(se.vidstige.jadb.Transport,java.lang.String)>,transport := @parameter0: se.vidstige.jadb.Transport,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, transport = specialinvoke this.<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>(), 152) => (<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>, specialinvoke this.<se.vidstige.jadb.JadbDevice: void send(se.vidstige.jadb.Transport,java.lang.String)>(transport, $stack8), 50)) => Node(<se.vidstige.jadb.Transport: void verifyResponse()>,this := @this: se.vidstige.jadb.Transport,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, transport = specialinvoke this.<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>(), 152) => (<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>, specialinvoke this.<se.vidstige.jadb.JadbDevice: void send(se.vidstige.jadb.Transport,java.lang.String)>(transport, $stack8), 50) => (<se.vidstige.jadb.JadbDevice: void send(se.vidstige.jadb.Transport,java.lang.String)>, virtualinvoke transport.<se.vidstige.jadb.Transport: void verifyResponse()>(), 184)) => Node(<se.vidstige.jadb.Transport: java.lang.String readString()>,this := @this: se.vidstige.jadb.Transport,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, sync = virtualinvoke transport.<se.vidstige.jadb.Transport: se.vidstige.jadb.SyncTransport startSync()>(), 153) => (<se.vidstige.jadb.Transport: se.vidstige.jadb.SyncTransport startSync()>, virtualinvoke this.<se.vidstige.jadb.Transport: void verifyResponse()>(), 63) => (<se.vidstige.jadb.Transport: void verifyResponse()>, error = virtualinvoke this.<se.vidstige.jadb.Transport: java.lang.String readString()>(), 38)) => Node(<se.vidstige.jadb.Transport: java.lang.String readString()>,encodedLength = virtualinvoke this.<se.vidstige.jadb.Transport: java.lang.String readString(int)>(4),22,SourceNode, path: (<se.vidstige.jadb.Transport: java.lang.String readString()>, encodedLength = virtualinvoke this.<se.vidstige.jadb.Transport: java.lang.String readString(int)>(4), 22)) => Node(<se.vidstige.jadb.Transport: java.lang.String readString()>,length = staticinvoke <java.lang.Integer: int parseInt(java.lang.String,int)>(encodedLength, 16),23,SourceNode, path: (<se.vidstige.jadb.Transport: java.lang.String readString()>, length = staticinvoke <java.lang.Integer: int parseInt(java.lang.String,int)>(encodedLength, 16), 23)) => Node(<se.vidstige.jadb.Transport: java.lang.String readString(int)>,length := @parameter0: int,-1,SimpleNode, path: (<se.vidstige.jadb.Transport: java.lang.String readString(int)>, responseBuffer = newarray (byte)[length], 45)) => Node(<se.vidstige.jadb.Transport: java.lang.String readString(int)>,responseBuffer = newarray (byte)[length],45,SourceNode, path: (<se.vidstige.jadb.Transport: java.lang.String readString(int)>, responseBuffer = newarray (byte)[length], 45)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,bytes := @parameter0: byte[],-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, virtualinvoke sync.<se.vidstige.jadb.SyncTransport: void verifyStatus()>(), 159) => (<se.vidstige.jadb.SyncTransport: void verifyStatus()>, status = virtualinvoke this.<se.vidstige.jadb.SyncTransport: java.lang.String readString(int)>(4), 37) => (<se.vidstige.jadb.SyncTransport: java.lang.String readString(int)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>(buffer, $stack5), 55)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,bytes := @parameter1: byte[],-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,bytes = staticinvoke <java.util.Arrays: byte[] copyOfRange(byte[],int,int)>(bytes, offset, $stack37),675,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, bytes = staticinvoke <java.util.Arrays: byte[] copyOfRange(byte[],int,int)>(bytes, offset, $stack37), 675)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack36 = staticinvoke <java.lang.String: int decodeWithDecoder(java.nio.charset.CharsetDecoder,char[],byte[],int,int)>(dp#25, dst#32, bytes, offset, length),681,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack36 = staticinvoke <java.lang.String: int decodeWithDecoder(java.nio.charset.CharsetDecoder,char[],byte[],int,int)>(dp#25, dst#32, bytes, offset, length), 681)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack23 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>(dst#32, 0, $stack36),695,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack23 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>(dst#32, 0, $stack36), 695)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,$stack4 = new java.lang.String,25,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result),61,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result), 61)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result),61,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result), 61))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 61
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "transport = interfaceinvoke $stack2.<se.vidstige.jadb.ITransportFactory: se.vidstige.jadb.Transport createTransport()>()",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.JadbDevice",
+					"method": "<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>",
+					"line": 49
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.JadbDevice",
+	"method": "<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>",
+	"line": 49
+},{
+	"class": "se.vidstige.jadb.JadbDevice",
+	"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+	"line": 78
+},{
+	"class": "se.vidstige.jadb.JadbDevice",
+	"method": "<se.vidstige.jadb.JadbDevice: void send(se.vidstige.jadb.Transport,java.lang.String)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: void verifyResponse()>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString()>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString()>",
+	"line": 22
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString()>",
+	"line": 23
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString(int)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString(int)>",
+	"line": 45
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 675
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 681
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 695
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": 25
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 61
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 61
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>,$stack10 = new se.vidstige.jadb.AdbFilterInputStream,81,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result),61,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result), 61)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result),61,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result), 61))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 61
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new se.vidstige.jadb.AdbFilterInputStream",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.JadbDevice",
+					"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+					"line": 81
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.JadbDevice",
+	"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+	"line": 81
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 61
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 61
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>,58,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,input := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,in := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,$stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer),17,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, $stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer), 17)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,input := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,in := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,$stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer),17,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, $stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer), 17)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,len = $stack4,17,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, len = $stack4, 17))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 17
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 17
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 58
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 17
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.Stream",
+					"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+					"line": 17
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.Transport: java.lang.String readString(int)>,$stack7 = <java.nio.charset.StandardCharsets: java.nio.charset.Charset UTF_8>,47,SourceNode, path: (<se.vidstige.jadb.Transport: java.lang.String readString(int)>, specialinvoke $stack6.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>(responseBuffer, $stack7), 47)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,charset := @parameter1: java.nio.charset.Charset,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, virtualinvoke sync.<se.vidstige.jadb.SyncTransport: void verifyStatus()>(), 159) => (<se.vidstige.jadb.SyncTransport: void verifyStatus()>, status = virtualinvoke this.<se.vidstige.jadb.SyncTransport: java.lang.String readString(int)>(4), 37) => (<se.vidstige.jadb.SyncTransport: java.lang.String readString(int)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>(buffer, $stack5), 55)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset),1425,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset), 1425)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack5 = (java.nio.charset.Charset) $stack3,1425,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack5 = (java.nio.charset.Charset) $stack3, 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,charset := @parameter0: java.nio.charset.Charset,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(),626,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(), 626)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack15 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(),669,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack15 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(), 669)) => Node(<java.lang.String: int scale(int,float)>,expansionFactor := @parameter1: float,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650)) => Node(<java.lang.String: int scale(int,float)>,$stack2 = (double) expansionFactor,853,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650) => (<java.lang.String: int scale(int,float)>, $stack2 = (double) expansionFactor, 853)) => Node(<java.lang.String: int scale(int,float)>,$stack4 = $stack3 * $stack2,853,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650) => (<java.lang.String: int scale(int,float)>, $stack4 = $stack3 * $stack2, 853)) => Node(<java.lang.String: int scale(int,float)>,$stack5 = (int) $stack4,853,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,sl = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack15),669,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, sl = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack15), 669)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,dst#32 = newarray (char)[sl],672,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, dst#32 = newarray (char)[sl], 672)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,b2#47 = staticinvoke <java.lang.StringUTF16: byte[] compress(char[],int,int)>(dst#32, 0, $stack36),687,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, b2#47 = staticinvoke <java.lang.StringUTF16: byte[] compress(char[],int,int)>(dst#32, 0, $stack36), 687)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,$stack4 = new java.lang.String,25,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack7 = <java.nio.charset.StandardCharsets: java.nio.charset.Charset UTF_8>",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.Transport",
+					"method": "<se.vidstige.jadb.Transport: java.lang.String readString(int)>",
+					"line": 47
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString(int)>",
+	"line": 47
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+	"line": 1425
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+	"line": 1425
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 626
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 669
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int scale(int,float)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int scale(int,float)>",
+	"line": 853
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int scale(int,float)>",
+	"line": 853
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int scale(int,float)>",
+	"line": 853
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 669
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 672
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 687
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": 25
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 59
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.Transport: java.lang.String readString(int)>,$stack7 = <java.nio.charset.StandardCharsets: java.nio.charset.Charset UTF_8>,47,SourceNode, path: (<se.vidstige.jadb.Transport: java.lang.String readString(int)>, specialinvoke $stack6.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>(responseBuffer, $stack7), 47)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,charset := @parameter1: java.nio.charset.Charset,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, virtualinvoke sync.<se.vidstige.jadb.SyncTransport: void verifyStatus()>(), 159) => (<se.vidstige.jadb.SyncTransport: void verifyStatus()>, status = virtualinvoke this.<se.vidstige.jadb.SyncTransport: java.lang.String readString(int)>(4), 37) => (<se.vidstige.jadb.SyncTransport: java.lang.String readString(int)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>(buffer, $stack5), 55)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset),1425,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset), 1425)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack5 = (java.nio.charset.Charset) $stack3,1425,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack5 = (java.nio.charset.Charset) $stack3, 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,charset := @parameter0: java.nio.charset.Charset,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(),626,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(), 626)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack15 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(),669,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack15 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(), 669)) => Node(<java.lang.String: int scale(int,float)>,expansionFactor := @parameter1: float,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650)) => Node(<java.lang.String: int scale(int,float)>,$stack2 = (double) expansionFactor,853,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650) => (<java.lang.String: int scale(int,float)>, $stack2 = (double) expansionFactor, 853)) => Node(<java.lang.String: int scale(int,float)>,$stack4 = $stack3 * $stack2,853,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650) => (<java.lang.String: int scale(int,float)>, $stack4 = $stack3 * $stack2, 853)) => Node(<java.lang.String: int scale(int,float)>,$stack5 = (int) $stack4,853,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,sl = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack15),669,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, sl = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack15), 669)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,dst#32 = newarray (char)[sl],672,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, dst#32 = newarray (char)[sl], 672)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,b2#47 = staticinvoke <java.lang.StringUTF16: byte[] compress(char[],int,int)>(dst#32, 0, $stack36),687,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, b2#47 = staticinvoke <java.lang.StringUTF16: byte[] compress(char[],int,int)>(dst#32, 0, $stack36), 687)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,$stack4 = new java.lang.String,25,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result),61,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result), 61)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result),61,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result), 61))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 61
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack7 = <java.nio.charset.StandardCharsets: java.nio.charset.Charset UTF_8>",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.Transport",
+					"method": "<se.vidstige.jadb.Transport: java.lang.String readString(int)>",
+					"line": 47
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString(int)>",
+	"line": 47
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+	"line": 1425
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+	"line": 1425
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 626
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 669
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int scale(int,float)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int scale(int,float)>",
+	"line": 853
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int scale(int,float)>",
+	"line": 853
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int scale(int,float)>",
+	"line": 853
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 669
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 672
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 687
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": 25
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 61
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 61
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>,58,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 58
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 59
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>,$stack10 = new se.vidstige.jadb.AdbFilterInputStream,81,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>,s = virtualinvoke $stack4.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('rm', $stack3),47,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>($stack7), 60) => (<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>, s = virtualinvoke $stack4.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('rm', $stack3), 47)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,input := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,in := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,$stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer),17,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, $stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer), 17)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,virtualinvoke out.<java.io.OutputStream: void write(byte[],int,int)>(buffer, 0, $stack4),18,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, virtualinvoke out.<java.io.OutputStream: void write(byte[],int,int)>(buffer, 0, $stack4), 18)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,input := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,in := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,$stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer),17,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, $stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer), 17)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,virtualinvoke out.<java.io.OutputStream: void write(byte[],int,int)>(buffer, 0, $stack4),18,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, virtualinvoke out.<java.io.OutputStream: void write(byte[],int,int)>(buffer, 0, $stack4), 18))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 17
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 18
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new se.vidstige.jadb.AdbFilterInputStream",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.JadbDevice",
+					"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+					"line": 81
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.JadbDevice",
+	"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+	"line": 81
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>",
+	"line": 47
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 17
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 18
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke out.<java.io.OutputStream: void write(byte[],int,int)>(buffer, 0, $stack4)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.Stream",
+					"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+					"line": 18
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>,58,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,input := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,in := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,$stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer),17,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, $stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer), 17)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,virtualinvoke out.<java.io.OutputStream: void write(byte[],int,int)>(buffer, 0, $stack4),18,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, virtualinvoke out.<java.io.OutputStream: void write(byte[],int,int)>(buffer, 0, $stack4), 18)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,input := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,in := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,$stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer),17,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, $stack4 = virtualinvoke in.<java.io.InputStream: int read(byte[])>(buffer), 17)) => Node(<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>,virtualinvoke out.<java.io.OutputStream: void write(byte[],int,int)>(buffer, 0, $stack4),18,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24) => (<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>, virtualinvoke out.<java.io.OutputStream: void write(byte[],int,int)>(buffer, 0, $stack4), 18))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 17
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 18
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 58
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 17
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+	"line": 18
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke out.<java.io.OutputStream: void write(byte[],int,int)>(buffer, 0, $stack4)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.Stream",
+					"method": "<se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>",
+					"line": 18
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>,58,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result),61,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result), 61)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result),61,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result), 61))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 61
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack20 = this.<se.vidstige.jadb.managers.PackageManager: se.vidstige.jadb.JadbDevice device>",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 58
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 61
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void verifyOperation(java.lang.String,java.lang.String,java.lang.String)>('install', $stack24, result)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 61
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>,$stack10 = new se.vidstige.jadb.AdbFilterInputStream,81,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new se.vidstige.jadb.AdbFilterInputStream",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.JadbDevice",
+					"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+					"line": 81
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.JadbDevice",
+	"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+	"line": 81
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 59
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>,transport = interfaceinvoke $stack2.<se.vidstige.jadb.ITransportFactory: se.vidstige.jadb.Transport createTransport()>(),49,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, transport = specialinvoke this.<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>(), 152)) => Node(<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>,transport = specialinvoke this.<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>(),78,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58) => (<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>, transport = specialinvoke this.<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>(), 78)) => Node(<se.vidstige.jadb.JadbDevice: void send(se.vidstige.jadb.Transport,java.lang.String)>,transport := @parameter0: se.vidstige.jadb.Transport,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, transport = specialinvoke this.<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>(), 152) => (<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>, specialinvoke this.<se.vidstige.jadb.JadbDevice: void send(se.vidstige.jadb.Transport,java.lang.String)>(transport, $stack8), 50)) => Node(<se.vidstige.jadb.Transport: void verifyResponse()>,this := @this: se.vidstige.jadb.Transport,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, transport = specialinvoke this.<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>(), 152) => (<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>, specialinvoke this.<se.vidstige.jadb.JadbDevice: void send(se.vidstige.jadb.Transport,java.lang.String)>(transport, $stack8), 50) => (<se.vidstige.jadb.JadbDevice: void send(se.vidstige.jadb.Transport,java.lang.String)>, virtualinvoke transport.<se.vidstige.jadb.Transport: void verifyResponse()>(), 184)) => Node(<se.vidstige.jadb.Transport: java.lang.String readString()>,this := @this: se.vidstige.jadb.Transport,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, sync = virtualinvoke transport.<se.vidstige.jadb.Transport: se.vidstige.jadb.SyncTransport startSync()>(), 153) => (<se.vidstige.jadb.Transport: se.vidstige.jadb.SyncTransport startSync()>, virtualinvoke this.<se.vidstige.jadb.Transport: void verifyResponse()>(), 63) => (<se.vidstige.jadb.Transport: void verifyResponse()>, error = virtualinvoke this.<se.vidstige.jadb.Transport: java.lang.String readString()>(), 38)) => Node(<se.vidstige.jadb.Transport: java.lang.String readString()>,encodedLength = virtualinvoke this.<se.vidstige.jadb.Transport: java.lang.String readString(int)>(4),22,SourceNode, path: (<se.vidstige.jadb.Transport: java.lang.String readString()>, encodedLength = virtualinvoke this.<se.vidstige.jadb.Transport: java.lang.String readString(int)>(4), 22)) => Node(<se.vidstige.jadb.Transport: java.lang.String readString()>,length = staticinvoke <java.lang.Integer: int parseInt(java.lang.String,int)>(encodedLength, 16),23,SourceNode, path: (<se.vidstige.jadb.Transport: java.lang.String readString()>, length = staticinvoke <java.lang.Integer: int parseInt(java.lang.String,int)>(encodedLength, 16), 23)) => Node(<se.vidstige.jadb.Transport: java.lang.String readString(int)>,length := @parameter0: int,-1,SimpleNode, path: (<se.vidstige.jadb.Transport: java.lang.String readString(int)>, responseBuffer = newarray (byte)[length], 45)) => Node(<se.vidstige.jadb.Transport: java.lang.String readString(int)>,responseBuffer = newarray (byte)[length],45,SourceNode, path: (<se.vidstige.jadb.Transport: java.lang.String readString(int)>, responseBuffer = newarray (byte)[length], 45)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,bytes := @parameter0: byte[],-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, virtualinvoke $stack13.<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>(apkFile, $stack7), 53) => (<se.vidstige.jadb.JadbDevice: void push(java.io.File,se.vidstige.jadb.RemoteFile)>, virtualinvoke this.<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>($stack8, $stack9, 436, remote), 164) => (<se.vidstige.jadb.JadbDevice: void push(java.io.InputStream,long,int,se.vidstige.jadb.RemoteFile)>, virtualinvoke sync.<se.vidstige.jadb.SyncTransport: void verifyStatus()>(), 159) => (<se.vidstige.jadb.SyncTransport: void verifyStatus()>, status = virtualinvoke this.<se.vidstige.jadb.SyncTransport: java.lang.String readString(int)>(4), 37) => (<se.vidstige.jadb.SyncTransport: java.lang.String readString(int)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>(buffer, $stack5), 55)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,bytes := @parameter1: byte[],-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,bytes = staticinvoke <java.util.Arrays: byte[] copyOfRange(byte[],int,int)>(bytes, offset, $stack37),675,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, bytes = staticinvoke <java.util.Arrays: byte[] copyOfRange(byte[],int,int)>(bytes, offset, $stack37), 675)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack36 = staticinvoke <java.lang.String: int decodeWithDecoder(java.nio.charset.CharsetDecoder,char[],byte[],int,int)>(dp#25, dst#32, bytes, offset, length),681,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack36 = staticinvoke <java.lang.String: int decodeWithDecoder(java.nio.charset.CharsetDecoder,char[],byte[],int,int)>(dp#25, dst#32, bytes, offset, length), 681)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack23 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>(dst#32, 0, $stack36),695,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, specialinvoke $stack4.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, charset), 25) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack23 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>(dst#32, 0, $stack36), 695)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,$stack4 = new java.lang.String,25,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23),59,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "transport = interfaceinvoke $stack2.<se.vidstige.jadb.ITransportFactory: se.vidstige.jadb.Transport createTransport()>()",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.JadbDevice",
+					"method": "<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>",
+					"line": 49
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.JadbDevice",
+	"method": "<se.vidstige.jadb.JadbDevice: se.vidstige.jadb.Transport getTransport()>",
+	"line": 49
+},{
+	"class": "se.vidstige.jadb.JadbDevice",
+	"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+	"line": 78
+},{
+	"class": "se.vidstige.jadb.JadbDevice",
+	"method": "<se.vidstige.jadb.JadbDevice: void send(se.vidstige.jadb.Transport,java.lang.String)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: void verifyResponse()>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString()>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString()>",
+	"line": 22
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString()>",
+	"line": 23
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString(int)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Transport",
+	"method": "<se.vidstige.jadb.Transport: java.lang.String readString(int)>",
+	"line": 45
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 675
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 681
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+	"line": 695
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": 25
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 59
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 59
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>,$stack10 = new se.vidstige.jadb.AdbFilterInputStream,81,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>,s = virtualinvoke $stack4.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('rm', $stack3),47,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke this.<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>($stack7), 60) => (<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>, s = virtualinvoke $stack4.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('rm', $stack3), 47)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,input := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3),24,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24)) SINK=>BASE: Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack14 = new java.util.ArrayList,54,SourceNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, specialinvoke $stack14.<java.util.ArrayList: void <init>()>(), 54)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack21 = interfaceinvoke $stack14.<java.util.List: java.lang.Object[] toArray(java.lang.Object[])>($stack19), 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,$stack22 = (java.lang.String[]) $stack21,58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, $stack22 = (java.lang.String[]) $stack21, 58)) => Node(<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>,s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22),58,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, s = virtualinvoke $stack20.<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>('pm', $stack22), 58)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,input := @parameter0: java.io.InputStream,-1,SimpleNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59)) => Node(<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>,staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3),24,SinkNode, path: (<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>, result = staticinvoke <se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>(s, $stack23), 59) => (<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>, staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3), 24))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack14 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.managers.PackageManager",
+					"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 54
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void install(java.io.File,java.util.List)>",
+	"line": 58
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": 24
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new se.vidstige.jadb.AdbFilterInputStream",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.JadbDevice",
+					"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+					"line": 81
+				},
+				"stackTrace": [{
+	"class": "se.vidstige.jadb.JadbDevice",
+	"method": "<se.vidstige.jadb.JadbDevice: java.io.InputStream executeShell(java.lang.String,java.lang.String[])>",
+	"line": 81
+},{
+	"class": "se.vidstige.jadb.managers.PackageManager",
+	"method": "<se.vidstige.jadb.managers.PackageManager: void remove(se.vidstige.jadb.RemoteFile)>",
+	"line": 47
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": -1
+},{
+	"class": "se.vidstige.jadb.Stream",
+	"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+	"line": 24
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "staticinvoke <se.vidstige.jadb.Stream: void copy(java.io.InputStream,java.io.OutputStream)>(input, $stack3)",
+				"location": {
+					"file": "",
+					"class": "se.vidstige.jadb.Stream",
+					"method": "<se.vidstige.jadb.Stream: java.lang.String readAll(java.io.InputStream,java.nio.charset.Charset)>",
+					"line": 24
+				}
+			}
+		]
+	}
+}
+
+]

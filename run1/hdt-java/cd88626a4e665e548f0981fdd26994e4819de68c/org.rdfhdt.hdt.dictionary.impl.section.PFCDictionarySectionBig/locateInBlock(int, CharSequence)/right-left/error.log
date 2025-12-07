@@ -1,0 +1,71 @@
+SLF4J: No SLF4J providers were found.
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+SLF4J: Class path contains SLF4J bindings targeting slf4j-api versions 1.7.x or earlier.
+SLF4J: Ignoring binding found at [jar:file:/mnt/d/Arquivos/Documentos/IC/repos/InView/GithubApp/ssm/dependencies/soot-analysis-0.2.1-SNAPSHOT-jar-with-dependencies.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See https://www.slf4j.org/codes.html#ignoredBindings for an explanation.
+java.lang.RuntimeException: no active FastHierarchy present for scene
+	at soot.Scene.getFastHierarchy(Scene.java:1354)
+	at soot.jimple.spark.builder.ContextInsensitiveBuilder.handleClass(ContextInsensitiveBuilder.java:131)
+	at soot.jimple.spark.builder.ContextInsensitiveBuilder.build(ContextInsensitiveBuilder.java:103)
+	at soot.jimple.spark.SparkTransformer.internalTransform(SparkTransformer.java:101)
+	at soot.SceneTransformer.transform(SceneTransformer.java:36)
+	at soot.Transform.apply(Transform.java:105)
+	at soot.RadioScenePack.internalApply(RadioScenePack.java:64)
+	at soot.jimple.toolkits.callgraph.CallGraphPack.internalApply(CallGraphPack.java:61)
+	at soot.Pack.apply(Pack.java:118)
+	at br.unb.cic.analysis.SootWrapper.lambda$applyPackages$0(SootWrapper.java:108)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at br.unb.cic.analysis.SootWrapper.applyPackages(SootWrapper.java:107)
+	at br.unb.cic.analysis.Main.runOverrideAssignmentAnalysis(Main.java:369)
+	at br.unb.cic.analysis.Main.runAnalysis(Main.java:252)
+	at br.unb.cic.analysis.Main.main(Main.java:80)
+SLF4J: No SLF4J providers were found.
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+SLF4J: Class path contains SLF4J bindings targeting slf4j-api versions 1.7.x or earlier.
+SLF4J: Ignoring binding found at [jar:file:/mnt/d/Arquivos/Documentos/IC/repos/InView/GithubApp/ssm/dependencies/soot-analysis-0.2.1-SNAPSHOT-jar-with-dependencies.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See https://www.slf4j.org/codes.html#ignoredBindings for an explanation.
+java.lang.RuntimeException: no active FastHierarchy present for scene
+	at soot.Scene.getFastHierarchy(Scene.java:1354)
+	at soot.jimple.spark.builder.ContextInsensitiveBuilder.handleClass(ContextInsensitiveBuilder.java:131)
+	at soot.jimple.spark.builder.ContextInsensitiveBuilder.build(ContextInsensitiveBuilder.java:103)
+	at soot.jimple.spark.SparkTransformer.internalTransform(SparkTransformer.java:101)
+	at soot.SceneTransformer.transform(SceneTransformer.java:36)
+	at soot.Transform.apply(Transform.java:105)
+	at soot.RadioScenePack.internalApply(RadioScenePack.java:64)
+	at soot.jimple.toolkits.callgraph.CallGraphPack.internalApply(CallGraphPack.java:61)
+	at soot.Pack.apply(Pack.java:118)
+	at br.ufpe.cin.soot.analysis.jimple.JDFP.$anonfun$buildSparseValueFlowGraph$1(JDFP.scala:39)
+	at br.ufpe.cin.soot.analysis.jimple.JDFP.$anonfun$buildSparseValueFlowGraph$1$adapted(JDFP.scala:39)
+	at scala.collection.immutable.List.foreach(List.scala:392)
+	at br.ufpe.cin.soot.analysis.jimple.JDFP.buildSparseValueFlowGraph(JDFP.scala:39)
+	at br.ufpe.cin.soot.analysis.jimple.JDFP.buildDFP(JDFP.scala:27)
+	at br.unb.cic.analysis.Main.runDFPAnalysis(Main.java:456)
+	at br.unb.cic.analysis.Main.runAnalysis(Main.java:261)
+	at br.unb.cic.analysis.Main.main(Main.java:80)
+SLF4J: No SLF4J providers were found.
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+SLF4J: Class path contains SLF4J bindings targeting slf4j-api versions 1.7.x or earlier.
+SLF4J: Ignoring binding found at [jar:file:/mnt/d/Arquivos/Documentos/IC/repos/InView/GithubApp/ssm/dependencies/soot-analysis-0.2.1-SNAPSHOT-jar-with-dependencies.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See https://www.slf4j.org/codes.html#ignoredBindings for an explanation.
+java.lang.RuntimeException: no active FastHierarchy present for scene
+	at soot.Scene.getFastHierarchy(Scene.java:1354)
+	at soot.jimple.spark.builder.ContextInsensitiveBuilder.handleClass(ContextInsensitiveBuilder.java:131)
+	at soot.jimple.spark.builder.ContextInsensitiveBuilder.build(ContextInsensitiveBuilder.java:103)
+	at soot.jimple.spark.SparkTransformer.internalTransform(SparkTransformer.java:101)
+	at soot.SceneTransformer.transform(SceneTransformer.java:36)
+	at soot.Transform.apply(Transform.java:105)
+	at soot.RadioScenePack.internalApply(RadioScenePack.java:64)
+	at soot.jimple.toolkits.callgraph.CallGraphPack.internalApply(CallGraphPack.java:61)
+	at soot.Pack.apply(Pack.java:118)
+	at br.ufpe.cin.soot.analysis.jimple.JDFP.$anonfun$buildSparseValueFlowGraph$1(JDFP.scala:39)
+	at br.ufpe.cin.soot.analysis.jimple.JDFP.$anonfun$buildSparseValueFlowGraph$1$adapted(JDFP.scala:39)
+	at scala.collection.immutable.List.foreach(List.scala:392)
+	at br.ufpe.cin.soot.analysis.jimple.JDFP.buildSparseValueFlowGraph(JDFP.scala:39)
+	at br.ufpe.cin.soot.analysis.jimple.JDFP.buildDFP(JDFP.scala:27)
+	at br.unb.cic.analysis.svfa.confluence.DFPConfluenceAnalysis.execute(DFPConfluenceAnalysis.java:145)
+	at br.unb.cic.analysis.Main.runDFPConfluenceAnalysis(Main.java:553)
+	at br.unb.cic.analysis.Main.runAnalysis(Main.java:243)
+	at br.unb.cic.analysis.Main.main(Main.java:80)

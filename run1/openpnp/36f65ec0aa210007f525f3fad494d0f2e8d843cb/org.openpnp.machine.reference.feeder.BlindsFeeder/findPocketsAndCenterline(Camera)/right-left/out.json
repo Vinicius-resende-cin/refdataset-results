@@ -1,0 +1,52 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> - ArrayList.<java.util.ArrayList: java.lang.Object[] elementData>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.ArrayList",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.machine.reference.feeder.BlindsFeeder",
+	"method": "findPocketsAndCenterline",
+	"line": 1006
+},{
+	"class": "java.lang.Throwable",
+	"method": "addSuppressed",
+	"line": 1104
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.ArrayList",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.machine.reference.feeder.BlindsFeeder",
+	"method": "findPocketsAndCenterline",
+	"line": 999
+},{
+	"class": "java.lang.Throwable",
+	"method": "addSuppressed",
+	"line": 1104
+}]
+			}
+		]
+	}
+}
+
+]

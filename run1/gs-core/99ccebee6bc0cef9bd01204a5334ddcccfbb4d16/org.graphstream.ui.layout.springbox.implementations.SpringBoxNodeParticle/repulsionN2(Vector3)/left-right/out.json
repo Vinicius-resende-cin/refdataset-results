@@ -1,0 +1,44 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "factor - factor",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "factor = $stack42",
+				"location": {
+					"file": "",
+					"class": "org.graphstream.ui.layout.springbox.implementations.SpringBoxNodeParticle",
+					"method": "repulsionN2",
+					"line": 108
+				},
+				"stackTrace": [{
+	"class": "org.graphstream.ui.layout.springbox.implementations.SpringBoxNodeParticle",
+	"method": "repulsionN2",
+	"line": 108
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "factor = $stack42",
+				"location": {
+					"file": "",
+					"class": "org.graphstream.ui.layout.springbox.implementations.SpringBoxNodeParticle",
+					"method": "repulsionN2",
+					"line": 108
+				},
+				"stackTrace": [{
+	"class": "org.graphstream.ui.layout.springbox.implementations.SpringBoxNodeParticle",
+	"method": "repulsionN2",
+	"line": 108
+}]
+			}
+		]
+	}
+}
+
+]

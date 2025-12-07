@@ -1,0 +1,1842 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties> - <java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+  "line": "99"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "121"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+"line": "99"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "userClazzName = virtualinvoke $stack2.<java.util.Properties: java.lang.String getProperty(java.lang.String)>('json.provider')",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "name := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack7 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('User service class could not be accessed ')",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "202"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "202"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack8 = virtualinvoke $stack7.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(name)",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "202"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "202"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties> - <java.util.Properties: java.lang.String getProperty(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+  "line": "99"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "121"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+"line": "99"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "userClazzName = virtualinvoke $stack2.<java.util.Properties: java.lang.String getProperty(java.lang.String)>('json.provider')",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties> - <java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+  "line": "99"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "121"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+"line": "99"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "userClazzName = virtualinvoke $stack2.<java.util.Properties: java.lang.String getProperty(java.lang.String)>('json.provider')",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "name := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack13 = virtualinvoke $stack12.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('User service class could be instantiated ')",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "200"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "200"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties> - <com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+  "line": "99"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "121"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+"line": "99"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "userClazzName = virtualinvoke $stack2.<java.util.Properties: java.lang.String getProperty(java.lang.String)>('json.provider')",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "name := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "className := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "className := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+"line": "414"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = staticinvoke <java.lang.Class: java.lang.Class forName0(java.lang.String,boolean,java.lang.ClassLoader,java.lang.Class)>(className, 1, $stack4, caller)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>",
+  "line": "423"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+"line": "414"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>(className, caller)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+  "line": "414"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "clazz = staticinvoke <java.lang.Class: java.lang.Class forName(java.lang.String)>(name)",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "194"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Class",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack7 = virtualinvoke this.<java.lang.Class: java.lang.reflect.Constructor getConstructor0(java.lang.Class[],int)>(empty, 1)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "707"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "arg := @parameter0: java.lang.reflect.Constructor",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = interfaceinvoke $stack2.<jdk.internal.access.JavaLangReflectAccess: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>(arg)",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>",
+  "line": "288"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "c = virtualinvoke $stack8.<jdk.internal.reflect.ReflectionFactory: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>($stack7)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "707"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "tmpConstructor = c",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "718"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "718"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "ctor := @parameter0: java.lang.reflect.Constructor",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "727"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack5 = interfaceinvoke $stack4.<jdk.internal.access.JavaLangReflectAccess: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>(ctor, args, caller)",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>",
+  "line": "304"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "727"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack6 = virtualinvoke $stack5.<jdk.internal.reflect.ReflectionFactory: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>(tmpConstructor, null, $stack11)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "727"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack3 = virtualinvoke clazz.<java.lang.Class: java.lang.Object newInstance()>()",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "195"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties> - unknown",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+  "line": "99"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "121"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+"line": "99"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "userClazzName = virtualinvoke $stack2.<java.util.Properties: java.lang.String getProperty(java.lang.String)>('json.provider')",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "name := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "className := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "className := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+"line": "414"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = staticinvoke <java.lang.Class: java.lang.Class forName0(java.lang.String,boolean,java.lang.ClassLoader,java.lang.Class)>(className, 1, $stack4, caller)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>",
+  "line": "423"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+"line": "414"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>(className, caller)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+  "line": "414"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "clazz = staticinvoke <java.lang.Class: java.lang.Class forName(java.lang.String)>(name)",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "194"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Class",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack7 = virtualinvoke this.<java.lang.Class: java.lang.reflect.Constructor getConstructor0(java.lang.Class[],int)>(empty, 1)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "707"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "arg := @parameter0: java.lang.reflect.Constructor",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = interfaceinvoke $stack2.<jdk.internal.access.JavaLangReflectAccess: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>(arg)",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>",
+  "line": "288"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "c = virtualinvoke $stack8.<jdk.internal.reflect.ReflectionFactory: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>($stack7)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "707"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "tmpConstructor = c",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "718"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "718"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "ctor := @parameter0: java.lang.reflect.Constructor",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "727"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack5 = interfaceinvoke $stack4.<jdk.internal.access.JavaLangReflectAccess: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>(ctor, args, caller)",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>",
+  "line": "304"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "727"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack6 = virtualinvoke $stack5.<jdk.internal.reflect.ReflectionFactory: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>(tmpConstructor, null, $stack11)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "727"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack3 = virtualinvoke clazz.<java.lang.Class: java.lang.Object newInstance()>()",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "195"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack3 = virtualinvoke this.<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>(userClazzName)",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "147"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "147"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack4 = (com.khs.sherpa.json.service.GsonJsonProvider) $stack3",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "147"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack76 = virtualinvoke $stack10.<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>()",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.servlet.SherpaServlet",
+  "method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+  "line": "125"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "jsonProvider = $stack76",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.servlet.SherpaServlet",
+  "method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+  "line": "125"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties> - <java.lang.Class: java.lang.Class forName(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+  "line": "99"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "121"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+"line": "99"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "userClazzName = virtualinvoke $stack2.<java.util.Properties: java.lang.String getProperty(java.lang.String)>('json.provider')",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "name := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "className := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "className := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+"line": "414"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = staticinvoke <java.lang.Class: java.lang.Class forName0(java.lang.String,boolean,java.lang.ClassLoader,java.lang.Class)>(className, 1, $stack4, caller)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>",
+  "line": "423"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+"line": "414"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>(className, caller)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+  "line": "414"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "clazz = staticinvoke <java.lang.Class: java.lang.Class forName(java.lang.String)>(name)",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "194"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties> - <java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+  "line": "99"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "121"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+"line": "99"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "userClazzName = virtualinvoke $stack2.<java.util.Properties: java.lang.String getProperty(java.lang.String)>('json.provider')",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "name := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack20 = virtualinvoke $stack19.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(name)",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "198"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "198"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties> - <com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+  "line": "99"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "121"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: boolean jsonpSupport()>",
+"line": "99"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack2 = this.<com.khs.sherpa.util.SettingsLoader: java.util.Properties properties>",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "userClazzName = virtualinvoke $stack2.<java.util.Properties: java.lang.String getProperty(java.lang.String)>('json.provider')",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "143"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "143"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "name := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "className := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "className := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+"line": "414"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = staticinvoke <java.lang.Class: java.lang.Class forName0(java.lang.String,boolean,java.lang.ClassLoader,java.lang.Class)>(className, 1, $stack4, caller)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>",
+  "line": "423"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+"line": "414"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <java.lang.Class: java.lang.Class forName(java.lang.String,java.lang.Class)>(className, caller)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Class forName(java.lang.String)>",
+  "line": "414"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "clazz = staticinvoke <java.lang.Class: java.lang.Class forName(java.lang.String)>(name)",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "194"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "194"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Class",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack7 = virtualinvoke this.<java.lang.Class: java.lang.reflect.Constructor getConstructor0(java.lang.Class[],int)>(empty, 1)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "707"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "arg := @parameter0: java.lang.reflect.Constructor",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = interfaceinvoke $stack2.<jdk.internal.access.JavaLangReflectAccess: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>(arg)",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>",
+  "line": "288"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "c = virtualinvoke $stack8.<jdk.internal.reflect.ReflectionFactory: java.lang.reflect.Constructor copyConstructor(java.lang.reflect.Constructor)>($stack7)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "707"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "707"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "tmpConstructor = c",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "718"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "718"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "ctor := @parameter0: java.lang.reflect.Constructor",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "727"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack5 = interfaceinvoke $stack4.<jdk.internal.access.JavaLangReflectAccess: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>(ctor, args, caller)",
+"location": {
+  "file": "",
+  "class": "jdk.internal.reflect.ReflectionFactory",
+  "method": "<jdk.internal.reflect.ReflectionFactory: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>",
+  "line": "304"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"},{
+"class": "java.lang.Class",
+"method": "<java.lang.Class: java.lang.Object newInstance()>",
+"line": "727"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack6 = virtualinvoke $stack5.<jdk.internal.reflect.ReflectionFactory: java.lang.Object newInstance(java.lang.reflect.Constructor,java.lang.Object[],java.lang.Class)>(tmpConstructor, null, $stack11)",
+"location": {
+  "file": "",
+  "class": "java.lang.Class",
+  "method": "<java.lang.Class: java.lang.Object newInstance()>",
+  "line": "727"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+"line": "195"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack3 = virtualinvoke clazz.<java.lang.Class: java.lang.Object newInstance()>()",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>",
+  "line": "195"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "108"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.UserService userService()>",
+"line": "170"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack3 = virtualinvoke this.<com.khs.sherpa.util.SettingsLoader: java.lang.Object createInstance(java.lang.String)>(userClazzName)",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "147"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"},{
+"class": "com.khs.sherpa.util.SettingsLoader",
+"method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+"line": "147"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack4 = (com.khs.sherpa.json.service.GsonJsonProvider) $stack3",
+"location": {
+  "file": "",
+  "class": "com.khs.sherpa.util.SettingsLoader",
+  "method": "<com.khs.sherpa.util.SettingsLoader: com.khs.sherpa.json.service.JsonProvider jsonProvider()>",
+  "line": "147"
+},
+"stackTrace": [{
+"class": "com.khs.sherpa.servlet.SherpaServlet",
+"method": "<com.khs.sherpa.servlet.SherpaServlet: void init()>",
+"line": "125"}]
+}]
+}
+}
+
+]

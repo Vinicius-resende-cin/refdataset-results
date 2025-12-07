@@ -1,0 +1,76 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> - <java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<clinit>",
+					"line": 3701
+				},
+				"stackTrace": [{
+	"class": "com.felees.hbnpojogen.Config",
+	"method": "fillBasicEntries",
+	"line": 640
+},{
+	"class": "com.felees.hbnpojogen.State",
+	"method": "getInstance",
+	"line": 466
+},{
+	"class": "com.felees.hbnpojogen.State",
+	"method": "<init>",
+	"line": 146
+},{
+	"class": "java.lang.Integer",
+	"method": "<clinit>",
+	"line": 95
+},{
+	"class": "java.lang.Class",
+	"method": "<clinit>",
+	"line": 3701
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<clinit>",
+					"line": 3701
+				},
+				"stackTrace": [{
+	"class": "com.felees.hbnpojogen.Config",
+	"method": "fillBasicEntries",
+	"line": 670
+},{
+	"class": "com.felees.hbnpojogen.State",
+	"method": "getInstance",
+	"line": 466
+},{
+	"class": "com.felees.hbnpojogen.State",
+	"method": "<init>",
+	"line": 146
+},{
+	"class": "java.lang.Integer",
+	"method": "<clinit>",
+	"line": 95
+},{
+	"class": "java.lang.Class",
+	"method": "<clinit>",
+	"line": 3701
+}]
+			}
+		]
+	}
+}
+
+]

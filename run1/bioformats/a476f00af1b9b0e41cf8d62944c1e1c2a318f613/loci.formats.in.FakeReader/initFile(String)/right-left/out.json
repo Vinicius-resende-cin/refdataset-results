@@ -1,0 +1,219 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<loci.formats.in.FakeReader: void initFile(java.lang.String)>,$stack428 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getKey()>(),623,SourceNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, $stack428 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getKey()>(), 623)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, specialinvoke this.<loci.formats.FormatReader: void initFile(java.lang.String)>(id), 543) => (<loci.formats.FormatReader: void initFile(java.lang.String)>, $stack30 = virtualinvoke id.<java.lang.String: boolean equals(java.lang.Object)>($stack29), 227)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, specialinvoke this.<loci.formats.FormatReader: void initFile(java.lang.String)>(id), 543) => (<loci.formats.FormatReader: void initFile(java.lang.String)>, $stack30 = virtualinvoke id.<java.lang.String: boolean equals(java.lang.Object)>($stack29), 227) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) SINK=>BASE: Node(<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>,$stack16 = 'km',169,SourceNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, $stack368 = specialinvoke this.<loci.formats.in.FakeReader: ome.units.quantity.Length parsePhysicalSize(java.lang.String,java.lang.String)>(seriesIndex#150, $stack367), 720) => (<loci.formats.in.FakeReader: ome.units.quantity.Length parsePhysicalSize(java.lang.String,java.lang.String)>, physicalSize = staticinvoke <loci.formats.FormatTools: ome.units.quantity.Length parseLength(java.lang.String,java.lang.String)>(s, defaultUnit), 1410) => (<loci.formats.FormatTools: ome.units.quantity.Length parseLength(java.lang.String,java.lang.String)>, $stack20 = staticinvoke <ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>(unit), 2026) => (<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>, $stack17 = virtualinvoke $stack16.<java.lang.String: boolean equals(java.lang.Object)>(value), 169)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, list_1 = virtualinvoke dir.<loci.common.Location: java.lang.String[] list(boolean)>(1), 529) => (<loci.common.Location: java.lang.String[] list(boolean)>, $stack90 = virtualinvoke this.<loci.common.Location: boolean isDirectory()>(), 578) => (<loci.common.Location: boolean isDirectory()>, specialinvoke $u0.<loci.common.S3Handle: void <init>(java.lang.String)>($stack12), 934) => (<loci.common.S3Handle: void <init>(java.lang.String)>, specialinvoke this.<loci.common.S3Handle: void <init>(java.lang.String,boolean,loci.common.StreamHandle$Settings)>(url, 1, null), 138) => (<loci.common.S3Handle: void <init>(java.lang.String,boolean,loci.common.StreamHandle$Settings)>, $stack15 = virtualinvoke $stack72.<java.lang.String: boolean equals(java.lang.Object)>('s3'), 181)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, specialinvoke this.<loci.formats.FormatReader: void initFile(java.lang.String)>(id), 543) => (<loci.formats.FormatReader: void initFile(java.lang.String)>, $stack30 = virtualinvoke id.<java.lang.String: boolean equals(java.lang.Object)>($stack29), 227) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack16 = 'km'",
+				"location": {
+					"file": "",
+					"class": "ome.xml.model.enums.UnitsLength",
+					"method": "<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>",
+					"line": 169
+				},
+				"stackTrace": [{
+	"class": "ome.xml.model.enums.UnitsLength",
+	"method": "<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>",
+	"line": 169
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack428 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getKey()>()",
+				"location": {
+					"file": "",
+					"class": "loci.formats.in.FakeReader",
+					"method": "<loci.formats.in.FakeReader: void initFile(java.lang.String)>",
+					"line": 623
+				},
+				"stackTrace": [{
+	"class": "loci.formats.in.FakeReader",
+	"method": "<loci.formats.in.FakeReader: void initFile(java.lang.String)>",
+	"line": 623
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "aString = (java.lang.String) anObject",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1861
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<loci.formats.in.FakeReader: void initFile(java.lang.String)>,$stack428 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getKey()>(),623,SourceNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, $stack428 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getKey()>(), 623)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, specialinvoke this.<loci.formats.FormatReader: void initFile(java.lang.String)>(id), 543) => (<loci.formats.FormatReader: void initFile(java.lang.String)>, $stack30 = virtualinvoke id.<java.lang.String: boolean equals(java.lang.Object)>($stack29), 227)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, specialinvoke this.<loci.formats.FormatReader: void initFile(java.lang.String)>(id), 543) => (<loci.formats.FormatReader: void initFile(java.lang.String)>, $stack30 = virtualinvoke id.<java.lang.String: boolean equals(java.lang.Object)>($stack29), 227) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack5 = aString.<java.lang.String: byte[] value>,1863,SinkNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, specialinvoke this.<loci.formats.FormatReader: void initFile(java.lang.String)>(id), 543) => (<loci.formats.FormatReader: void initFile(java.lang.String)>, $stack30 = virtualinvoke id.<java.lang.String: boolean equals(java.lang.Object)>($stack29), 227) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack5 = aString.<java.lang.String: byte[] value>, 1863)) SINK=>BASE: Node(<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>,$stack36 = 'fm',209,SourceNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, $stack368 = specialinvoke this.<loci.formats.in.FakeReader: ome.units.quantity.Length parsePhysicalSize(java.lang.String,java.lang.String)>(seriesIndex#150, $stack367), 720) => (<loci.formats.in.FakeReader: ome.units.quantity.Length parsePhysicalSize(java.lang.String,java.lang.String)>, physicalSize = staticinvoke <loci.formats.FormatTools: ome.units.quantity.Length parseLength(java.lang.String,java.lang.String)>(s, defaultUnit), 1410) => (<loci.formats.FormatTools: ome.units.quantity.Length parseLength(java.lang.String,java.lang.String)>, $stack20 = staticinvoke <ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>(unit), 2026) => (<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>, $stack37 = virtualinvoke $stack36.<java.lang.String: boolean equals(java.lang.Object)>(value), 209)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, list_1 = virtualinvoke dir.<loci.common.Location: java.lang.String[] list(boolean)>(1), 529) => (<loci.common.Location: java.lang.String[] list(boolean)>, $stack90 = virtualinvoke this.<loci.common.Location: boolean isDirectory()>(), 578) => (<loci.common.Location: boolean isDirectory()>, specialinvoke $u0.<loci.common.S3Handle: void <init>(java.lang.String)>($stack12), 934) => (<loci.common.S3Handle: void <init>(java.lang.String)>, specialinvoke this.<loci.common.S3Handle: void <init>(java.lang.String,boolean,loci.common.StreamHandle$Settings)>(url, 1, null), 138) => (<loci.common.S3Handle: void <init>(java.lang.String,boolean,loci.common.StreamHandle$Settings)>, $stack15 = virtualinvoke $stack72.<java.lang.String: boolean equals(java.lang.Object)>('s3'), 181)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, specialinvoke this.<loci.formats.FormatReader: void initFile(java.lang.String)>(id), 543) => (<loci.formats.FormatReader: void initFile(java.lang.String)>, $stack30 = virtualinvoke id.<java.lang.String: boolean equals(java.lang.Object)>($stack29), 227) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack36 = 'fm'",
+				"location": {
+					"file": "",
+					"class": "ome.xml.model.enums.UnitsLength",
+					"method": "<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>",
+					"line": 209
+				},
+				"stackTrace": [{
+	"class": "ome.xml.model.enums.UnitsLength",
+	"method": "<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>",
+	"line": 209
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack428 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getKey()>()",
+				"location": {
+					"file": "",
+					"class": "loci.formats.in.FakeReader",
+					"method": "<loci.formats.in.FakeReader: void initFile(java.lang.String)>",
+					"line": 623
+				},
+				"stackTrace": [{
+	"class": "loci.formats.in.FakeReader",
+	"method": "<loci.formats.in.FakeReader: void initFile(java.lang.String)>",
+	"line": 623
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack5 = aString.<java.lang.String: byte[] value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1863
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<loci.formats.in.FakeReader: void initFile(java.lang.String)>,$stack429 = 'header',623,SourceNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, $stack430 = virtualinvoke $stack429.<java.lang.String: boolean equals(java.lang.Object)>($stack428), 623)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, list_1 = virtualinvoke dir.<loci.common.Location: java.lang.String[] list(boolean)>(1), 529) => (<loci.common.Location: java.lang.String[] list(boolean)>, $stack90 = virtualinvoke this.<loci.common.Location: boolean isDirectory()>(), 578) => (<loci.common.Location: boolean isDirectory()>, specialinvoke $u0.<loci.common.S3Handle: void <init>(java.lang.String)>($stack12), 934) => (<loci.common.S3Handle: void <init>(java.lang.String)>, specialinvoke this.<loci.common.S3Handle: void <init>(java.lang.String,boolean,loci.common.StreamHandle$Settings)>(url, 1, null), 138) => (<loci.common.S3Handle: void <init>(java.lang.String,boolean,loci.common.StreamHandle$Settings)>, $stack15 = virtualinvoke $stack72.<java.lang.String: boolean equals(java.lang.Object)>('s3'), 181)) => Node(<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>,$stack15 = c.<loci.formats.CoreMetadata: java.lang.String dimensionOrder>,193,SinkNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, specialinvoke $u38.<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>($u37), 823) => (<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>, $stack15 = c.<loci.formats.CoreMetadata: java.lang.String dimensionOrder>, 193)) => Node(<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>,this.<loci.formats.CoreMetadata: java.lang.String dimensionOrder> = $stack15,193,SinkNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, specialinvoke $u38.<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>($u37), 823) => (<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>, this.<loci.formats.CoreMetadata: java.lang.String dimensionOrder> = $stack15, 193)) SINK=>BASE: Node(<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>,$stack12 = 'Gm',161,SourceNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, $stack368 = specialinvoke this.<loci.formats.in.FakeReader: ome.units.quantity.Length parsePhysicalSize(java.lang.String,java.lang.String)>(seriesIndex#150, $stack367), 720) => (<loci.formats.in.FakeReader: ome.units.quantity.Length parsePhysicalSize(java.lang.String,java.lang.String)>, physicalSize = staticinvoke <loci.formats.FormatTools: ome.units.quantity.Length parseLength(java.lang.String,java.lang.String)>(s, defaultUnit), 1410) => (<loci.formats.FormatTools: ome.units.quantity.Length parseLength(java.lang.String,java.lang.String)>, $stack20 = staticinvoke <ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>(unit), 2026) => (<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>, $stack13 = virtualinvoke $stack12.<java.lang.String: boolean equals(java.lang.Object)>(value), 161)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, list_1 = virtualinvoke dir.<loci.common.Location: java.lang.String[] list(boolean)>(1), 529) => (<loci.common.Location: java.lang.String[] list(boolean)>, $stack90 = virtualinvoke this.<loci.common.Location: boolean isDirectory()>(), 578) => (<loci.common.Location: boolean isDirectory()>, specialinvoke $u0.<loci.common.S3Handle: void <init>(java.lang.String)>($stack12), 934) => (<loci.common.S3Handle: void <init>(java.lang.String)>, specialinvoke this.<loci.common.S3Handle: void <init>(java.lang.String,boolean,loci.common.StreamHandle$Settings)>(url, 1, null), 138) => (<loci.common.S3Handle: void <init>(java.lang.String,boolean,loci.common.StreamHandle$Settings)>, $stack15 = virtualinvoke $stack72.<java.lang.String: boolean equals(java.lang.Object)>('s3'), 181)) => Node(<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>,$stack15 = c.<loci.formats.CoreMetadata: java.lang.String dimensionOrder>,193,SinkNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, specialinvoke $u38.<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>($u37), 823) => (<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>, $stack15 = c.<loci.formats.CoreMetadata: java.lang.String dimensionOrder>, 193)) => Node(<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>,this.<loci.formats.CoreMetadata: java.lang.String dimensionOrder> = $stack15,193,SinkNode, path: (<loci.formats.in.FakeReader: void initFile(java.lang.String)>, specialinvoke $u38.<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>($u37), 823) => (<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>, this.<loci.formats.CoreMetadata: java.lang.String dimensionOrder> = $stack15, 193))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack12 = 'Gm'",
+				"location": {
+					"file": "",
+					"class": "ome.xml.model.enums.UnitsLength",
+					"method": "<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>",
+					"line": 161
+				},
+				"stackTrace": [{
+	"class": "ome.xml.model.enums.UnitsLength",
+	"method": "<ome.xml.model.enums.UnitsLength: ome.xml.model.enums.UnitsLength fromString(java.lang.String)>",
+	"line": 161
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "loci.formats.CoreMetadata",
+	"method": "<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>",
+	"line": 193
+},{
+	"class": "loci.formats.CoreMetadata",
+	"method": "<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>",
+	"line": 193
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack429 = 'header'",
+				"location": {
+					"file": "",
+					"class": "loci.formats.in.FakeReader",
+					"method": "<loci.formats.in.FakeReader: void initFile(java.lang.String)>",
+					"line": 623
+				},
+				"stackTrace": [{
+	"class": "loci.formats.in.FakeReader",
+	"method": "<loci.formats.in.FakeReader: void initFile(java.lang.String)>",
+	"line": 623
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "loci.formats.CoreMetadata",
+	"method": "<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>",
+	"line": 193
+},{
+	"class": "loci.formats.CoreMetadata",
+	"method": "<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>",
+	"line": 193
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<loci.formats.CoreMetadata: java.lang.String dimensionOrder> = $stack15",
+				"location": {
+					"file": "",
+					"class": "loci.formats.CoreMetadata",
+					"method": "<loci.formats.CoreMetadata: void <init>(loci.formats.CoreMetadata)>",
+					"line": 193
+				}
+			}
+		]
+	}
+}
+
+]

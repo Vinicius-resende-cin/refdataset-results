@@ -1,0 +1,52 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "PageSpecReader.<net.mindengine.galen.specs.reader.page.PageSpecReader: net.mindengine.galen.specs.reader.page.PageSpec pageSpec> - this.<net.mindengine.galen.specs.reader.page.PageSpecReader: net.mindengine.galen.specs.reader.page.PageSpec pageSpec>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "PageSpecReader.<net.mindengine.galen.specs.reader.page.PageSpecReader: net.mindengine.galen.specs.reader.page.PageSpec pageSpec> = null",
+				"location": {
+					"file": "",
+					"class": "net.mindengine.galen.specs.reader.page.PageSpecReader",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "net.mindengine.galen.validation.specs.SpecValidationComponent",
+	"method": "check",
+	"line": 51
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<net.mindengine.galen.specs.reader.page.PageSpecReader: net.mindengine.galen.specs.reader.page.PageSpec pageSpec> = $stack9",
+				"location": {
+					"file": "",
+					"class": "net.mindengine.galen.specs.reader.page.PageSpecReader",
+					"method": "read",
+					"line": 77
+				},
+				"stackTrace": [{
+	"class": "net.mindengine.galen.validation.specs.SpecValidationComponent",
+	"method": "check",
+	"line": 55
+},{
+	"class": "net.mindengine.galen.specs.reader.page.PageSpecReader",
+	"method": "read",
+	"line": 66
+},{
+	"class": "net.mindengine.galen.specs.reader.page.PageSpecReader",
+	"method": "read",
+	"line": 77
+}]
+			}
+		]
+	}
+}
+
+]

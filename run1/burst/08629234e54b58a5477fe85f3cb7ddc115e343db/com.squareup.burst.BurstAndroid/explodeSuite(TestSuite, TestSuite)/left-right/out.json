@@ -1,0 +1,79 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>,name = staticinvoke <com.squareup.burst.Burst: java.lang.String explodedName(java.lang.String,java.lang.Object[],java.lang.Object[])>($stack40, constructorArgs, methodArgs),56,SourceNode, path: (<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>, name = staticinvoke <com.squareup.burst.Burst: java.lang.String explodedName(java.lang.String,java.lang.Object[],java.lang.Object[])>($stack40, constructorArgs, methodArgs), 56)) => Node(<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>,specialinvoke $u1.<com.squareup.burst.BurstTestCase: void <init>(java.lang.String,java.lang.reflect.Constructor,java.lang.Object[],java.lang.reflect.Method,java.lang.Object[])>(name, constructor, constructorArgs, method, methodArgs),57,SinkNode, path: (<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>, specialinvoke $u1.<com.squareup.burst.BurstTestCase: void <init>(java.lang.String,java.lang.reflect.Constructor,java.lang.Object[],java.lang.reflect.Method,java.lang.Object[])>(name, constructor, constructorArgs, method, methodArgs), 57)) SINK=>BASE: Node(<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>,$stack20 = this.<com.squareup.burst.BurstAndroid: android.app.Instrumentation instrumentation>,44,SourceNode, path: (<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>, $stack20 = this.<com.squareup.burst.BurstAndroid: android.app.Instrumentation instrumentation>, 44)) => Node(<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>,$stack21 = virtualinvoke $stack20.<android.app.Instrumentation: android.content.Context getTargetContext()>(),44,SourceNode, path: (<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>, $stack21 = virtualinvoke $stack20.<android.app.Instrumentation: android.content.Context getTargetContext()>(), 44)) => Node(<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>,classLoader = virtualinvoke $stack21.<android.content.Context: java.lang.ClassLoader getClassLoader()>(),44,SourceNode, path: (<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>, classLoader = virtualinvoke $stack21.<android.content.Context: java.lang.ClassLoader getClassLoader()>(), 44)) => Node(<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>,testClass = virtualinvoke classLoader.<java.lang.ClassLoader: java.lang.Class loadClass(java.lang.String)>($stack22),45,SinkNode, path: (<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>, testClass = virtualinvoke classLoader.<java.lang.ClassLoader: java.lang.Class loadClass(java.lang.String)>($stack22), 45)) => Node(<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>,constructor = staticinvoke <com.squareup.burst.Burst: java.lang.reflect.Constructor findConstructor(java.lang.Class)>(testClass),46,SinkNode, path: (<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>, constructor = staticinvoke <com.squareup.burst.Burst: java.lang.reflect.Constructor findConstructor(java.lang.Class)>(testClass), 46)) => Node(<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>,specialinvoke $u1.<com.squareup.burst.BurstTestCase: void <init>(java.lang.String,java.lang.reflect.Constructor,java.lang.Object[],java.lang.reflect.Method,java.lang.Object[])>(name, constructor, constructorArgs, method, methodArgs),57,SinkNode, path: (<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>, specialinvoke $u1.<com.squareup.burst.BurstTestCase: void <init>(java.lang.String,java.lang.reflect.Constructor,java.lang.Object[],java.lang.reflect.Method,java.lang.Object[])>(name, constructor, constructorArgs, method, methodArgs), 57))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack20 = this.<com.squareup.burst.BurstAndroid: android.app.Instrumentation instrumentation>",
+				"location": {
+					"file": "",
+					"class": "com.squareup.burst.BurstAndroid",
+					"method": "<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>",
+					"line": 44
+				},
+				"stackTrace": [{
+	"class": "com.squareup.burst.BurstAndroid",
+	"method": "<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>",
+	"line": 44
+},{
+	"class": "com.squareup.burst.BurstAndroid",
+	"method": "<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>",
+	"line": 44
+},{
+	"class": "com.squareup.burst.BurstAndroid",
+	"method": "<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>",
+	"line": 44
+},{
+	"class": "com.squareup.burst.BurstAndroid",
+	"method": "<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>",
+	"line": 45
+},{
+	"class": "com.squareup.burst.BurstAndroid",
+	"method": "<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>",
+	"line": 46
+},{
+	"class": "com.squareup.burst.BurstAndroid",
+	"method": "<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>",
+	"line": 57
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "name = staticinvoke <com.squareup.burst.Burst: java.lang.String explodedName(java.lang.String,java.lang.Object[],java.lang.Object[])>($stack40, constructorArgs, methodArgs)",
+				"location": {
+					"file": "",
+					"class": "com.squareup.burst.BurstAndroid",
+					"method": "<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>",
+					"line": 56
+				},
+				"stackTrace": [{
+	"class": "com.squareup.burst.BurstAndroid",
+	"method": "<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>",
+	"line": 56
+},{
+	"class": "com.squareup.burst.BurstAndroid",
+	"method": "<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>",
+	"line": 57
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke $u1.<com.squareup.burst.BurstTestCase: void <init>(java.lang.String,java.lang.reflect.Constructor,java.lang.Object[],java.lang.reflect.Method,java.lang.Object[])>(name, constructor, constructorArgs, method, methodArgs)",
+				"location": {
+					"file": "",
+					"class": "com.squareup.burst.BurstAndroid",
+					"method": "<com.squareup.burst.BurstAndroid: void explodeSuite(junit.framework.TestSuite,junit.framework.TestSuite)>",
+					"line": 57
+				}
+			}
+		]
+	}
+}
+
+]

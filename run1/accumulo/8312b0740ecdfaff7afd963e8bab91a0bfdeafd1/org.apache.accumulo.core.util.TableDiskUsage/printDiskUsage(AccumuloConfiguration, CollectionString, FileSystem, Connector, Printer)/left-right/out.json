@@ -1,0 +1,1605 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "<java.lang.String: java.io.ObjectStreamField[] serialPersistentFields> - <java.lang.String: java.io.ObjectStreamField[] serialPersistentFields>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "<java.lang.String: java.io.ObjectStreamField[] serialPersistentFields> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<clinit>",
+					"line": 237
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 244
+},{
+	"class": "java.lang.String",
+	"method": "<clinit>",
+	"line": 237
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "<java.lang.String: java.io.ObjectStreamField[] serialPersistentFields> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<clinit>",
+					"line": 237
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 244
+},{
+	"class": "java.lang.String",
+	"method": "<clinit>",
+	"line": 237
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "l8 - l8",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "l8 = $stack37",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "printDiskUsage",
+					"line": 242
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 242
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "l8 = $stack37",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "printDiskUsage",
+					"line": 242
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 242
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "entry - entry",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "entry = (java.util.Map$Entry) $stack13",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "printDiskUsage",
+					"line": 242
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 242
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "entry = (java.util.Map$Entry) $stack13",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "printDiskUsage",
+					"line": 242
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 242
+}]
+			}
+		]
+	}
+}
+
+,
+
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <java.lang.Long: long longValue()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "entry = (java.util.Map$Entry) $stack13",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "242"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "242"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack23 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack24 = (java.lang.Long) $stack23",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Long",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<java.lang.Long: long value>",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "1380"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack25 = virtualinvoke $stack24.<java.lang.Long: long longValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "entry = (java.util.Map$Entry) $stack13",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "242"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "242"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack23 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack24 = (java.lang.Long) $stack23",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Long",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<java.lang.Long: long value>",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "1380"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack25 = virtualinvoke $stack24.<java.lang.Long: long longValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack17 = (double) big",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "44"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "val = $stack17 / $stack16",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "44"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack20 = virtualinvoke $stack19.<java.text.DecimalFormat: java.lang.String format(double)>(val)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "45"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack22 = virtualinvoke $u1.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack20)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "45"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack23 = virtualinvoke $stack22.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack21)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "45"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack24 = virtualinvoke $stack23.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack3 = staticinvoke <org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>(big, $stack2, 1024L)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+  "line": "30"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - unknown",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "entry = (java.util.Map$Entry) $stack13",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "242"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "242"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack23 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack24 = (java.lang.Long) $stack23",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Long",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<java.lang.Long: long value>",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "1380"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack25 = virtualinvoke $stack24.<java.lang.Long: long longValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack9 = (double) big",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "43"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - unknown",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "entry = (java.util.Map$Entry) $stack13",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "242"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "242"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack23 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack24 = (java.lang.Long) $stack23",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Long",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<java.lang.Long: long value>",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "1380"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack25 = virtualinvoke $stack24.<java.lang.Long: long longValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack17 = (double) big",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "44"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "val = $stack17 / $stack16",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "44"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <java.lang.StringBuilder: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "entry = (java.util.Map$Entry) $stack13",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "242"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "242"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack23 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack24 = (java.lang.Long) $stack23",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Long",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<java.lang.Long: long value>",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "1380"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack25 = virtualinvoke $stack24.<java.lang.Long: long longValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack17 = (double) big",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "44"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "val = $stack17 / $stack16",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "44"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack20 = virtualinvoke $stack19.<java.text.DecimalFormat: java.lang.String format(double)>(val)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "45"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$u1 = new java.lang.StringBuilder",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "45"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $u1.<java.lang.StringBuilder: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "45"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - unknown",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "entry = (java.util.Map$Entry) $stack13",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "242"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "242"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack23 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack24 = (java.lang.Long) $stack23",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Long",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<java.lang.Long: long value>",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "1380"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack25 = virtualinvoke $stack24.<java.lang.Long: long longValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack8 = big cmp base",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "42"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$i0 = (int) $stack8",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "-1"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <java.lang.StringBuilder: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "entry = (java.util.Map$Entry) $stack13",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "242"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "242"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack23 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack24 = (java.lang.Long) $stack23",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Long",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<java.lang.Long: long value>",
+"location": {
+  "file": "",
+  "class": "java.lang.Long",
+  "method": "<java.lang.Long: long longValue()>",
+  "line": "1380"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "239"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+"line": "217"},{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>",
+"line": "94"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack25 = virtualinvoke $stack24.<java.lang.Long: long longValue()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.TableDiskUsage",
+  "method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+  "line": "243"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "big := @parameter0: long",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack27 = virtualinvoke $stack26.<java.text.DecimalFormat: java.lang.String format(long)>(big)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "42"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$u0 = new java.lang.StringBuilder",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.core.util.NumUtil",
+  "method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.core.util.TableDiskUsage",
+"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+"line": "243"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumberForSize(long)>",
+"line": "30"},{
+"class": "org.apache.accumulo.core.util.NumUtil",
+"method": "<org.apache.accumulo.core.util.NumUtil: java.lang.String bigNumber(long,java.lang.String[],long)>",
+"line": "42"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>,$stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(valueFormat),244,SourceNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(valueFormat), 244)) => Node(<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>,$stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' %s'),244,SourceNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' %s'), 244)) => Node(<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>,$stack20 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.String toString()>(),244,SourceNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack20 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.String toString()>(), 244)) => Node(<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>,format := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack21 = staticinvoke <java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>($stack20, $stack18), 244)) => Node(<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>,$stack3 = virtualinvoke $stack2.<java.util.Formatter: java.util.Formatter format(java.lang.String,java.lang.Object[])>(format, args),4390,SinkNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack21 = staticinvoke <java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>($stack20, $stack18), 244) => (<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>, $stack3 = virtualinvoke $stack2.<java.util.Formatter: java.util.Formatter format(java.lang.String,java.lang.Object[])>(format, args), 4390)) SINK=>BASE: Node(<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>,$stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' %s'),244,SourceNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' %s'), 244)) => Node(<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>,$stack20 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.String toString()>(),244,SourceNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack20 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.String toString()>(), 244)) => Node(<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>,format := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack21 = staticinvoke <java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>($stack20, $stack18), 244)) => Node(<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>,$stack3 = virtualinvoke $stack2.<java.util.Formatter: java.util.Formatter format(java.lang.String,java.lang.Object[])>(format, args),4390,SinkNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack21 = staticinvoke <java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>($stack20, $stack18), 244) => (<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>, $stack3 = virtualinvoke $stack2.<java.util.Formatter: java.util.Formatter format(java.lang.String,java.lang.Object[])>(format, args), 4390)) => Node(<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>,$stack4 = virtualinvoke $stack3.<java.util.Formatter: java.lang.String toString()>(),4390,SinkNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack21 = staticinvoke <java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>($stack20, $stack18), 244))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' %s')",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+					"line": 244
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+	"line": 244
+},{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+	"line": 244
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>",
+	"line": 4390
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>",
+	"line": 4390
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(valueFormat)",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+					"line": 244
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+	"line": 244
+},{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+	"line": 244
+},{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+	"line": 244
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>",
+	"line": 4390
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack3 = virtualinvoke $stack2.<java.util.Formatter: java.util.Formatter format(java.lang.String,java.lang.Object[])>(format, args)",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String format(java.lang.String,java.lang.Object[])>",
+					"line": 4390
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>,entry = (java.util.Map$Entry) $stack13,242,SourceNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, entry = (java.util.Map$Entry) $stack13, 242)) => Node(<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>,$stack23 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getValue()>(),243,SimpleNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack23 = interfaceinvoke entry.<java.util.Map$Entry: java.lang.Object getValue()>(), 243)) => Node(<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>,$stack24 = (java.lang.Long) $stack23,243,SimpleNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, $stack24 = (java.lang.Long) $stack23, 243)) => Node(<java.lang.Long: long longValue()>,this := @this: java.lang.Long,-1,SimpleNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, usage = staticinvoke <org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>(acuConf, tables, fs, conn, humanReadable), 239) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>, $stack33 = virtualinvoke $stack18.<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>(), 217) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>, $stack39 = virtualinvoke tablesUsage.<java.lang.Long: long longValue()>(), 94)) => Node(<java.lang.Long: long longValue()>,$stack1 = this.<java.lang.Long: long value>,1380,SinkNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, usage = staticinvoke <org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>(acuConf, tables, fs, conn, humanReadable), 239) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>, $stack33 = virtualinvoke $stack18.<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>(), 217) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>, $stack39 = virtualinvoke tablesUsage.<java.lang.Long: long longValue()>(), 94)) SINK=>BASE: Node(<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>,mdScanner#21 = virtualinvoke fs.<org.apache.hadoop.fs.FileSystem: org.apache.hadoop.fs.FileStatus[] globStatus(org.apache.hadoop.fs.Path)>($stack64),172,SourceNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, usage = staticinvoke <org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>(acuConf, tables, fs, conn, humanReadable), 239) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>, mdScanner#21 = virtualinvoke fs.<org.apache.hadoop.fs.FileSystem: org.apache.hadoop.fs.FileStatus[] globStatus(org.apache.hadoop.fs.Path)>($stack64), 172)) => Node(<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>,fileStatus = mdScanner#21[file#24],174,SourceNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, usage = staticinvoke <org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>(acuConf, tables, fs, conn, humanReadable), 239) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>, fileStatus = mdScanner#21[file#24], 174)) => Node(<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>,$stack83 = virtualinvoke fileStatus.<org.apache.hadoop.fs.FileStatus: long getLen()>(),178,SourceNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, usage = staticinvoke <org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>(acuConf, tables, fs, conn, humanReadable), 239) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>, $stack83 = virtualinvoke fileStatus.<org.apache.hadoop.fs.FileStatus: long getLen()>(), 178)) => Node(<org.apache.accumulo.core.util.TableDiskUsage: void addFileSize(java.lang.String,long)>,size := @parameter1: long,-1,SimpleNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, usage = staticinvoke <org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>(acuConf, tables, fs, conn, humanReadable), 239) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>, virtualinvoke $stack18.<org.apache.accumulo.core.util.TableDiskUsage: void addFileSize(java.lang.String,long)>($stack84, $stack83), 178)) => Node(<java.lang.Long: java.lang.Long valueOf(long)>,l := @parameter0: long,-1,SimpleNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, usage = staticinvoke <org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>(acuConf, tables, fs, conn, humanReadable), 239) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>, virtualinvoke $stack18.<org.apache.accumulo.core.util.TableDiskUsage: void addFileSize(java.lang.String,long)>($stack84, $stack83), 178) => (<org.apache.accumulo.core.util.TableDiskUsage: void addFileSize(java.lang.String,long)>, $stack5 = staticinvoke <java.lang.Long: java.lang.Long valueOf(long)>(size), 79)) => Node(<java.lang.Long: void <init>(long)>,value := @parameter0: long,-1,SimpleNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, usage = staticinvoke <org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>(acuConf, tables, fs, conn, humanReadable), 239) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>, virtualinvoke $stack18.<org.apache.accumulo.core.util.TableDiskUsage: void addFileSize(java.lang.String,long)>($stack84, $stack83), 178) => (<org.apache.accumulo.core.util.TableDiskUsage: void addFileSize(java.lang.String,long)>, $stack5 = staticinvoke <java.lang.Long: java.lang.Long valueOf(long)>(size), 79) => (<java.lang.Long: java.lang.Long valueOf(long)>, specialinvoke $u0.<java.lang.Long: void <init>(long)>(l), 1207)) => Node(<java.lang.Long: void <init>(long)>,this.<java.lang.Long: long value> = value,1321,SinkNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, usage = staticinvoke <org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>(acuConf, tables, fs, conn, humanReadable), 239) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>, virtualinvoke $stack18.<org.apache.accumulo.core.util.TableDiskUsage: void addFileSize(java.lang.String,long)>($stack84, $stack83), 178) => (<org.apache.accumulo.core.util.TableDiskUsage: void addFileSize(java.lang.String,long)>, $stack5 = staticinvoke <java.lang.Long: java.lang.Long valueOf(long)>(size), 79) => (<java.lang.Long: java.lang.Long valueOf(long)>, specialinvoke $u0.<java.lang.Long: void <init>(long)>(l), 1207) => (<java.lang.Long: void <init>(long)>, this.<java.lang.Long: long value> = value, 1321)) => Node(<java.lang.Long: long longValue()>,$stack1 = this.<java.lang.Long: long value>,1380,SinkNode, path: (<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>, usage = staticinvoke <org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>(acuConf, tables, fs, conn, humanReadable), 239) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>, $stack33 = virtualinvoke $stack18.<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>(), 217) => (<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map calculateUsage()>, $stack39 = virtualinvoke tablesUsage.<java.lang.Long: long longValue()>(), 94))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "mdScanner#21 = virtualinvoke fs.<org.apache.hadoop.fs.FileSystem: org.apache.hadoop.fs.FileStatus[] globStatus(org.apache.hadoop.fs.Path)>($stack64)",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+					"line": 172
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+	"line": 172
+},{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+	"line": 174
+},{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: java.util.Map getDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,boolean)>",
+	"line": 178
+},{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: void addFileSize(java.lang.String,long)>",
+	"line": -1
+},{
+	"class": "java.lang.Long",
+	"method": "<java.lang.Long: java.lang.Long valueOf(long)>",
+	"line": -1
+},{
+	"class": "java.lang.Long",
+	"method": "<java.lang.Long: void <init>(long)>",
+	"line": -1
+},{
+	"class": "java.lang.Long",
+	"method": "<java.lang.Long: void <init>(long)>",
+	"line": 1321
+},{
+	"class": "java.lang.Long",
+	"method": "<java.lang.Long: long longValue()>",
+	"line": 1380
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "entry = (java.util.Map$Entry) $stack13",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+					"line": 242
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+	"line": 242
+},{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+	"line": 243
+},{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "<org.apache.accumulo.core.util.TableDiskUsage: void printDiskUsage(org.apache.accumulo.core.conf.AccumuloConfiguration,java.util.Collection,org.apache.hadoop.fs.FileSystem,org.apache.accumulo.core.client.Connector,org.apache.accumulo.core.util.TableDiskUsage$Printer,boolean)>",
+	"line": 243
+},{
+	"class": "java.lang.Long",
+	"method": "<java.lang.Long: long longValue()>",
+	"line": -1
+},{
+	"class": "java.lang.Long",
+	"method": "<java.lang.Long: long longValue()>",
+	"line": 1380
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack1 = this.<java.lang.Long: long value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.Long",
+					"method": "<java.lang.Long: long longValue()>",
+					"line": 1380
+				}
+			}
+		]
+	}
+}
+
+]

@@ -1,0 +1,400 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()> - <io.moquette.spi.ClientSession: boolean active>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String clientId>",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.subscriptions.Subscription",
+  "method": "<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "740"},{
+"class": "io.moquette.spi.ClientSession",
+"method": "<io.moquette.spi.ClientSession: boolean subscribe(io.moquette.spi.impl.subscriptions.Subscription)>",
+"line": "99"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack15 = virtualinvoke newSubscription.<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()>()",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+  "line": "782"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "760"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+"line": "782"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSession = interfaceinvoke $stack14.<io.moquette.spi.ISessionsStore: io.moquette.spi.ClientSession sessionForClient(java.lang.String)>($stack15)",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+  "line": "782"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "760"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+"line": "782"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSession := @parameter0: io.moquette.spi.ClientSession",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "723"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: io.moquette.spi.ClientSession",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.ClientSession",
+  "method": "<io.moquette.spi.ClientSession: void activate()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "723"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+"line": "330"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<io.moquette.spi.ClientSession: boolean active> = 1",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.ClientSession",
+  "method": "<io.moquette.spi.ClientSession: void activate()>",
+  "line": "158"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "723"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+"line": "330"},{
+"class": "io.moquette.spi.ClientSession",
+"method": "<io.moquette.spi.ClientSession: void activate()>",
+"line": "158"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()> - <io.moquette.spi.ClientSession: java.lang.String clientID>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String clientId>",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.subscriptions.Subscription",
+  "method": "<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "740"},{
+"class": "io.moquette.spi.ClientSession",
+"method": "<io.moquette.spi.ClientSession: boolean subscribe(io.moquette.spi.impl.subscriptions.Subscription)>",
+"line": "99"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack15 = virtualinvoke newSubscription.<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()>()",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+  "line": "782"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "760"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+"line": "782"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSession = interfaceinvoke $stack14.<io.moquette.spi.ISessionsStore: io.moquette.spi.ClientSession sessionForClient(java.lang.String)>($stack15)",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+  "line": "782"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "760"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+"line": "782"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSession := @parameter0: io.moquette.spi.ClientSession",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "723"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "clientID = targetSession.<io.moquette.spi.ClientSession: java.lang.String clientID>",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+  "line": "328"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "723"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+"line": "328"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()> - <io.moquette.spi.ClientSession: void activate()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String clientId>",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.subscriptions.Subscription",
+  "method": "<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "740"},{
+"class": "io.moquette.spi.ClientSession",
+"method": "<io.moquette.spi.ClientSession: boolean subscribe(io.moquette.spi.impl.subscriptions.Subscription)>",
+"line": "99"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack15 = virtualinvoke newSubscription.<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()>()",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+  "line": "782"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "760"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+"line": "782"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSession = interfaceinvoke $stack14.<io.moquette.spi.ISessionsStore: io.moquette.spi.ClientSession sessionForClient(java.lang.String)>($stack15)",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+  "line": "782"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "760"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+"line": "782"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSession := @parameter0: io.moquette.spi.ClientSession",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "723"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke targetSession.<io.moquette.spi.ClientSession: void activate()>()",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+  "line": "330"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "723"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+"line": "330"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()> - <java.util.concurrent.ConcurrentMap: boolean containsKey(java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String clientId>",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.subscriptions.Subscription",
+  "method": "<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "740"},{
+"class": "io.moquette.spi.ClientSession",
+"method": "<io.moquette.spi.ClientSession: boolean subscribe(io.moquette.spi.impl.subscriptions.Subscription)>",
+"line": "99"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack15 = virtualinvoke newSubscription.<io.moquette.spi.impl.subscriptions.Subscription: java.lang.String getClientId()>()",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+  "line": "782"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "760"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+"line": "782"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSession = interfaceinvoke $stack14.<io.moquette.spi.ISessionsStore: io.moquette.spi.ClientSession sessionForClient(java.lang.String)>($stack15)",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+  "line": "782"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "760"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void publishStoredMessagesInSession(io.moquette.spi.impl.subscriptions.Subscription,java.lang.String)>",
+"line": "782"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "targetSession := @parameter0: io.moquette.spi.ClientSession",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "723"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "clientID = targetSession.<io.moquette.spi.ClientSession: java.lang.String clientID>",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+  "line": "328"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "723"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+"line": "328"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack4 = interfaceinvoke $stack3.<java.util.concurrent.ConcurrentMap: boolean containsKey(java.lang.Object)>(clientID)",
+"location": {
+  "file": "",
+  "class": "io.moquette.spi.impl.ProtocolProcessor",
+  "method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+  "line": "329"
+},
+"stackTrace": [{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void processSubscribe(io.netty.channel.Channel,io.moquette.parser.proto.messages.SubscribeMessage)>",
+"line": "723"},{
+"class": "io.moquette.spi.impl.ProtocolProcessor",
+"method": "<io.moquette.spi.impl.ProtocolProcessor: void verifyToActivate(io.moquette.spi.ClientSession)>",
+"line": "329"}]
+}]
+}
+}
+
+]

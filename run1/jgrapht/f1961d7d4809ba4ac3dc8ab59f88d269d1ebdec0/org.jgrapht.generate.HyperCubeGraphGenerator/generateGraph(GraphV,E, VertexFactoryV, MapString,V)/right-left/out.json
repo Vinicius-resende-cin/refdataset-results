@@ -1,0 +1,39 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.jgrapht.Graph: java.lang.Object addVertex()> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "newVertex = interfaceinvoke target.<org.jgrapht.Graph: java.lang.Object addVertex()>()",
+"location": {
+  "file": "",
+  "class": "org.jgrapht.generate.HyperCubeGraphGenerator",
+  "method": "<org.jgrapht.generate.HyperCubeGraphGenerator: void generateGraph(org.jgrapht.Graph,java.util.Map)>",
+  "line": "60"
+},
+"stackTrace": [{
+"class": "org.jgrapht.generate.HyperCubeGraphGenerator",
+"method": "<org.jgrapht.generate.HyperCubeGraphGenerator: void generateGraph(org.jgrapht.Graph,java.util.Map)>",
+"line": "60"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke resultMap.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>($stack31, newVertex)",
+"location": {
+  "file": "",
+  "class": "org.jgrapht.generate.HyperCubeGraphGenerator",
+  "method": "<org.jgrapht.generate.HyperCubeGraphGenerator: void generateGraph(org.jgrapht.Graph,java.util.Map)>",
+  "line": "68"
+},
+"stackTrace": [{
+"class": "org.jgrapht.generate.HyperCubeGraphGenerator",
+"method": "<org.jgrapht.generate.HyperCubeGraphGenerator: void generateGraph(org.jgrapht.Graph,java.util.Map)>",
+"line": "68"}]
+}]
+}
+}
+
+]

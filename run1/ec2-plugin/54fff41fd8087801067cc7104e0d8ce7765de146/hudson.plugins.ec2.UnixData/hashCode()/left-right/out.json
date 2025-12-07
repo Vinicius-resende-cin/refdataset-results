@@ -1,0 +1,67 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - unknown",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack29 = $stack14 + $stack13",
+"location": {
+  "file": "",
+  "class": "hudson.plugins.ec2.UnixData",
+  "method": "<hudson.plugins.ec2.UnixData: int hashCode()>",
+  "line": "118"
+},
+"stackTrace": [{
+"class": "hudson.plugins.ec2.UnixData",
+"method": "<hudson.plugins.ec2.UnixData: int hashCode()>",
+"line": "118"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack18 = 31 * $stack29",
+"location": {
+  "file": "",
+  "class": "hudson.plugins.ec2.UnixData",
+  "method": "<hudson.plugins.ec2.UnixData: int hashCode()>",
+  "line": "119"
+},
+"stackTrace": [{
+"class": "hudson.plugins.ec2.UnixData",
+"method": "<hudson.plugins.ec2.UnixData: int hashCode()>",
+"line": "119"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack25 = $stack18 + $stack17",
+"location": {
+  "file": "",
+  "class": "hudson.plugins.ec2.UnixData",
+  "method": "<hudson.plugins.ec2.UnixData: int hashCode()>",
+  "line": "119"
+},
+"stackTrace": [{
+"class": "hudson.plugins.ec2.UnixData",
+"method": "<hudson.plugins.ec2.UnixData: int hashCode()>",
+"line": "119"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack22 = 31 * $stack25",
+"location": {
+  "file": "",
+  "class": "hudson.plugins.ec2.UnixData",
+  "method": "<hudson.plugins.ec2.UnixData: int hashCode()>",
+  "line": "120"
+},
+"stackTrace": [{
+"class": "hudson.plugins.ec2.UnixData",
+"method": "<hudson.plugins.ec2.UnixData: int hashCode()>",
+"line": "120"}]
+}]
+}
+}
+
+]

@@ -1,0 +1,67 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.util.Set: java.util.Iterator iterator()> - <org.apache.maven.artifact.Artifact: java.io.File getFile()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack29 = interfaceinvoke $stack27.<java.util.Set: java.util.Iterator iterator()>()",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo",
+  "method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo: java.util.List getFilesToProcess()>",
+  "line": "172"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo",
+"method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo: java.util.List getFilesToProcess()>",
+"line": "172"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = interfaceinvoke $stack29.<java.util.Iterator: java.lang.Object next()>()",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo",
+  "method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo: java.util.List getFilesToProcess()>",
+  "line": "172"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo",
+"method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo: java.util.List getFilesToProcess()>",
+"line": "172"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "artifact = (org.apache.maven.artifact.Artifact) $stack9",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo",
+  "method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo: java.util.List getFilesToProcess()>",
+  "line": "172"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo",
+"method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo: java.util.List getFilesToProcess()>",
+"line": "172"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack13 = interfaceinvoke artifact.<org.apache.maven.artifact.Artifact: java.io.File getFile()>()",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo",
+  "method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo: java.util.List getFilesToProcess()>",
+  "line": "177"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo",
+"method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesMojo: java.util.List getFilesToProcess()>",
+"line": "177"}]
+}]
+}
+}
+
+]

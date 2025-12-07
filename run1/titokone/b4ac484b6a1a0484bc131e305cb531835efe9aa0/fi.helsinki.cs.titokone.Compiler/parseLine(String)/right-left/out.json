@@ -1,0 +1,586 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.String: java.lang.String valueOf(char)> - <java.lang.String: boolean isEmpty()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286)",
+"location": {
+  "file": "",
+  "class": "fi.helsinki.cs.titokone.Compiler",
+  "method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+  "line": "852"
+},
+"stackTrace": [{
+"class": "fi.helsinki.cs.titokone.Compiler",
+"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+"line": "852"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack248 = virtualinvoke addressingMode.<java.lang.String: int length()>()",
+"location": {
+  "file": "",
+  "class": "fi.helsinki.cs.titokone.Compiler",
+  "method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+  "line": "880"
+},
+"stackTrace": [{
+"class": "fi.helsinki.cs.titokone.Compiler",
+"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+"line": "880"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "address = virtualinvoke $stack245.<java.lang.String: java.lang.String substring(int,int)>($stack248, $stack247)",
+"location": {
+  "file": "",
+  "class": "fi.helsinki.cs.titokone.Compiler",
+  "method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+  "line": "880"
+},
+"stackTrace": [{
+"class": "fi.helsinki.cs.titokone.Compiler",
+"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+"line": "880"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack249 = virtualinvoke address.<java.lang.String: boolean isEmpty()>()",
+"location": {
+  "file": "",
+  "class": "fi.helsinki.cs.titokone.Compiler",
+  "method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+  "line": "888"
+},
+"stackTrace": [{
+"class": "fi.helsinki.cs.titokone.Compiler",
+"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+"line": "888"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0), 852)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286), 852)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = this,3781,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779)) SINK=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,address = '0',889,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack31 = virtualinvoke $stack30.<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)>(address), 948)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = $stack6,3781,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "address = '0'",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 889
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 889
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3780
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3779
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3781
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0)",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 852
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3781
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack4 = this",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String trim()>",
+					"line": 3781
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0), 852)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286), 852)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack133 = virtualinvoke addressingMode.<java.lang.String: boolean equals(java.lang.Object)>('='),977,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack133 = virtualinvoke addressingMode.<java.lang.String: boolean equals(java.lang.Object)>('='), 977)) SINK=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,address = '0',889,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack31 = virtualinvoke $stack30.<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)>(address), 948)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack138 = virtualinvoke address.<java.lang.String: boolean equals(java.lang.Object)>(''),977,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack138 = virtualinvoke address.<java.lang.String: boolean equals(java.lang.Object)>(''), 977))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "address = '0'",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 889
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 889
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 977
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0)",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 852
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 977
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack133 = virtualinvoke addressingMode.<java.lang.String: boolean equals(java.lang.Object)>('=')",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 977
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0), 852)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286), 852)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack35 = virtualinvoke addressingMode.<java.lang.String: boolean equals(java.lang.Object)>('='),1041,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack35 = virtualinvoke addressingMode.<java.lang.String: boolean equals(java.lang.Object)>('='), 1041)) SINK=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,address = '0',889,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack31 = virtualinvoke $stack30.<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)>(address), 948)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack95 = virtualinvoke address.<java.lang.String: boolean equals(java.lang.Object)>(''),1041,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack95 = virtualinvoke address.<java.lang.String: boolean equals(java.lang.Object)>(''), 1041))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "address = '0'",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 889
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 889
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 1041
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0)",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 852
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 1041
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack35 = virtualinvoke addressingMode.<java.lang.String: boolean equals(java.lang.Object)>('=')",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 1041
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0), 852)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286), 852)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, fieldEnd#11 = virtualinvoke symbolicOpcode.<java.lang.String: int indexOf(java.lang.String)>(';'), 771) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, fieldEnd#11 = virtualinvoke symbolicOpcode.<java.lang.String: int indexOf(java.lang.String)>(';'), 771) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821)) SINK=>BASE: Node(<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)>,registerName#2 = virtualinvoke registerName.<java.lang.String: java.lang.String trim()>(),100,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack316 = virtualinvoke $stack311.<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)>($stack315), 830) => (<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)>, registerName#2 = virtualinvoke registerName.<java.lang.String: java.lang.String trim()>(), 100)) => Node(<java.lang.String: java.lang.String toUpperCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack19 = virtualinvoke $stack18.<fi.helsinki.cs.titokone.SymbolicInterpreter: int getOpcode(java.lang.String)>(wordTemp), 794) => (<fi.helsinki.cs.titokone.SymbolicInterpreter: int getOpcode(java.lang.String)>, command#2 = virtualinvoke command#2.<java.lang.String: java.lang.String toUpperCase()>(), 68)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack19 = virtualinvoke $stack18.<fi.helsinki.cs.titokone.SymbolicInterpreter: int getOpcode(java.lang.String)>(wordTemp), 794) => (<fi.helsinki.cs.titokone.SymbolicInterpreter: int getOpcode(java.lang.String)>, command#2 = virtualinvoke command#2.<java.lang.String: java.lang.String toUpperCase()>(), 68) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, fieldEnd#11 = virtualinvoke symbolicOpcode.<java.lang.String: int indexOf(java.lang.String)>(';'), 771) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, fieldEnd#11 = virtualinvoke symbolicOpcode.<java.lang.String: int indexOf(java.lang.String)>(';'), 771) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "registerName#2 = virtualinvoke registerName.<java.lang.String: java.lang.String trim()>()",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.SymbolicInterpreter",
+					"method": "<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)>",
+					"line": 100
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.SymbolicInterpreter",
+	"method": "<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)>",
+	"line": 100
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isLatin1()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isLatin1()>",
+	"line": 4821
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0)",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 852
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isLatin1()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isLatin1()>",
+	"line": 4821
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = this.<java.lang.String: byte coder>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean isLatin1()>",
+					"line": 4821
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0), 852)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286), 852)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack185 = virtualinvoke addressingMode.<java.lang.String: boolean equals(java.lang.Object)>('='),989,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack185 = virtualinvoke addressingMode.<java.lang.String: boolean equals(java.lang.Object)>('='), 989)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,if $stack185 != 0 goto $u34 = new fi.helsinki.cs.titokone.Message,989,SinkNode, path: ) SINK=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,address = '0',889,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack31 = virtualinvoke $stack30.<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)>(address), 948)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack190 = virtualinvoke address.<java.lang.String: boolean equals(java.lang.Object)>(''),989,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack190 = virtualinvoke address.<java.lang.String: boolean equals(java.lang.Object)>(''), 989))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "address = '0'",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 889
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 889
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 989
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0)",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 852
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 989
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 989
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "if $stack185 != 0 goto $u34 = new fi.helsinki.cs.titokone.Message",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 989
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0), 852)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286), 852)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) SINK=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,address = '0',889,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack31 = virtualinvoke $stack30.<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)>(address), 948)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,ret = $stack6,3780,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779) => (<java.lang.String: java.lang.String trim()>, ret = $stack6, 3780))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "address = '0'",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 889
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 889
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3780
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3779
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3780
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0)",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 852
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3780
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack3 = this.<java.lang.String: byte[] value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String trim()>",
+					"line": 3780
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0), 852)) => Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286),852,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, addressingMode = staticinvoke <java.lang.String: java.lang.String valueOf(char)>($stack286), 852)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) SINK=>BASE: Node(<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>,address = '0',889,SourceNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack31 = virtualinvoke $stack30.<fi.helsinki.cs.titokone.SymbolicInterpreter: int getRegisterId(java.lang.String)>(address), 948)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779)) => Node(<java.lang.String: java.lang.String trim()>,$stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(),3779,SinkNode, path: (<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>, $stack346 = virtualinvoke $stack344.<java.lang.String: java.lang.String trim()>(), 779) => (<java.lang.String: java.lang.String trim()>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3779))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "address = '0'",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 889
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 889
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3779
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack286 = virtualinvoke $stack285.<java.lang.String: char charAt(int)>(0)",
+				"location": {
+					"file": "",
+					"class": "fi.helsinki.cs.titokone.Compiler",
+					"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+					"line": 852
+				},
+				"stackTrace": [{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "fi.helsinki.cs.titokone.Compiler",
+	"method": "<fi.helsinki.cs.titokone.Compiler: java.lang.String[] parseLine(java.lang.String)>",
+	"line": 852
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3780
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String trim()>",
+	"line": 3779
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3)",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String trim()>",
+					"line": 3779
+				}
+			}
+		]
+	}
+}
+
+]

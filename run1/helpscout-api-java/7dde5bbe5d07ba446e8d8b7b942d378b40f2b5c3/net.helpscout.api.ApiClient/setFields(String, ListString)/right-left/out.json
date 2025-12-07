@@ -1,0 +1,85 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "l5 - l5",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "l5 = $stack24",
+				"location": {
+					"file": "",
+					"class": "net.helpscout.api.ApiClient",
+					"method": "setFields",
+					"line": 306
+				},
+				"stackTrace": [{
+	"class": "net.helpscout.api.ApiClient",
+	"method": "setFields",
+	"line": 306
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "l5 = $stack24",
+				"location": {
+					"file": "",
+					"class": "net.helpscout.api.ApiClient",
+					"method": "setFields",
+					"line": 306
+				},
+				"stackTrace": [{
+	"class": "net.helpscout.api.ApiClient",
+	"method": "setFields",
+	"line": 306
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "field - field",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "field = (java.lang.String) $stack15",
+				"location": {
+					"file": "",
+					"class": "net.helpscout.api.ApiClient",
+					"method": "setFields",
+					"line": 306
+				},
+				"stackTrace": [{
+	"class": "net.helpscout.api.ApiClient",
+	"method": "setFields",
+	"line": 306
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "field = (java.lang.String) $stack15",
+				"location": {
+					"file": "",
+					"class": "net.helpscout.api.ApiClient",
+					"method": "setFields",
+					"line": 306
+				},
+				"stackTrace": [{
+	"class": "net.helpscout.api.ApiClient",
+	"method": "setFields",
+	"line": 306
+}]
+			}
+		]
+	}
+}
+
+]

@@ -1,0 +1,83 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "l6 - l6",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "l6 = (java.lang.String) $stack37",
+				"location": {
+					"file": "",
+					"class": "com.fincatto.documentofiscal.utils.DFAssinaturaDigital",
+					"method": "assinarDocumento",
+					"line": 87
+				},
+				"stackTrace": [{
+	"class": "com.fincatto.documentofiscal.utils.DFAssinaturaDigital",
+	"method": "assinarDocumento",
+	"line": 87
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "l6 = (java.lang.String) $stack37",
+				"location": {
+					"file": "",
+					"class": "com.fincatto.documentofiscal.utils.DFAssinaturaDigital",
+					"method": "assinarDocumento",
+					"line": 87
+				},
+				"stackTrace": [{
+	"class": "com.fincatto.documentofiscal.utils.DFAssinaturaDigital",
+	"method": "assinarDocumento",
+	"line": 87
+}]
+			}
+		]
+	}
+}
+
+,
+
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <org.slf4j.Logger: void debug(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "l6 = (java.lang.String) $stack37",
+"location": {
+  "file": "",
+  "class": "com.fincatto.documentofiscal.utils.DFAssinaturaDigital",
+  "method": "<com.fincatto.documentofiscal.utils.DFAssinaturaDigital: void assinarDocumento(java.io.Reader,java.io.Writer,java.lang.String[])>",
+  "line": "87"
+},
+"stackTrace": [{
+"class": "com.fincatto.documentofiscal.utils.DFAssinaturaDigital",
+"method": "<com.fincatto.documentofiscal.utils.DFAssinaturaDigital: void assinarDocumento(java.io.Reader,java.io.Writer,java.lang.String[])>",
+"line": "87"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack38.<org.slf4j.Logger: void debug(java.lang.String,java.lang.Object)>('CN: {}', l6)",
+"location": {
+  "file": "",
+  "class": "com.fincatto.documentofiscal.utils.DFAssinaturaDigital",
+  "method": "<com.fincatto.documentofiscal.utils.DFAssinaturaDigital: void assinarDocumento(java.io.Reader,java.io.Writer,java.lang.String[])>",
+  "line": "88"
+},
+"stackTrace": [{
+"class": "com.fincatto.documentofiscal.utils.DFAssinaturaDigital",
+"method": "<com.fincatto.documentofiscal.utils.DFAssinaturaDigital: void assinarDocumento(java.io.Reader,java.io.Writer,java.lang.String[])>",
+"line": "88"}]
+}]
+}
+}
+
+]

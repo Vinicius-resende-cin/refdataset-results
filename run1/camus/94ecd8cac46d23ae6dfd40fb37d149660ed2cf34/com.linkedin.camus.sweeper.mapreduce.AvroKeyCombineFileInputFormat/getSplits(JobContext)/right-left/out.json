@@ -1,0 +1,85 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> - ArrayList.<java.util.ArrayList: java.lang.Object[] elementData>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.ArrayList",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "com.linkedin.camus.sweeper.mapreduce.AvroKeyCombineFileInputFormat",
+	"method": "getSplits",
+	"line": 44
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> = null",
+				"location": {
+					"file": "",
+					"class": "java.util.ArrayList",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "com.linkedin.camus.sweeper.mapreduce.AvroKeyCombineFileInputFormat",
+	"method": "getSplits",
+	"line": 44
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "splits - splits",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "splits = $stack13",
+				"location": {
+					"file": "",
+					"class": "com.linkedin.camus.sweeper.mapreduce.AvroKeyCombineFileInputFormat",
+					"method": "getSplits",
+					"line": 44
+				},
+				"stackTrace": [{
+	"class": "com.linkedin.camus.sweeper.mapreduce.AvroKeyCombineFileInputFormat",
+	"method": "getSplits",
+	"line": 44
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "splits = $stack13",
+				"location": {
+					"file": "",
+					"class": "com.linkedin.camus.sweeper.mapreduce.AvroKeyCombineFileInputFormat",
+					"method": "getSplits",
+					"line": 44
+				},
+				"stackTrace": [{
+	"class": "com.linkedin.camus.sweeper.mapreduce.AvroKeyCombineFileInputFormat",
+	"method": "getSplits",
+	"line": 44
+}]
+			}
+		]
+	}
+}
+
+]

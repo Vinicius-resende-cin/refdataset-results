@@ -1,0 +1,1667 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = null,358,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack10 = virtualinvoke $stack9.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property), 365)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 361
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "property = null",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 358
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 358
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 215
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>,359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field),359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 361
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 359
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 214
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>,359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field),359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 359
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 215
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>,359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field),359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>,359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field),359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 359
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 359
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 215
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack13 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack13 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack14 = virtualinvoke $stack13.<org.apache.maven.model.Model: java.util.List getDependencies()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack14 = virtualinvoke $stack13.<org.apache.maven.model.Model: java.util.List getDependencies()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,iterator = interfaceinvoke $stack14.<java.util.List: java.util.Iterator iterator()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, iterator = interfaceinvoke $stack14.<java.util.List: java.util.Iterator iterator()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack25 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack25 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,dependency = (org.apache.maven.model.Dependency) $stack25,229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, dependency = (org.apache.maven.model.Dependency) $stack25, 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,interfaceinvoke $stack12.<java.util.List: boolean add(java.lang.Object)>(dependency),230,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, interfaceinvoke $stack12.<java.util.List: boolean add(java.lang.Object)>(dependency), 230)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack13 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack13 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack14 = virtualinvoke $stack13.<org.apache.maven.model.Model: java.util.List getDependencies()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack14 = virtualinvoke $stack13.<org.apache.maven.model.Model: java.util.List getDependencies()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,iterator = interfaceinvoke $stack14.<java.util.List: java.util.Iterator iterator()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, iterator = interfaceinvoke $stack14.<java.util.List: java.util.Iterator iterator()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack25 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack25 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,dependency = (org.apache.maven.model.Dependency) $stack25,229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, dependency = (org.apache.maven.model.Dependency) $stack25, 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,interfaceinvoke $stack12.<java.util.List: boolean add(java.lang.Object)>(dependency),230,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, interfaceinvoke $stack12.<java.util.List: boolean add(java.lang.Object)>(dependency), 230))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 230
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 230
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "interfaceinvoke $stack12.<java.util.List: boolean add(java.lang.Object)>(dependency)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 230
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version),222,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version), 222)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version),222,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version), 222))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 222
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 222
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 222
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36),213,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId),220,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId), 220)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36),213,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId),220,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId), 220))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 361
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 213
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 220
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 213
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 220
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 220
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>,359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field),359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36),213,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId),220,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId), 220)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = null,358,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack10 = virtualinvoke $stack9.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property), 365)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36),213,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId),220,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId), 220))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "property = null",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 358
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 358
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 213
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 220
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 359
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 213
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 220
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 220
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>,359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field),359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version),222,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version), 222)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version),222,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version), 222))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>()",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 366
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 222
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 359
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 222
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 222
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = null,358,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack10 = virtualinvoke $stack9.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property), 365)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36),213,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId),220,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId), 220)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36),213,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId),220,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId), 220))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>()",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 366
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 213
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 220
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "property = null",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 358
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 358
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 213
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 220
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke dependency.<org.apache.maven.model.Dependency: void setArtifactId(java.lang.String)>(artifactId)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 220
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId),221,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId), 221)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId),221,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId), 221))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>()",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 366
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 221
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 221
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 221
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack13 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack13 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack14 = virtualinvoke $stack13.<org.apache.maven.model.Model: java.util.List getDependencies()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack14 = virtualinvoke $stack13.<org.apache.maven.model.Model: java.util.List getDependencies()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,iterator = interfaceinvoke $stack14.<java.util.List: java.util.Iterator iterator()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, iterator = interfaceinvoke $stack14.<java.util.List: java.util.Iterator iterator()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack25 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack25 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,dependency = (org.apache.maven.model.Dependency) $stack25,229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, dependency = (org.apache.maven.model.Dependency) $stack25, 229)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack13 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack13 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 229)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack14 = virtualinvoke $stack13.<org.apache.maven.model.Model: java.util.List getDependencies()>(),229,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack14 = virtualinvoke $stack13.<org.apache.maven.model.Model: java.util.List getDependencies()>(), 229))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 229
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "dependency = (org.apache.maven.model.Dependency) $stack25",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 229
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack32 = virtualinvoke $stack31.<org.apache.maven.model.Model: java.util.List getDependencies()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack32 = virtualinvoke $stack31.<org.apache.maven.model.Model: java.util.List getDependencies()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,iterator = interfaceinvoke $stack32.<java.util.List: java.util.Iterator iterator()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, iterator = interfaceinvoke $stack32.<java.util.List: java.util.Iterator iterator()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack35 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack35 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,dependency = (org.apache.maven.model.Dependency) $stack35,211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, dependency = (org.apache.maven.model.Dependency) $stack35, 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack36 = virtualinvoke dependency.<org.apache.maven.model.Dependency: java.lang.String getArtifactId()>(),213,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack36 = virtualinvoke dependency.<org.apache.maven.model.Dependency: java.lang.String getArtifactId()>(), 213)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = null,358,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack10 = virtualinvoke $stack9.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property), 365)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36),213,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "property = null",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 358
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 358
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 213
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 213
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack36 = virtualinvoke dependency.<org.apache.maven.model.Dependency: java.lang.String getArtifactId()>()",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 213
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = null,358,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack10 = virtualinvoke $stack9.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property), 365)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId),221,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId), 221)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>,359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field),359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId),221,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId), 221))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 359
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 221
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "property = null",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 358
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 358
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 221
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 221
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = null,358,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack10 = virtualinvoke $stack9.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property), 365)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>,359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field),359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 359
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "property = null",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 358
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 358
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 214
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack32 = virtualinvoke $stack31.<org.apache.maven.model.Model: java.util.List getDependencies()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack32 = virtualinvoke $stack31.<org.apache.maven.model.Model: java.util.List getDependencies()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,iterator = interfaceinvoke $stack32.<java.util.List: java.util.Iterator iterator()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, iterator = interfaceinvoke $stack32.<java.util.List: java.util.Iterator iterator()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack35 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack35 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,dependency = (org.apache.maven.model.Dependency) $stack35,211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, dependency = (org.apache.maven.model.Dependency) $stack35, 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,interfaceinvoke $stack12.<java.util.List: boolean add(java.lang.Object)>(dependency),224,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, interfaceinvoke $stack12.<java.util.List: boolean add(java.lang.Object)>(dependency), 224)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack32 = virtualinvoke $stack31.<org.apache.maven.model.Model: java.util.List getDependencies()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack32 = virtualinvoke $stack31.<org.apache.maven.model.Model: java.util.List getDependencies()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,iterator = interfaceinvoke $stack32.<java.util.List: java.util.Iterator iterator()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, iterator = interfaceinvoke $stack32.<java.util.List: java.util.Iterator iterator()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack35 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack35 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,dependency = (org.apache.maven.model.Dependency) $stack35,211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, dependency = (org.apache.maven.model.Dependency) $stack35, 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,interfaceinvoke $stack12.<java.util.List: boolean add(java.lang.Object)>(dependency),224,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, interfaceinvoke $stack12.<java.util.List: boolean add(java.lang.Object)>(dependency), 224))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 224
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 224
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "interfaceinvoke $stack12.<java.util.List: boolean add(java.lang.Object)>(dependency)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 224
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack32 = virtualinvoke $stack31.<org.apache.maven.model.Model: java.util.List getDependencies()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack32 = virtualinvoke $stack31.<org.apache.maven.model.Model: java.util.List getDependencies()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,iterator = interfaceinvoke $stack32.<java.util.List: java.util.Iterator iterator()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, iterator = interfaceinvoke $stack32.<java.util.List: java.util.Iterator iterator()>(), 211)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>,$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>,339,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack31 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack32 = virtualinvoke $stack31.<org.apache.maven.model.Model: java.util.List getDependencies()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack32 = virtualinvoke $stack31.<org.apache.maven.model.Model: java.util.List getDependencies()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,iterator = interfaceinvoke $stack32.<java.util.List: java.util.Iterator iterator()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, iterator = interfaceinvoke $stack32.<java.util.List: java.util.Iterator iterator()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,$stack35 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(),211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, $stack35 = interfaceinvoke iterator.<java.util.Iterator: java.lang.Object next()>(), 211)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,dependency = (org.apache.maven.model.Dependency) $stack35,211,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, dependency = (org.apache.maven.model.Dependency) $stack35, 211))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model mavenModel>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+					"line": 339
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>",
+	"line": 339
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 211
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "iterator = interfaceinvoke $stack32.<java.util.List: java.util.Iterator iterator()>()",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 211
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>,359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field),359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId),221,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId), 221)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = null,358,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack10 = virtualinvoke $stack9.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property), 365)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId),221,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId), 221))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "property = null",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 358
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 358
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 221
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 359
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 221
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke dependency.<org.apache.maven.model.Dependency: void setGroupId(java.lang.String)>(groupId)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 221
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>,359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field),359,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, matcher = virtualinvoke $stack5.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(field), 359)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1),361,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, property = virtualinvoke matcher.<java.util.regex.Matcher: java.lang.String group(int)>(1), 361)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37),214,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37), 214))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack5 = <com.slackworks.naether.maven.Project: java.util.regex.Pattern propertyPattern>",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 359
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 359
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 361
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack11 = virtualinvoke this.<com.slackworks.naether.maven.Project: org.apache.maven.model.Model getMavenModel()>()",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 366
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 214
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "groupId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack37)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 214
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,property = null,358,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack10 = virtualinvoke $stack9.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property), 365)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version),222,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version), 222)) SINK=>BASE: Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213) => (<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>, $stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>(), 366)) => Node(<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>,$stack13 = virtualinvoke $stack12.<java.util.Properties: java.lang.String getProperty(java.lang.String)>(property),366,SourceNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, artifactId = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack36), 213)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38),215,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, version = specialinvoke this.<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>($stack38), 215)) => Node(<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>,virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version),222,SinkNode, path: (<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>, virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version), 222))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack12 = virtualinvoke $stack11.<org.apache.maven.model.Model: java.util.Properties getProperties()>()",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 366
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 222
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "property = null",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+					"line": 358
+				},
+				"stackTrace": [{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 358
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.lang.String substituteProperty(java.lang.String)>",
+	"line": 366
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 215
+},{
+	"class": "com.slackworks.naether.maven.Project",
+	"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+	"line": 222
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke dependency.<org.apache.maven.model.Dependency: void setVersion(java.lang.String)>(version)",
+				"location": {
+					"file": "",
+					"class": "com.slackworks.naether.maven.Project",
+					"method": "<com.slackworks.naether.maven.Project: java.util.List getDependencies(java.util.List,boolean)>",
+					"line": 222
+				}
+			}
+		]
+	}
+}
+
+]

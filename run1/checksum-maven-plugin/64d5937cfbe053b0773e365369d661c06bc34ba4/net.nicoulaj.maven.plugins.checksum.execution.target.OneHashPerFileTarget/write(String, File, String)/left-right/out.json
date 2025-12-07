@@ -1,0 +1,470 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()> - <net.nicoulaj.maven.plugins.checksum.artifacts.ArtifactListener: void artifactCreated(java.io.File,java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File file>",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile",
+  "method": "<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+"line": "108"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack11 = virtualinvoke file.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>()",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+  "line": "108"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+"line": "108"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack25 = virtualinvoke $stack11.<java.io.File: java.io.File getParentFile()>()",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+  "line": "108"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+"line": "108"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack20 = virtualinvoke $stack25.<java.io.File: java.lang.String getPath()>()",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$u1 = new java.io.File",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+"line": "111"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke artifactListener.<net.nicoulaj.maven.plugins.checksum.artifacts.ArtifactListener: void artifactCreated(java.io.File,java.lang.String)>($u1, $stack27)",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+  "line": "115"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+"line": "115"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: java.io.File outputDirectory> - <net.nicoulaj.maven.plugins.checksum.artifacts.ArtifactListener: void artifactCreated(java.io.File,java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack25 = this.<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: java.io.File outputDirectory>",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+  "line": "108"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+"line": "108"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack20 = virtualinvoke $stack25.<java.io.File: java.lang.String getPath()>()",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+"line": "111"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$u1 = new java.io.File",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+  "line": "111"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+"line": "111"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke artifactListener.<net.nicoulaj.maven.plugins.checksum.artifacts.ArtifactListener: void artifactCreated(java.io.File,java.lang.String)>($u1, $stack27)",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+  "line": "115"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+"line": "115"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack25 = virtualinvoke $stack11.<java.io.File: java.io.File getParentFile()>(),108,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack25 = virtualinvoke $stack11.<java.io.File: java.io.File getParentFile()>(), 108)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack20 = virtualinvoke $stack25.<java.io.File: java.lang.String getPath()>(),111,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack20 = virtualinvoke $stack25.<java.io.File: java.lang.String getPath()>(), 111)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$u1 = new java.io.File,111,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, specialinvoke $u1.<java.io.File: void <init>(java.lang.String,java.lang.String)>($stack20, $stack30), 111)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,specialinvoke $u1.<java.io.File: void <init>(java.lang.String,java.lang.String)>($stack20, $stack30),111,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, specialinvoke $u1.<java.io.File: void <init>(java.lang.String,java.lang.String)>($stack20, $stack30), 111)) SINK=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>,this.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: java.util.Map digesters> = $stack1,45,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack12 = staticinvoke <net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory getInstance()>(), 109) => (<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory getInstance()>, specialinvoke $stack2.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>(), 66) => (<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>, this.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: java.util.Map digesters> = $stack1, 45)) => Node(<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>,$stack4 = this.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: java.util.Map digesters>,82,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm), 109) => (<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>, $stack4 = this.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: java.util.Map digesters>, 82)) => Node(<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>,$stack5 = interfaceinvoke $stack4.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm),82,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm), 109) => (<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>, $stack5 = interfaceinvoke $stack4.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm), 82)) => Node(<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>,digester = (net.nicoulaj.maven.plugins.checksum.digest.FileDigester) $stack5,82,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm), 109)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm),109,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm), 109)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack27 = interfaceinvoke $stack13.<net.nicoulaj.maven.plugins.checksum.digest.FileDigester: java.lang.String getFileExtension()>(),109,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack27 = interfaceinvoke $stack13.<net.nicoulaj.maven.plugins.checksum.digest.FileDigester: java.lang.String getFileExtension()>(), 109)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack17 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack17 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack18 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack27),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack18 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack27), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack30 = virtualinvoke $stack18.<java.lang.StringBuilder: java.lang.String toString()>(),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack30 = virtualinvoke $stack18.<java.lang.StringBuilder: java.lang.String toString()>(), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,specialinvoke $u1.<java.io.File: void <init>(java.lang.String,java.lang.String)>($stack20, $stack30),111,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, specialinvoke $u1.<java.io.File: void <init>(java.lang.String,java.lang.String)>($stack20, $stack30), 111))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "this.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: java.util.Map digesters> = $stack1",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+					"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>",
+					"line": 45
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+	"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>",
+	"line": 45
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+	"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>",
+	"line": 82
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+	"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>",
+	"line": 82
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+	"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>",
+	"line": 82
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 109
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 109
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 111
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack25 = virtualinvoke $stack11.<java.io.File: java.io.File getParentFile()>()",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+					"line": 108
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 108
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 111
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 111
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 111
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke $u1.<java.io.File: void <init>(java.lang.String,java.lang.String)>($stack20, $stack30)",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+					"line": 111
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>,$stack1 = this.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File file>,45,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack11 = virtualinvoke file.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>(), 108)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack15 = virtualinvoke file.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>(),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack15 = virtualinvoke file.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>(), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack16 = virtualinvoke $stack15.<java.io.File: java.lang.String getName()>(),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack16 = virtualinvoke $stack15.<java.io.File: java.lang.String getName()>(), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$u0 = new java.lang.StringBuilder,110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack17 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack17 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16), 110)) SINK=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory getInstance()>,$stack2 = new net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory,66,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack12 = staticinvoke <net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory getInstance()>(), 109) => (<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory getInstance()>, specialinvoke $stack2.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>(), 66)) => Node(<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>,this := @this: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory,-1,SimpleNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack12 = staticinvoke <net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory getInstance()>(), 109) => (<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory getInstance()>, specialinvoke $stack2.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>(), 66)) => Node(<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>,this.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: java.util.Map digesters> = $stack1,45,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack12 = staticinvoke <net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory getInstance()>(), 109) => (<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory getInstance()>, specialinvoke $stack2.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>(), 66) => (<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>, this.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: java.util.Map digesters> = $stack1, 45)) => Node(<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>,$stack4 = this.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: java.util.Map digesters>,82,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm), 109) => (<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>, $stack4 = this.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: java.util.Map digesters>, 82)) => Node(<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>,$stack5 = interfaceinvoke $stack4.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm),82,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm), 109) => (<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>, $stack5 = interfaceinvoke $stack4.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm), 82)) => Node(<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>,digester = (net.nicoulaj.maven.plugins.checksum.digest.FileDigester) $stack5,82,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm), 109)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm),109,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm), 109)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack27 = interfaceinvoke $stack13.<net.nicoulaj.maven.plugins.checksum.digest.FileDigester: java.lang.String getFileExtension()>(),109,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack27 = interfaceinvoke $stack13.<net.nicoulaj.maven.plugins.checksum.digest.FileDigester: java.lang.String getFileExtension()>(), 109)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack17 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack17 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack18 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack27),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack18 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack27), 110))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack2 = new net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+					"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory getInstance()>",
+					"line": 66
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+	"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory getInstance()>",
+	"line": 66
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+	"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>",
+	"line": -1
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+	"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: void <init>()>",
+	"line": 45
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+	"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>",
+	"line": 82
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+	"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>",
+	"line": 82
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+	"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>",
+	"line": 82
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 109
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 109
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File file>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile",
+					"method": "<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>",
+					"line": 45
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile",
+	"method": "<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>",
+	"line": 45
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack17 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16)",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+					"line": 110
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>,$stack1 = this.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File file>,45,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack11 = virtualinvoke file.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>(), 108)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack15 = virtualinvoke file.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>(),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack15 = virtualinvoke file.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>(), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack16 = virtualinvoke $stack15.<java.io.File: java.lang.String getName()>(),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack16 = virtualinvoke $stack15.<java.io.File: java.lang.String getName()>(), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$u0 = new java.lang.StringBuilder,110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack17 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack17 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack18 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack27),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack18 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack27), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack30 = virtualinvoke $stack18.<java.lang.StringBuilder: java.lang.String toString()>(),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack30 = virtualinvoke $stack18.<java.lang.StringBuilder: java.lang.String toString()>(), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,specialinvoke $u1.<java.io.File: void <init>(java.lang.String,java.lang.String)>($stack20, $stack30),111,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, specialinvoke $u1.<java.io.File: void <init>(java.lang.String,java.lang.String)>($stack20, $stack30), 111)) SINK=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>,digester = (net.nicoulaj.maven.plugins.checksum.digest.FileDigester) $stack5,82,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm), 109)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm),109,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack13 = virtualinvoke $stack12.<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>(algorithm), 109)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack27 = interfaceinvoke $stack13.<net.nicoulaj.maven.plugins.checksum.digest.FileDigester: java.lang.String getFileExtension()>(),109,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack27 = interfaceinvoke $stack13.<net.nicoulaj.maven.plugins.checksum.digest.FileDigester: java.lang.String getFileExtension()>(), 109)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack17 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack17 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack18 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack27),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack18 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack27), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,$stack30 = virtualinvoke $stack18.<java.lang.StringBuilder: java.lang.String toString()>(),110,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, $stack30 = virtualinvoke $stack18.<java.lang.StringBuilder: java.lang.String toString()>(), 110)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>,specialinvoke $u1.<java.io.File: void <init>(java.lang.String,java.lang.String)>($stack20, $stack30),111,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>, specialinvoke $u1.<java.io.File: void <init>(java.lang.String,java.lang.String)>($stack20, $stack30), 111))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "digester = (net.nicoulaj.maven.plugins.checksum.digest.FileDigester) $stack5",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+					"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>",
+					"line": 82
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory",
+	"method": "<net.nicoulaj.maven.plugins.checksum.digest.DigesterFactory: net.nicoulaj.maven.plugins.checksum.digest.FileDigester getFileDigester(java.lang.String)>",
+	"line": 82
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 109
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 109
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 111
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File file>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile",
+					"method": "<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>",
+					"line": 45
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile",
+	"method": "<net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile: java.io.File getFile()>",
+	"line": 45
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 110
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+	"line": 111
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke $u1.<java.io.File: void <init>(java.lang.String,java.lang.String)>($stack20, $stack30)",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.OneHashPerFileTarget: void write(java.lang.String,net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile,java.lang.String)>",
+					"line": 111
+				}
+			}
+		]
+	}
+}
+
+]

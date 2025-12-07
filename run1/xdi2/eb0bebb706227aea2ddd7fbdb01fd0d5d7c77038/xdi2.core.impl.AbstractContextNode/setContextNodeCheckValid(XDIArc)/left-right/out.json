@@ -1,0 +1,559 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack3 = <xdi2.core.constants.XDIConstants: xdi2.core.syntax.XDIAddress XDI_ADD_ROOT>,727,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>,this := @this: xdi2.core.syntax.XDIIdentifier,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>,$stack1 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>,53,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,$stack5 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>,37,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, $stack5 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>, 37)) SINK=>BASE: Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack11 = new xdi2.core.impl.DummyContextNode,732,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, specialinvoke $stack11.<xdi2.core.impl.DummyContextNode: void <init>(xdi2.core.Graph,xdi2.core.ContextNode,xdi2.core.syntax.XDIArc,java.lang.Iterable,java.lang.Iterable,xdi2.core.LiteralNode)>($stack12, this, XDIarc, null, null, null), 732)) => Node(<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,$stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(),35,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,object := @parameter0: java.lang.Object,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,other = (xdi2.core.syntax.XDIIdentifier) object,35,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, other = (xdi2.core.syntax.XDIIdentifier) object, 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,$stack6 = other.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>,37,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, $stack6 = other.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>, 37))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack11 = new xdi2.core.impl.DummyContextNode",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.impl.AbstractContextNode",
+					"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+					"line": 732
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 732
+},{
+	"class": "xdi2.core.features.nodetypes.XdiAbstractContext",
+	"method": "<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": 35
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 35
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 37
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack3 = <xdi2.core.constants.XDIConstants: xdi2.core.syntax.XDIAddress XDI_ADD_ROOT>",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.impl.AbstractContextNode",
+					"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+					"line": 727
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 727
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>",
+	"line": -1
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>",
+	"line": 53
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 37
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack5 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.syntax.XDIIdentifier",
+					"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+					"line": 37
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack3 = <xdi2.core.constants.XDIConstants: xdi2.core.syntax.XDIAddress XDI_ADD_ROOT>,727,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>,this := @this: xdi2.core.syntax.XDIIdentifier,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>,$stack1 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>,53,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,$stack8 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>,39,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, $stack8 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>, 39)) SINK=>BASE: Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack11 = new xdi2.core.impl.DummyContextNode,732,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, specialinvoke $stack11.<xdi2.core.impl.DummyContextNode: void <init>(xdi2.core.Graph,xdi2.core.ContextNode,xdi2.core.syntax.XDIArc,java.lang.Iterable,java.lang.Iterable,xdi2.core.LiteralNode)>($stack12, this, XDIarc, null, null, null), 732)) => Node(<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,$stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(),35,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,object := @parameter0: java.lang.Object,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,other = (xdi2.core.syntax.XDIIdentifier) object,35,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, other = (xdi2.core.syntax.XDIIdentifier) object, 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,$stack7 = other.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>,39,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, $stack7 = other.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>, 39))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack11 = new xdi2.core.impl.DummyContextNode",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.impl.AbstractContextNode",
+					"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+					"line": 732
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 732
+},{
+	"class": "xdi2.core.features.nodetypes.XdiAbstractContext",
+	"method": "<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": 35
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 35
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 39
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack3 = <xdi2.core.constants.XDIConstants: xdi2.core.syntax.XDIAddress XDI_ADD_ROOT>",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.impl.AbstractContextNode",
+					"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+					"line": 727
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 727
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>",
+	"line": -1
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>",
+	"line": 53
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 39
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack8 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.syntax.XDIIdentifier",
+					"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+					"line": 39
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>,$stack1 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>,53,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,$stack11 = virtualinvoke this.<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>(),32,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, $stack11 = virtualinvoke this.<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>(), 32)) SINK=>BASE: Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack11 = new xdi2.core.impl.DummyContextNode,732,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, specialinvoke $stack11.<xdi2.core.impl.DummyContextNode: void <init>(xdi2.core.Graph,xdi2.core.ContextNode,xdi2.core.syntax.XDIArc,java.lang.Iterable,java.lang.Iterable,xdi2.core.LiteralNode)>($stack12, this, XDIarc, null, null, null), 732)) => Node(<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,$stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(),35,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,object := @parameter0: java.lang.Object,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,$stack12 = virtualinvoke $stack11.<java.lang.String: boolean equals(java.lang.Object)>(object),32,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack11 = new xdi2.core.impl.DummyContextNode",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.impl.AbstractContextNode",
+					"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+					"line": 732
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 732
+},{
+	"class": "xdi2.core.features.nodetypes.XdiAbstractContext",
+	"method": "<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": 35
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 32
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.syntax.XDIIdentifier",
+					"method": "<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>",
+					"line": 53
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>",
+	"line": 53
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 32
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack11 = virtualinvoke this.<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>()",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.syntax.XDIIdentifier",
+					"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+					"line": 32
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>,$stack1 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>,53,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(),727,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5),1863,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5), 1863)) SINK=>BASE: Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack11 = new xdi2.core.impl.DummyContextNode,732,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, specialinvoke $stack11.<xdi2.core.impl.DummyContextNode: void <init>(xdi2.core.Graph,xdi2.core.ContextNode,xdi2.core.syntax.XDIArc,java.lang.Iterable,java.lang.Iterable,xdi2.core.LiteralNode)>($stack12, this, XDIarc, null, null, null), 732)) => Node(<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,$stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(),35,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,object := @parameter0: java.lang.Object,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,other = (xdi2.core.syntax.XDIIdentifier) object,35,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, other = (xdi2.core.syntax.XDIIdentifier) object, 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,$stack7 = other.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>,39,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, $stack7 = other.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>, 39)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack5 = aString.<java.lang.String: byte[] value>,1863,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack5 = aString.<java.lang.String: byte[] value>, 1863))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack11 = new xdi2.core.impl.DummyContextNode",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.impl.AbstractContextNode",
+					"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+					"line": 732
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 732
+},{
+	"class": "xdi2.core.features.nodetypes.XdiAbstractContext",
+	"method": "<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": 35
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 35
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 39
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.syntax.XDIIdentifier",
+					"method": "<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>",
+					"line": 53
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: java.lang.String toString()>",
+	"line": 53
+},{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 727
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5)",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1863
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack3 = <xdi2.core.constants.XDIConstants: xdi2.core.syntax.XDIAddress XDI_ADD_ROOT>,727,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(),727,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5),1863,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5), 1863)) SINK=>BASE: Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack11 = new xdi2.core.impl.DummyContextNode,732,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, specialinvoke $stack11.<xdi2.core.impl.DummyContextNode: void <init>(xdi2.core.Graph,xdi2.core.ContextNode,xdi2.core.syntax.XDIArc,java.lang.Iterable,java.lang.Iterable,xdi2.core.LiteralNode)>($stack12, this, XDIarc, null, null, null), 732)) => Node(<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,$stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(),35,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,object := @parameter0: java.lang.Object,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,other = (xdi2.core.syntax.XDIIdentifier) object,35,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, other = (xdi2.core.syntax.XDIIdentifier) object, 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,$stack7 = other.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>,39,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, $stack7 = other.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>, 39)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack5 = aString.<java.lang.String: byte[] value>,1863,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack5 = aString.<java.lang.String: byte[] value>, 1863))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack11 = new xdi2.core.impl.DummyContextNode",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.impl.AbstractContextNode",
+					"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+					"line": 732
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 732
+},{
+	"class": "xdi2.core.features.nodetypes.XdiAbstractContext",
+	"method": "<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": 35
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 35
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 39
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack3 = <xdi2.core.constants.XDIConstants: xdi2.core.syntax.XDIAddress XDI_ADD_ROOT>",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.impl.AbstractContextNode",
+					"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+					"line": 727
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 727
+},{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 727
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5)",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1863
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack3 = <xdi2.core.constants.XDIConstants: xdi2.core.syntax.XDIAddress XDI_ADD_ROOT>,727,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(),727,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack5 = virtualinvoke $stack3.<xdi2.core.syntax.XDIAddress: java.lang.String toString()>(), 727)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861)) SINK=>BASE: Node(<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>,$stack11 = new xdi2.core.impl.DummyContextNode,732,SourceNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, specialinvoke $stack11.<xdi2.core.impl.DummyContextNode: void <init>(xdi2.core.Graph,xdi2.core.ContextNode,xdi2.core.syntax.XDIArc,java.lang.Iterable,java.lang.Iterable,xdi2.core.LiteralNode)>($stack12, this, XDIarc, null, null, null), 732)) => Node(<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,contextNode := @parameter0: xdi2.core.ContextNode,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40)) => Node(<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>,$stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(),35,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack2 = interfaceinvoke contextNode.<xdi2.core.ContextNode: xdi2.core.syntax.XDIArc getXDIArc()>(), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,object := @parameter0: java.lang.Object,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,other = (xdi2.core.syntax.XDIIdentifier) object,35,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, other = (xdi2.core.syntax.XDIIdentifier) object, 35)) => Node(<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>,$stack7 = other.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>,39,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack13 = staticinvoke <xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>($stack11), 733) => (<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>, $stack1 = staticinvoke <xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>(contextNode), 40) => (<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>, $stack3 = virtualinvoke $stack1.<xdi2.core.syntax.XDIAddress: boolean equals(java.lang.Object)>($stack2), 35) => (<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>, $stack7 = other.<xdi2.core.syntax.XDIIdentifier: java.lang.String string>, 39)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>, $stack6 = virtualinvoke $stack5.<java.lang.String: boolean equals(java.lang.Object)>($stack4), 727) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack11 = new xdi2.core.impl.DummyContextNode",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.impl.AbstractContextNode",
+					"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+					"line": 732
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 732
+},{
+	"class": "xdi2.core.features.nodetypes.XdiAbstractContext",
+	"method": "<xdi2.core.features.nodetypes.XdiAbstractContext: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": -1
+},{
+	"class": "xdi2.core.features.nodetypes.XdiCommonVariable",
+	"method": "<xdi2.core.features.nodetypes.XdiCommonVariable: boolean isValid(xdi2.core.ContextNode)>",
+	"line": 35
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 35
+},{
+	"class": "xdi2.core.syntax.XDIIdentifier",
+	"method": "<xdi2.core.syntax.XDIIdentifier: boolean equals(java.lang.Object)>",
+	"line": 39
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack3 = <xdi2.core.constants.XDIConstants: xdi2.core.syntax.XDIAddress XDI_ADD_ROOT>",
+				"location": {
+					"file": "",
+					"class": "xdi2.core.impl.AbstractContextNode",
+					"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+					"line": 727
+				},
+				"stackTrace": [{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 727
+},{
+	"class": "xdi2.core.impl.AbstractContextNode",
+	"method": "<xdi2.core.impl.AbstractContextNode: void setContextNodeCheckValid(xdi2.core.syntax.XDIArc)>",
+	"line": 727
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack10 = this.<java.lang.String: byte coder>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1861
+				}
+			}
+		]
+	}
+}
+
+]

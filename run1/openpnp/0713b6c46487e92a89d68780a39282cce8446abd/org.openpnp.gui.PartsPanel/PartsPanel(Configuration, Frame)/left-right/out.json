@@ -1,0 +1,60 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "Throwable.<java.lang.Throwable: java.lang.Object backtrace> - Throwable.<java.lang.Throwable: java.lang.Object backtrace>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "Throwable.<java.lang.Throwable: java.lang.Object backtrace> = null",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.PartsPanel$3",
+	"method": "valueChanged",
+	"line": 202
+},{
+	"class": "org.openpnp.model.Configuration",
+	"method": "get",
+	"line": 82
+},{
+	"class": "java.lang.Error",
+	"method": "<init>",
+	"line": 67
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "Throwable.<java.lang.Throwable: java.lang.Object backtrace> = null",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.PartsPanel$3",
+	"method": "valueChanged",
+	"line": 214
+},{
+	"class": "org.openpnp.model.Configuration",
+	"method": "get",
+	"line": 82
+},{
+	"class": "java.lang.Error",
+	"method": "<init>",
+	"line": 67
+}]
+			}
+		]
+	}
+}
+
+]

@@ -1,0 +1,44 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "datagrams - datagrams",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "datagrams = newarray (java.nio.ByteBuffer)[$stack6]",
+				"location": {
+					"file": "",
+					"class": "org.graylog2.GelfMessage",
+					"method": "toDatagrams",
+					"line": 83
+				},
+				"stackTrace": [{
+	"class": "org.graylog2.GelfMessage",
+	"method": "toDatagrams",
+	"line": 83
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "datagrams = newarray (java.nio.ByteBuffer)[$stack6]",
+				"location": {
+					"file": "",
+					"class": "org.graylog2.GelfMessage",
+					"method": "toDatagrams",
+					"line": 83
+				},
+				"stackTrace": [{
+	"class": "org.graylog2.GelfMessage",
+	"method": "toDatagrams",
+	"line": 83
+}]
+			}
+		]
+	}
+}
+
+]

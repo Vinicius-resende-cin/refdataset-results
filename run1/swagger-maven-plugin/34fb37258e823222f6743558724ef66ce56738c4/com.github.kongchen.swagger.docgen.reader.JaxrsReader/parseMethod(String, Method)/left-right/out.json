@@ -1,0 +1,39 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.parameters.Parameter replaceArrayModelForOctetStream(io.swagger.models.Operation,io.swagger.models.parameters.Parameter)> - <io.swagger.models.Operation: io.swagger.models.Operation parameter(io.swagger.models.parameters.Parameter)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "parameter = specialinvoke this.<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.parameters.Parameter replaceArrayModelForOctetStream(io.swagger.models.Operation,io.swagger.models.parameters.Parameter)>($u0, parameter)",
+"location": {
+  "file": "",
+  "class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+  "method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>",
+  "line": "470"
+},
+"stackTrace": [{
+"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>",
+"line": "470"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $u0.<io.swagger.models.Operation: io.swagger.models.Operation parameter(io.swagger.models.parameters.Parameter)>(parameter)",
+"location": {
+  "file": "",
+  "class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+  "method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>",
+  "line": "471"
+},
+"stackTrace": [{
+"class": "com.github.kongchen.swagger.docgen.reader.JaxrsReader",
+"method": "<com.github.kongchen.swagger.docgen.reader.JaxrsReader: io.swagger.models.Operation parseMethod(java.lang.String,java.lang.reflect.Method)>",
+"line": "471"}]
+}]
+}
+}
+
+]

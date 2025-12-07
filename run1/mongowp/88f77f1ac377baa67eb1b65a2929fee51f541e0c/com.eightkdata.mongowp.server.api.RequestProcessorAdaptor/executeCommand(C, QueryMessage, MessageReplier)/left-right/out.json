@@ -1,0 +1,87 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack24 = <com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: com.eightkdata.mongowp.fields.IntField ERR_CODE>,194,SourceNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack29 = virtualinvoke $u8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.IntField,int)>($stack24, $stack26), 195)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack29 = virtualinvoke $u8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.IntField,int)>($stack24, $stack26),195,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack29 = virtualinvoke $u8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.IntField,int)>($stack24, $stack26), 195)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack33 = virtualinvoke $stack29.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack27, $stack28),196,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack33 = virtualinvoke $stack29.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack27, $stack28), 196)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack34 = virtualinvoke $stack33.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack31, $stack32),197,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack34 = virtualinvoke $stack33.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack31, $stack32), 197)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,bson = virtualinvoke $stack34.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(),197,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, bson = virtualinvoke $stack34.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(), 197)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson),200,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson), 200)) SINK=>BASE: Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$u6 = new com.eightkdata.mongowp.utils.BsonDocumentBuilder,183,SourceNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, specialinvoke $u6.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: void <init>(com.eightkdata.mongowp.bson.BsonDocument)>(bson), 183)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack45 = virtualinvoke $u6.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack43, $stack44),185,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack45 = virtualinvoke $u6.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack43, $stack44), 185)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,bson = virtualinvoke $stack45.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(),185,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, bson = virtualinvoke $stack45.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(), 185)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson),200,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson), 200))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$u6 = new com.eightkdata.mongowp.utils.BsonDocumentBuilder",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+					"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+					"line": 183
+				},
+				"stackTrace": [{
+	"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+	"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+	"line": 183
+},{
+	"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+	"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+	"line": 185
+},{
+	"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+	"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+	"line": 185
+},{
+	"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+	"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+	"line": 200
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack24 = <com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: com.eightkdata.mongowp.fields.IntField ERR_CODE>",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+					"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+					"line": 194
+				},
+				"stackTrace": [{
+	"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+	"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+	"line": 194
+},{
+	"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+	"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+	"line": 195
+},{
+	"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+	"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+	"line": 196
+},{
+	"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+	"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+	"line": 197
+},{
+	"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+	"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+	"line": 197
+},{
+	"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+	"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+	"line": 200
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson)",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+					"method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+					"line": 200
+				}
+			}
+		]
+	}
+}
+
+]

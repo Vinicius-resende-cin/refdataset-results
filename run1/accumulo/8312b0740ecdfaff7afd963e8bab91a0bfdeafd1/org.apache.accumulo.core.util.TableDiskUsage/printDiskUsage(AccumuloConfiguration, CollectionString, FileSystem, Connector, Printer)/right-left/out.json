@@ -1,0 +1,134 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "<java.lang.String: java.io.ObjectStreamField[] serialPersistentFields> - <java.lang.String: java.io.ObjectStreamField[] serialPersistentFields>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "<java.lang.String: java.io.ObjectStreamField[] serialPersistentFields> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<clinit>",
+					"line": 237
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 244
+},{
+	"class": "java.lang.String",
+	"method": "<clinit>",
+	"line": 237
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "<java.lang.String: java.io.ObjectStreamField[] serialPersistentFields> = $stack0",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<clinit>",
+					"line": 237
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 244
+},{
+	"class": "java.lang.String",
+	"method": "<clinit>",
+	"line": 237
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "l8 - l8",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "l8 = $stack37",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "printDiskUsage",
+					"line": 242
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 242
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "l8 = $stack37",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "printDiskUsage",
+					"line": 242
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 242
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "entry - entry",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "entry = (java.util.Map$Entry) $stack13",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "printDiskUsage",
+					"line": 242
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 242
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "entry = (java.util.Map$Entry) $stack13",
+				"location": {
+					"file": "",
+					"class": "org.apache.accumulo.core.util.TableDiskUsage",
+					"method": "printDiskUsage",
+					"line": 242
+				},
+				"stackTrace": [{
+	"class": "org.apache.accumulo.core.util.TableDiskUsage",
+	"method": "printDiskUsage",
+	"line": 242
+}]
+			}
+		]
+	}
+}
+
+]

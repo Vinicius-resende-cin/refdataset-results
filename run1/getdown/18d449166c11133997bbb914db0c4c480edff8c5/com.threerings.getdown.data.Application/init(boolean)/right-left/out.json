@@ -1,0 +1,495 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.util.Map: java.lang.Object get(java.lang.Object)> - <java.io.File: void <init>(java.io.File,java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = interfaceinvoke $stack2.<java.util.Map: java.lang.Object get(java.lang.Object)>(name)",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String)>",
+  "line": "232"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "583"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String)>",
+"line": "232"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = (java.lang.String) $stack3",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String)>",
+  "line": "232"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "583"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "value = virtualinvoke this.<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String)>(name)",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String[] getList(java.lang.String)>",
+  "line": "313"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "710"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String[] getList(java.lang.String)>",
+"line": "313"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack3 = staticinvoke <com.threerings.getdown.util.StringUtil: java.lang.String[] parseStringArray(java.lang.String)>(value)",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String[] getList(java.lang.String)>",
+  "line": "314"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "710"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack229 = virtualinvoke config.<com.threerings.getdown.util.Config: java.lang.String[] getList(java.lang.String)>('auxgroups')",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+  "line": "710"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "710"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "pct#93 = $stack229[l11]",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+  "line": "710"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "710"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack168 = new java.lang.StringBuilder",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+  "line": "715"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "715"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack169 = virtualinvoke $stack168.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(pct#93)",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+  "line": "715"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "715"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack170 = virtualinvoke $stack169.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('.resource')",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+  "line": "715"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "715"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack172 = virtualinvoke $stack170.<java.lang.StringBuilder: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+  "line": "715"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "715"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "name := @parameter1: java.lang.String",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: void parseResources(com.threerings.getdown.util.Config,java.lang.String,java.util.EnumSet,java.util.List)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "699"},{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: void parseResources(com.threerings.getdown.util.Config,java.lang.String,java.util.EnumSet,java.util.List)>",
+"line": "1678"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "rsrcs = virtualinvoke config.<com.threerings.getdown.util.Config: java.lang.String[] getMultiValue(java.lang.String)>(name)",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: void parseResources(com.threerings.getdown.util.Config,java.lang.String,java.util.EnumSet,java.util.List)>",
+  "line": "1678"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "699"},{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: void parseResources(com.threerings.getdown.util.Config,java.lang.String,java.util.EnumSet,java.util.List)>",
+"line": "1678"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "rsrc = rsrcs[l8]",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: void parseResources(com.threerings.getdown.util.Config,java.lang.String,java.util.EnumSet,java.util.List)>",
+  "line": "1682"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "699"},{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: void parseResources(com.threerings.getdown.util.Config,java.lang.String,java.util.EnumSet,java.util.List)>",
+"line": "1682"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "path := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: com.threerings.getdown.data.Resource createResource(java.lang.String,java.util.EnumSet)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "699"},{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: void parseResources(com.threerings.getdown.util.Config,java.lang.String,java.util.EnumSet,java.util.List)>",
+"line": "1684"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "path := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: java.io.File getLocalPath(java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "560"},{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: java.io.File getLocalPath(java.lang.String)>",
+"line": "804"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $stack2.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack3, path)",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: java.io.File getLocalPath(java.lang.String)>",
+  "line": "804"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "560"},{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: java.io.File getLocalPath(java.lang.String)>",
+"line": "804"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.threerings.getdown.util.Config: java.util.Map _data> - <com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<com.threerings.getdown.util.Config: java.util.Map _data>",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String)>",
+  "line": "232"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "583"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String)>",
+"line": "232"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack4 = this.<com.threerings.getdown.util.Config: java.util.Map _data>",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+  "line": "239"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "627"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+"line": "239"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack5 = interfaceinvoke $stack4.<java.util.Map: java.lang.Object get(java.lang.Object)>(name)",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+  "line": "239"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "627"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+"line": "239"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "value = (java.lang.String) $stack5",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+  "line": "239"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "627"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+"line": "239"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = value",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+  "line": "240"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "627"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack53 = virtualinvoke config.<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>('java_local_dir', 'java_vm')",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.data.Application",
+  "method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+  "line": "659"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "659"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.threerings.getdown.util.Config: java.util.Map _data> - <com.threerings.getdown.util.Config: java.util.Map _data>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<com.threerings.getdown.util.Config: java.util.Map _data>",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String)>",
+  "line": "232"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "583"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String)>",
+"line": "232"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack4 = this.<com.threerings.getdown.util.Config: java.util.Map _data>",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+  "line": "239"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "627"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+"line": "239"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.threerings.getdown.util.Config: java.util.Map _data> - <com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = this.<com.threerings.getdown.util.Config: java.util.Map _data>",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String)>",
+  "line": "232"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "583"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String)>",
+"line": "232"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack4 = this.<com.threerings.getdown.util.Config: java.util.Map _data>",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+  "line": "239"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "627"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+"line": "239"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack5 = interfaceinvoke $stack4.<java.util.Map: java.lang.Object get(java.lang.Object)>(name)",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+  "line": "239"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "627"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+"line": "239"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "value = (java.lang.String) $stack5",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+  "line": "239"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "627"},{
+"class": "com.threerings.getdown.util.Config",
+"method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+"line": "239"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = value",
+"location": {
+  "file": "",
+  "class": "com.threerings.getdown.util.Config",
+  "method": "<com.threerings.getdown.util.Config: java.lang.String getString(java.lang.String,java.lang.String)>",
+  "line": "240"
+},
+"stackTrace": [{
+"class": "com.threerings.getdown.data.Application",
+"method": "<com.threerings.getdown.data.Application: com.threerings.getdown.util.Config init(boolean)>",
+"line": "627"}]
+}]
+}
+}
+
+]

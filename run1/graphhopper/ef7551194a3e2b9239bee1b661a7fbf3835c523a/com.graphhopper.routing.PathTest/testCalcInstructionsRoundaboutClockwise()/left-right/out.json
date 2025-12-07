@@ -1,0 +1,109 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.graphhopper.routing.Dijkstra: void <init>(com.graphhopper.storage.Graph,com.graphhopper.routing.util.FlagEncoder,com.graphhopper.routing.util.Weighting,com.graphhopper.routing.util.TraversalMode)> - <org.junit.Assert: void assertEquals(double,double,double)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new com.graphhopper.routing.Dijkstra",
+"location": {
+  "file": "",
+  "class": "com.graphhopper.routing.PathTest",
+  "method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+  "line": "482"
+},
+"stackTrace": [{
+"class": "com.graphhopper.routing.PathTest",
+"method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+"line": "482"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "p = virtualinvoke $u1.<com.graphhopper.routing.Dijkstra: com.graphhopper.routing.Path calcPath(int,int)>(1, 8)",
+"location": {
+  "file": "",
+  "class": "com.graphhopper.routing.PathTest",
+  "method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+  "line": "483"
+},
+"stackTrace": [{
+"class": "com.graphhopper.routing.PathTest",
+"method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+"line": "483"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "wayList = virtualinvoke p.<com.graphhopper.routing.Path: com.graphhopper.util.InstructionList calcInstructions(com.graphhopper.util.Translation)>($stack16)",
+"location": {
+  "file": "",
+  "class": "com.graphhopper.routing.PathTest",
+  "method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+  "line": "485"
+},
+"stackTrace": [{
+"class": "com.graphhopper.routing.PathTest",
+"method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+"line": "485"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack21 = virtualinvoke wayList.<com.graphhopper.util.InstructionList: com.graphhopper.util.Instruction get(int)>(1)",
+"location": {
+  "file": "",
+  "class": "com.graphhopper.routing.PathTest",
+  "method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+  "line": "493"
+},
+"stackTrace": [{
+"class": "com.graphhopper.routing.PathTest",
+"method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+"line": "493"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "instr = (com.graphhopper.util.RoundaboutInstruction) $stack21",
+"location": {
+  "file": "",
+  "class": "com.graphhopper.routing.PathTest",
+  "method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+  "line": "493"
+},
+"stackTrace": [{
+"class": "com.graphhopper.routing.PathTest",
+"method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+"line": "493"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack22 = virtualinvoke instr.<com.graphhopper.util.RoundaboutInstruction: double getTurnAngle()>()",
+"location": {
+  "file": "",
+  "class": "com.graphhopper.routing.PathTest",
+  "method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+  "line": "494"
+},
+"stackTrace": [{
+"class": "com.graphhopper.routing.PathTest",
+"method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+"line": "494"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "staticinvoke <org.junit.Assert: void assertEquals(double,double,double)>(delta, $stack22, 0.01)",
+"location": {
+  "file": "",
+  "class": "com.graphhopper.routing.PathTest",
+  "method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+  "line": "494"
+},
+"stackTrace": [{
+"class": "com.graphhopper.routing.PathTest",
+"method": "<com.graphhopper.routing.PathTest: void testCalcInstructionsRoundaboutClockwise()>",
+"line": "494"}]
+}]
+}
+}
+
+]

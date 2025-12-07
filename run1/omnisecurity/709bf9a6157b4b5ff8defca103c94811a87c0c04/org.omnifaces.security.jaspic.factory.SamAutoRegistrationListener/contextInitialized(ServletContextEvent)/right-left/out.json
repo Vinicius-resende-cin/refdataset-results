@@ -1,0 +1,105 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<org.omnifaces.security.jaspic.config.AuthStacksBuilder$StackBuilder: java.lang.String name> - this.<org.omnifaces.security.jaspic.config.AuthStacksBuilder$StackBuilder: java.lang.String name>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<org.omnifaces.security.jaspic.config.AuthStacksBuilder$StackBuilder: java.lang.String name> = name",
+				"location": {
+					"file": "",
+					"class": "org.omnifaces.security.jaspic.config.AuthStacksBuilder$StackBuilder",
+					"method": "name",
+					"line": 45
+				},
+				"stackTrace": [{
+	"class": "org.omnifaces.security.jaspic.factory.SamAutoRegistrationListener",
+	"method": "contextInitialized",
+	"line": 76
+},{
+	"class": "org.omnifaces.security.jaspic.config.AuthStacksBuilder$StackBuilder",
+	"method": "name",
+	"line": 45
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<org.omnifaces.security.jaspic.config.AuthStacksBuilder$StackBuilder: java.lang.String name> = $stack18",
+				"location": {
+					"file": "",
+					"class": "org.omnifaces.security.jaspic.config.AuthStacksBuilder$StackBuilder",
+					"method": "add",
+					"line": 60
+				},
+				"stackTrace": [{
+	"class": "org.omnifaces.security.jaspic.factory.SamAutoRegistrationListener",
+	"method": "contextInitialized",
+	"line": 82
+},{
+	"class": "org.omnifaces.security.jaspic.config.AuthStacksBuilder$StackBuilder",
+	"method": "add",
+	"line": 60
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "AuthStacks.<org.omnifaces.security.jaspic.config.AuthStacks: java.lang.String defaultStackName> - this.<org.omnifaces.security.jaspic.config.AuthStacks: java.lang.String defaultStackName>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "AuthStacks.<org.omnifaces.security.jaspic.config.AuthStacks: java.lang.String defaultStackName> = null",
+				"location": {
+					"file": "",
+					"class": "org.omnifaces.security.jaspic.config.AuthStacks",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.omnifaces.security.jaspic.factory.SamAutoRegistrationListener",
+	"method": "contextInitialized",
+	"line": 72
+},{
+	"class": "org.omnifaces.security.jaspic.config.AuthStacksBuilder",
+	"method": "<init>",
+	"line": 23
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<org.omnifaces.security.jaspic.config.AuthStacks: java.lang.String defaultStackName> = defaultStackName",
+				"location": {
+					"file": "",
+					"class": "org.omnifaces.security.jaspic.config.AuthStacks",
+					"method": "setDefaultStackName",
+					"line": 33
+				},
+				"stackTrace": [{
+	"class": "org.omnifaces.security.jaspic.factory.SamAutoRegistrationListener",
+	"method": "contextInitialized",
+	"line": 82
+},{
+	"class": "org.omnifaces.security.jaspic.config.AuthStacksBuilder$StackBuilder",
+	"method": "add",
+	"line": 63
+},{
+	"class": "org.omnifaces.security.jaspic.config.AuthStacks",
+	"method": "setDefaultStackName",
+	"line": 33
+}]
+			}
+		]
+	}
+}
+
+]

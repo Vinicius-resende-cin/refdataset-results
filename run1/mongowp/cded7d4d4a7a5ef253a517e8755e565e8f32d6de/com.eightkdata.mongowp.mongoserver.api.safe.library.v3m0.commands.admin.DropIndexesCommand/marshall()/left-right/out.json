@@ -1,0 +1,350 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String collection> - <com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String collection>",
+"location": {
+  "file": "",
+  "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+  "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+  "line": "122"
+},
+"stackTrace": [{
+"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+"line": "122"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack8 = virtualinvoke $stack4.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack3, $stack5)",
+"location": {
+  "file": "",
+  "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+  "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+  "line": "123"
+},
+"stackTrace": [{
+"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+"line": "123"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.eightkdata.mongowp.fields.StringField: void <init>(java.lang.String)> - <com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = new com.eightkdata.mongowp.fields.StringField",
+"location": {
+  "file": "",
+  "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+  "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+  "line": "120"
+},
+"stackTrace": [{
+"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+"line": "120"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack8 = virtualinvoke $stack4.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack3, $stack5)",
+"location": {
+  "file": "",
+  "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+  "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+  "line": "123"
+},
+"stackTrace": [{
+"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+"line": "123"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack3 = new com.eightkdata.mongowp.fields.StringField,120,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, specialinvoke $stack3.<com.eightkdata.mongowp.fields.StringField: void <init>(java.lang.String)>(aliasedAs), 120)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack8 = virtualinvoke $stack4.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack3, $stack5),123,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack8 = virtualinvoke $stack4.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack3, $stack5), 123)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6),124,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6), 124)) SINK=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>,123,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>, 123)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6),124,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6), 124))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 123
+				},
+				"stackTrace": [{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 123
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 124
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack3 = new com.eightkdata.mongowp.fields.StringField",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 120
+				},
+				"stackTrace": [{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 120
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 123
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 124
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6)",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 124
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack5 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String collection>,122,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack5 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String collection>, 122)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack8 = virtualinvoke $stack4.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack3, $stack5),123,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack8 = virtualinvoke $stack4.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack3, $stack5), 123)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6),124,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6), 124)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack10 = virtualinvoke $stack9.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(),121,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack10 = virtualinvoke $stack9.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(), 121)) SINK=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>,123,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>, 123)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6),124,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6), 124)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack10 = virtualinvoke $stack9.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(),121,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack10 = virtualinvoke $stack9.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(), 121))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 123
+				},
+				"stackTrace": [{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 123
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 124
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 121
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack5 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String collection>",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 122
+				},
+				"stackTrace": [{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 122
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 123
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 124
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 121
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack10 = virtualinvoke $stack9.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>()",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 121
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack5 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String collection>,122,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack5 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String collection>, 122)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack8 = virtualinvoke $stack4.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack3, $stack5),123,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack8 = virtualinvoke $stack4.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack3, $stack5), 123)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6),124,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6), 124)) SINK=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>,123,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>, 123)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6),124,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6), 124))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 123
+				},
+				"stackTrace": [{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 123
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 124
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack5 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String collection>",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 122
+				},
+				"stackTrace": [{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 122
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 123
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 124
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6)",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 124
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack3 = new com.eightkdata.mongowp.fields.StringField,120,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, specialinvoke $stack3.<com.eightkdata.mongowp.fields.StringField: void <init>(java.lang.String)>(aliasedAs), 120)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack8 = virtualinvoke $stack4.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack3, $stack5),123,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack8 = virtualinvoke $stack4.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack3, $stack5), 123)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6),124,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6), 124)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack10 = virtualinvoke $stack9.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(),121,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack10 = virtualinvoke $stack9.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(), 121)) SINK=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>,123,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>, 123)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6),124,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack9 = virtualinvoke $stack8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack7, $stack6), 124)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>,$stack10 = virtualinvoke $stack9.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(),121,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>, $stack10 = virtualinvoke $stack9.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(), 121))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack6 = this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: java.lang.String indexToDrop>",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 123
+				},
+				"stackTrace": [{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 123
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 124
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 121
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack3 = new com.eightkdata.mongowp.fields.StringField",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 120
+				},
+				"stackTrace": [{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 120
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 123
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 124
+},{
+	"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+	"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+	"line": 121
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack10 = virtualinvoke $stack9.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>()",
+				"location": {
+					"file": "",
+					"class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument",
+					"method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.commands.admin.DropIndexesCommand$DropIndexesArgument: com.eightkdata.mongowp.bson.BsonDocument marshall(java.lang.String)>",
+					"line": 121
+				}
+			}
+		]
+	}
+}
+
+]

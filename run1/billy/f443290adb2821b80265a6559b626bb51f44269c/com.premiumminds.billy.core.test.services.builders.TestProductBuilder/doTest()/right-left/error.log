@@ -1,0 +1,115 @@
+SLF4J: No SLF4J providers were found.
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+SLF4J: Class path contains SLF4J bindings targeting slf4j-api versions 1.7.x or earlier.
+SLF4J: Ignoring binding found at [jar:file:/mnt/d/Arquivos/Documentos/IC/repos/InView/GithubApp/ssm/dependencies/soot-analysis-0.2.1-SNAPSHOT-jar-with-dependencies.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See https://www.slf4j.org/codes.html#ignoredBindings for an explanation.
+java.lang.RuntimeException: java.util.concurrent.ExecutionException: java.lang.Exception: Error: The path '/mnt/d/Arquivos/Documentos/IC/InView/Estudo/refdataset/ref-dataset/billy/f443290adb2821b80265a6559b626bb51f44269c/original-without-dependencies/merge/*' does not exist.
+	at soot.SourceLocator.getClassSourceType(SourceLocator.java:358)
+	at soot.SourceLocator.lookupInClassPath(SourceLocator.java:686)
+	at soot.asm.AsmClassProvider.find(AsmClassProvider.java:40)
+	at soot.SourceLocator.getClassSource(SourceLocator.java:232)
+	at soot.Scene.tryLoadClass(Scene.java:963)
+	at soot.Scene.loadBasicClasses(Scene.java:1780)
+	at soot.Scene.loadNecessaryClasses(Scene.java:1899)
+	at br.unb.cic.analysis.SootWrapper.configureSootOptionsToRunInterproceduralOverrideAssignmentAnalysis(SootWrapper.java:75)
+	at br.unb.cic.analysis.Main.runOverrideAssignmentAnalysis(Main.java:360)
+	at br.unb.cic.analysis.Main.runAnalysis(Main.java:252)
+	at br.unb.cic.analysis.Main.main(Main.java:80)
+Caused by: java.util.concurrent.ExecutionException: java.lang.Exception: Error: The path '/mnt/d/Arquivos/Documentos/IC/InView/Estudo/refdataset/ref-dataset/billy/f443290adb2821b80265a6559b626bb51f44269c/original-without-dependencies/merge/*' does not exist.
+	at com.google.common.util.concurrent.AbstractFuture.getDoneValue(AbstractFuture.java:592)
+	at com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:551)
+	at com.google.common.util.concurrent.AbstractFuture$TrustedFuture.get(AbstractFuture.java:111)
+	at com.google.common.util.concurrent.Uninterruptibles.getUninterruptibly(Uninterruptibles.java:247)
+	at com.google.common.cache.LocalCache$Segment.getAndRecordStats(LocalCache.java:2345)
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2313)
+	at com.google.common.cache.LocalCache$Segment.lockedGetOrLoad(LocalCache.java:2189)
+	at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2079)
+	at com.google.common.cache.LocalCache.get(LocalCache.java:4011)
+	at com.google.common.cache.LocalCache.getOrLoad(LocalCache.java:4034)
+	at com.google.common.cache.LocalCache$LocalLoadingCache.get(LocalCache.java:5010)
+	at soot.SourceLocator.getClassSourceType(SourceLocator.java:356)
+	... 10 more
+Caused by: java.lang.Exception: Error: The path '/mnt/d/Arquivos/Documentos/IC/InView/Estudo/refdataset/ref-dataset/billy/f443290adb2821b80265a6559b626bb51f44269c/original-without-dependencies/merge/*' does not exist.
+	at soot.SourceLocator$1.load(SourceLocator.java:112)
+	at soot.SourceLocator$1.load(SourceLocator.java:107)
+	at com.google.common.cache.LocalCache$LoadingValueReference.loadFuture(LocalCache.java:3570)
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2312)
+	... 16 more
+SLF4J: No SLF4J providers were found.
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+SLF4J: Class path contains SLF4J bindings targeting slf4j-api versions 1.7.x or earlier.
+SLF4J: Ignoring binding found at [jar:file:/mnt/d/Arquivos/Documentos/IC/repos/InView/GithubApp/ssm/dependencies/soot-analysis-0.2.1-SNAPSHOT-jar-with-dependencies.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See https://www.slf4j.org/codes.html#ignoredBindings for an explanation.
+java.lang.RuntimeException: java.util.concurrent.ExecutionException: java.lang.Exception: Error: The path '/mnt/d/Arquivos/Documentos/IC/InView/Estudo/refdataset/ref-dataset/billy/f443290adb2821b80265a6559b626bb51f44269c/original-without-dependencies/merge/*' does not exist.
+	at soot.SourceLocator.getClassSourceType(SourceLocator.java:358)
+	at soot.SourceLocator.lookupInClassPath(SourceLocator.java:686)
+	at soot.asm.AsmClassProvider.find(AsmClassProvider.java:40)
+	at soot.SourceLocator.getClassSource(SourceLocator.java:232)
+	at soot.Scene.tryLoadClass(Scene.java:963)
+	at soot.Scene.loadBasicClasses(Scene.java:1780)
+	at soot.Scene.loadNecessaryClasses(Scene.java:1899)
+	at br.unb.cic.soot.svfa.SootConfiguration.configureSoot(SootConfiguration.scala:63)
+	at br.unb.cic.analysis.Main.runDFPAnalysis(Main.java:450)
+	at br.unb.cic.analysis.Main.runAnalysis(Main.java:261)
+	at br.unb.cic.analysis.Main.main(Main.java:80)
+Caused by: java.util.concurrent.ExecutionException: java.lang.Exception: Error: The path '/mnt/d/Arquivos/Documentos/IC/InView/Estudo/refdataset/ref-dataset/billy/f443290adb2821b80265a6559b626bb51f44269c/original-without-dependencies/merge/*' does not exist.
+	at com.google.common.util.concurrent.AbstractFuture.getDoneValue(AbstractFuture.java:592)
+	at com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:551)
+	at com.google.common.util.concurrent.AbstractFuture$TrustedFuture.get(AbstractFuture.java:111)
+	at com.google.common.util.concurrent.Uninterruptibles.getUninterruptibly(Uninterruptibles.java:247)
+	at com.google.common.cache.LocalCache$Segment.getAndRecordStats(LocalCache.java:2345)
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2313)
+	at com.google.common.cache.LocalCache$Segment.lockedGetOrLoad(LocalCache.java:2189)
+	at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2079)
+	at com.google.common.cache.LocalCache.get(LocalCache.java:4011)
+	at com.google.common.cache.LocalCache.getOrLoad(LocalCache.java:4034)
+	at com.google.common.cache.LocalCache$LocalLoadingCache.get(LocalCache.java:5010)
+	at soot.SourceLocator.getClassSourceType(SourceLocator.java:356)
+	... 10 more
+Caused by: java.lang.Exception: Error: The path '/mnt/d/Arquivos/Documentos/IC/InView/Estudo/refdataset/ref-dataset/billy/f443290adb2821b80265a6559b626bb51f44269c/original-without-dependencies/merge/*' does not exist.
+	at soot.SourceLocator$1.load(SourceLocator.java:112)
+	at soot.SourceLocator$1.load(SourceLocator.java:107)
+	at com.google.common.cache.LocalCache$LoadingValueReference.loadFuture(LocalCache.java:3570)
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2312)
+	... 16 more
+SLF4J: No SLF4J providers were found.
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+SLF4J: Class path contains SLF4J bindings targeting slf4j-api versions 1.7.x or earlier.
+SLF4J: Ignoring binding found at [jar:file:/mnt/d/Arquivos/Documentos/IC/repos/InView/GithubApp/ssm/dependencies/soot-analysis-0.2.1-SNAPSHOT-jar-with-dependencies.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See https://www.slf4j.org/codes.html#ignoredBindings for an explanation.
+java.lang.RuntimeException: java.util.concurrent.ExecutionException: java.lang.Exception: Error: The path '/mnt/d/Arquivos/Documentos/IC/InView/Estudo/refdataset/ref-dataset/billy/f443290adb2821b80265a6559b626bb51f44269c/original-without-dependencies/merge/*' does not exist.
+	at soot.SourceLocator.getClassSourceType(SourceLocator.java:358)
+	at soot.SourceLocator.lookupInClassPath(SourceLocator.java:686)
+	at soot.asm.AsmClassProvider.find(AsmClassProvider.java:40)
+	at soot.SourceLocator.getClassSource(SourceLocator.java:232)
+	at soot.Scene.tryLoadClass(Scene.java:963)
+	at soot.Scene.loadBasicClasses(Scene.java:1780)
+	at soot.Scene.loadNecessaryClasses(Scene.java:1899)
+	at br.unb.cic.soot.svfa.SootConfiguration.configureSoot(SootConfiguration.scala:63)
+	at br.unb.cic.analysis.svfa.confluence.DFPConfluenceAnalysis.execute(DFPConfluenceAnalysis.java:139)
+	at br.unb.cic.analysis.Main.runDFPConfluenceAnalysis(Main.java:553)
+	at br.unb.cic.analysis.Main.runAnalysis(Main.java:243)
+	at br.unb.cic.analysis.Main.main(Main.java:80)
+Caused by: java.util.concurrent.ExecutionException: java.lang.Exception: Error: The path '/mnt/d/Arquivos/Documentos/IC/InView/Estudo/refdataset/ref-dataset/billy/f443290adb2821b80265a6559b626bb51f44269c/original-without-dependencies/merge/*' does not exist.
+	at com.google.common.util.concurrent.AbstractFuture.getDoneValue(AbstractFuture.java:592)
+	at com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:551)
+	at com.google.common.util.concurrent.AbstractFuture$TrustedFuture.get(AbstractFuture.java:111)
+	at com.google.common.util.concurrent.Uninterruptibles.getUninterruptibly(Uninterruptibles.java:247)
+	at com.google.common.cache.LocalCache$Segment.getAndRecordStats(LocalCache.java:2345)
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2313)
+	at com.google.common.cache.LocalCache$Segment.lockedGetOrLoad(LocalCache.java:2189)
+	at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2079)
+	at com.google.common.cache.LocalCache.get(LocalCache.java:4011)
+	at com.google.common.cache.LocalCache.getOrLoad(LocalCache.java:4034)
+	at com.google.common.cache.LocalCache$LocalLoadingCache.get(LocalCache.java:5010)
+	at soot.SourceLocator.getClassSourceType(SourceLocator.java:356)
+	... 11 more
+Caused by: java.lang.Exception: Error: The path '/mnt/d/Arquivos/Documentos/IC/InView/Estudo/refdataset/ref-dataset/billy/f443290adb2821b80265a6559b626bb51f44269c/original-without-dependencies/merge/*' does not exist.
+	at soot.SourceLocator$1.load(SourceLocator.java:112)
+	at soot.SourceLocator$1.load(SourceLocator.java:107)
+	at com.google.common.cache.LocalCache$LoadingValueReference.loadFuture(LocalCache.java:3570)
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2312)
+	... 17 more

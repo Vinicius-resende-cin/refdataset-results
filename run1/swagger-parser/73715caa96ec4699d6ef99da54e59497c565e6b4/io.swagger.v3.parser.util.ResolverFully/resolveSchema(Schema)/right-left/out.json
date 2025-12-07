@@ -1,0 +1,313 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "Schema.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions> - this.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "Schema.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions> = null",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 385
+},{
+	"class": "io.swagger.v3.parser.util.SchemaTypeUtil",
+	"method": "createSchema",
+	"line": 90
+},{
+	"class": "io.swagger.v3.oas.models.media.StringSchema",
+	"method": "<init>",
+	"line": 13
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions> = $stack9",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "addExtension",
+					"line": 2012
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 426
+},{
+	"class": "io.swagger.v3.oas.models.media.Schema",
+	"method": "addExtension",
+	"line": 2012
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "Schema.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions> - this.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "Schema.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions> = null",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 387
+},{
+	"class": "io.swagger.v3.oas.models.media.JsonSchema",
+	"method": "<init>",
+	"line": 11
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<io.swagger.v3.oas.models.media.Schema: java.util.Map extensions> = $stack9",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "addExtension",
+					"line": 2012
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 426
+},{
+	"class": "io.swagger.v3.oas.models.media.Schema",
+	"method": "addExtension",
+	"line": 2012
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "Schema.<io.swagger.v3.oas.models.media.Schema: java.util.Map properties> - this.<io.swagger.v3.oas.models.media.Schema: java.util.Map properties>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "Schema.<io.swagger.v3.oas.models.media.Schema: java.util.Map properties> = null",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 387
+},{
+	"class": "io.swagger.v3.oas.models.media.JsonSchema",
+	"method": "<init>",
+	"line": 11
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<io.swagger.v3.oas.models.media.Schema: java.util.Map properties> = properties",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "setProperties",
+					"line": 1162
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 432
+},{
+	"class": "io.swagger.v3.oas.models.media.Schema",
+	"method": "setProperties",
+	"line": 1162
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "Schema.<io.swagger.v3.oas.models.media.Schema: java.lang.String description> - this.<io.swagger.v3.oas.models.media.Schema: java.lang.String description>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "Schema.<io.swagger.v3.oas.models.media.Schema: java.lang.String description> = null",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 385
+},{
+	"class": "io.swagger.v3.parser.util.SchemaTypeUtil",
+	"method": "createSchema",
+	"line": 64
+},{
+	"class": "io.swagger.v3.oas.models.media.IntegerSchema",
+	"method": "<init>",
+	"line": 13
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<io.swagger.v3.oas.models.media.Schema: java.lang.String description> = description",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "setDescription",
+					"line": 1220
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 420
+},{
+	"class": "io.swagger.v3.oas.models.media.Schema",
+	"method": "setDescription",
+	"line": 1220
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "Schema.<io.swagger.v3.oas.models.media.Schema: java.lang.String description> - this.<io.swagger.v3.oas.models.media.Schema: java.lang.String description>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "Schema.<io.swagger.v3.oas.models.media.Schema: java.lang.String description> = null",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 387
+},{
+	"class": "io.swagger.v3.oas.models.media.JsonSchema",
+	"method": "<init>",
+	"line": 11
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<io.swagger.v3.oas.models.media.Schema: java.lang.String description> = description",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "setDescription",
+					"line": 1220
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 420
+},{
+	"class": "io.swagger.v3.oas.models.media.Schema",
+	"method": "setDescription",
+	"line": 1220
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<io.swagger.v3.oas.models.media.Schema: java.util.Map properties> - this.<io.swagger.v3.oas.models.media.Schema: java.util.Map properties>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<io.swagger.v3.oas.models.media.Schema: java.util.Map properties> = null",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "<init>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 385
+},{
+	"class": "io.swagger.v3.parser.util.SchemaTypeUtil",
+	"method": "createSchema",
+	"line": 62
+},{
+	"class": "io.swagger.v3.oas.models.media.IntegerSchema",
+	"method": "<init>",
+	"line": 13
+},{
+	"class": "io.swagger.v3.oas.models.media.Schema",
+	"method": "<init>",
+	"line": 54
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<io.swagger.v3.oas.models.media.Schema: java.util.Map properties> = properties",
+				"location": {
+					"file": "",
+					"class": "io.swagger.v3.oas.models.media.Schema",
+					"method": "setProperties",
+					"line": 1162
+				},
+				"stackTrace": [{
+	"class": "io.swagger.v3.parser.util.ResolverFully",
+	"method": "resolveSchema",
+	"line": 432
+},{
+	"class": "io.swagger.v3.oas.models.media.Schema",
+	"method": "setProperties",
+	"line": 1162
+}]
+			}
+		]
+	}
+}
+
+]

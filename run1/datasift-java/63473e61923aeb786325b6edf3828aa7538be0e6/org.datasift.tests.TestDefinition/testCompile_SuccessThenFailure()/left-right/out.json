@@ -1,0 +1,60 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<org.datasift.Definition: java.util.Date _created_at> - this.<org.datasift.Definition: java.util.Date _created_at>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<org.datasift.Definition: java.util.Date _created_at> = $stack14",
+				"location": {
+					"file": "",
+					"class": "org.datasift.Definition",
+					"method": "validate",
+					"line": 234
+				},
+				"stackTrace": [{
+	"class": "org.datasift.tests.TestDefinition",
+	"method": "testCompile_SuccessThenFailure",
+	"line": 265
+},{
+	"class": "org.datasift.Definition",
+	"method": "getTotalDPU",
+	"line": 198
+},{
+	"class": "org.datasift.Definition",
+	"method": "validate",
+	"line": 234
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<org.datasift.Definition: java.util.Date _created_at> = null",
+				"location": {
+					"file": "",
+					"class": "org.datasift.Definition",
+					"method": "clearHash",
+					"line": 154
+				},
+				"stackTrace": [{
+	"class": "org.datasift.tests.TestDefinition",
+	"method": "testCompile_SuccessThenFailure",
+	"line": 277
+},{
+	"class": "org.datasift.Definition",
+	"method": "set",
+	"line": 118
+},{
+	"class": "org.datasift.Definition",
+	"method": "clearHash",
+	"line": 154
+}]
+			}
+		]
+	}
+}
+
+]

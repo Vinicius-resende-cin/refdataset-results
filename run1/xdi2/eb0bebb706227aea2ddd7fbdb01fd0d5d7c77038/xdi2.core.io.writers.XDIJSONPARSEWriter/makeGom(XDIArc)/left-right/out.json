@@ -1,0 +1,67 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.google.gson.JsonPrimitive: void <init>(java.lang.String)> - <com.google.gson.JsonObject: void add(java.lang.String,com.google.gson.JsonElement)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new com.google.gson.JsonPrimitive",
+"location": {
+  "file": "",
+  "class": "xdi2.core.io.writers.XDIJSONPARSEWriter",
+  "method": "<xdi2.core.io.writers.XDIJSONPARSEWriter: com.google.gson.JsonElement makeGom(xdi2.core.syntax.XDIArc)>",
+  "line": "163"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONPARSEWriter",
+"method": "<xdi2.core.io.writers.XDIJSONPARSEWriter: com.google.gson.JsonElement makeGom(xdi2.core.syntax.XDIArc)>",
+"line": "163"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "gom = $u1",
+"location": {
+  "file": "",
+  "class": "xdi2.core.io.writers.XDIJSONPARSEWriter",
+  "method": "<xdi2.core.io.writers.XDIJSONPARSEWriter: com.google.gson.JsonElement makeGom(xdi2.core.syntax.XDIArc)>",
+  "line": "163"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONPARSEWriter",
+"method": "<xdi2.core.io.writers.XDIJSONPARSEWriter: com.google.gson.JsonElement makeGom(xdi2.core.syntax.XDIArc)>",
+"line": "163"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$r2 = (com.google.gson.JsonElement) gom",
+"location": {
+  "file": "",
+  "class": "xdi2.core.io.writers.XDIJSONPARSEWriter",
+  "method": "<xdi2.core.io.writers.XDIJSONPARSEWriter: com.google.gson.JsonElement makeGom(xdi2.core.syntax.XDIArc)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONPARSEWriter",
+"method": "<xdi2.core.io.writers.XDIJSONPARSEWriter: com.google.gson.JsonElement makeGom(xdi2.core.syntax.XDIArc)>",
+"line": "-1"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $u5.<com.google.gson.JsonObject: void add(java.lang.String,com.google.gson.JsonElement)>($stack10, $r2)",
+"location": {
+  "file": "",
+  "class": "xdi2.core.io.writers.XDIJSONPARSEWriter",
+  "method": "<xdi2.core.io.writers.XDIJSONPARSEWriter: com.google.gson.JsonElement makeGom(xdi2.core.syntax.XDIArc)>",
+  "line": "189"
+},
+"stackTrace": [{
+"class": "xdi2.core.io.writers.XDIJSONPARSEWriter",
+"method": "<xdi2.core.io.writers.XDIJSONPARSEWriter: com.google.gson.JsonElement makeGom(xdi2.core.syntax.XDIArc)>",
+"line": "189"}]
+}]
+}
+}
+
+]

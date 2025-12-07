@@ -1,0 +1,501 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: int access$000(org.commonjava.maven.ext.io.rest.DefaultTranslator)> - <org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: java.util.List chunk>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = x0.<org.commonjava.maven.ext.io.rest.DefaultTranslator: int initialRestMinSize>",
+"location": {
+  "file": "",
+  "class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+  "method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: int access$000(org.commonjava.maven.ext.io.rest.DefaultTranslator)>",
+  "line": "51"
+},
+"stackTrace": [{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+"line": "256"},{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: boolean canSplit()>",
+"line": "415"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack20 = staticinvoke <org.commonjava.maven.ext.io.rest.DefaultTranslator: int access$000(org.commonjava.maven.ext.io.rest.DefaultTranslator)>($stack19)",
+"location": {
+  "file": "",
+  "class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+  "method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: java.util.List split()>",
+  "line": "407"
+},
+"stackTrace": [{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+"line": "266"},{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: java.util.List split()>",
+"line": "407"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack22 = $stack21 * $stack20",
+"location": {
+  "file": "",
+  "class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+  "method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: java.util.List split()>",
+  "line": "407"
+},
+"stackTrace": [{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+"line": "266"},{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: java.util.List split()>",
+"line": "407"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack25 = interfaceinvoke $stack17.<java.util.List: java.util.List subList(int,int)>($stack23, $stack22)",
+"location": {
+  "file": "",
+  "class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+  "method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: java.util.List split()>",
+  "line": "407"
+},
+"stackTrace": [{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+"line": "266"},{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: java.util.List split()>",
+"line": "407"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "chunk := @parameter2: java.util.List",
+"location": {
+  "file": "",
+  "class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+  "method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: void <init>(org.commonjava.maven.ext.io.rest.DefaultTranslator,org.commonjava.maven.ext.io.rest.mapper.ReportGAVMapper,java.util.List,java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+"line": "244"},{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>",
+"line": "109"},{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>",
+"line": "165"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: java.util.List chunk> = chunk",
+"location": {
+  "file": "",
+  "class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+  "method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: void <init>(org.commonjava.maven.ext.io.rest.DefaultTranslator,org.commonjava.maven.ext.io.rest.mapper.ReportGAVMapper,java.util.List,java.lang.String)>",
+  "line": "354"
+},
+"stackTrace": [{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+"line": "244"},{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>",
+"line": "109"},{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>",
+"line": "165"},{
+"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: void <init>(org.commonjava.maven.ext.io.rest.DefaultTranslator,org.commonjava.maven.ext.io.rest.mapper.ReportGAVMapper,java.util.List,java.lang.String)>",
+"line": "354"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>,$stack1 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int status>,420,SourceNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack40 = virtualinvoke task.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>(), 256)) => Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>,$stack15 = virtualinvoke task.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>(),280,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack15 = virtualinvoke task.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>(), 280)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,i := @parameter0: int,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,specialinvoke $u0.<java.lang.Integer: void <init>(int)>(i),1083,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, specialinvoke $u0.<java.lang.Integer: void <init>(int)>(i), 1083)) SINK=>BASE: Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>,$stack34 = interfaceinvoke projects.<java.util.List: int size()>(),153,SourceNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, virtualinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>(projects, $stack8), 244) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>(projects, queue), 109) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>, $stack34 = interfaceinvoke projects.<java.util.List: int size()>(), 153)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,i := @parameter0: int,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,specialinvoke $u0.<java.lang.Integer: void <init>(int)>(i),1083,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, specialinvoke $u0.<java.lang.Integer: void <init>(int)>(i), 1083))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack34 = interfaceinvoke projects.<java.util.List: int size()>()",
+				"location": {
+					"file": "",
+					"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+					"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>",
+					"line": 153
+				},
+				"stackTrace": [{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>",
+	"line": 153
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": 1083
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int status>",
+				"location": {
+					"file": "",
+					"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+					"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>",
+					"line": 420
+				},
+				"stackTrace": [{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>",
+	"line": 420
+},{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+	"line": 280
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": 1083
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke $u0.<java.lang.Integer: void <init>(int)>(i)",
+				"location": {
+					"file": "",
+					"class": "java.lang.Integer",
+					"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+					"line": 1083
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>,$stack1 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int status>,420,SourceNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack40 = virtualinvoke task.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>(), 256)) => Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>,$stack15 = virtualinvoke task.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>(),280,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack15 = virtualinvoke task.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>(), 280)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,i := @parameter0: int,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,$stack4 = i + 128,1082,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082)) SINK=>BASE: Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>,$stack38 = interfaceinvoke projects.<java.util.List: int size()>(),147,SourceNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, virtualinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>(projects, $stack8), 244) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>(projects, queue), 109) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>, $stack38 = interfaceinvoke projects.<java.util.List: int size()>(), 147)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,i := @parameter0: int,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,$stack4 = i + 128,1082,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack38 = interfaceinvoke projects.<java.util.List: int size()>()",
+				"location": {
+					"file": "",
+					"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+					"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>",
+					"line": 147
+				},
+				"stackTrace": [{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>",
+	"line": 147
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": 1082
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int status>",
+				"location": {
+					"file": "",
+					"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+					"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>",
+					"line": 420
+				},
+				"stackTrace": [{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>",
+	"line": 420
+},{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+	"line": 280
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": 1082
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack4 = i + 128",
+				"location": {
+					"file": "",
+					"class": "java.lang.Integer",
+					"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+					"line": 1082
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>,$stack1 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int status>,420,SourceNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack40 = virtualinvoke task.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>(), 256)) => Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>,$stack21 = virtualinvoke task.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>(),290,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack21 = virtualinvoke task.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>(), 290)) => Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>,$stack23 = virtualinvoke $stack22.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack21),290,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack23 = virtualinvoke $stack22.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack21), 290)) => Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>,$stack25 = virtualinvoke $stack23.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' with message '),290,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack25 = virtualinvoke $stack23.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' with message '), 290)) => Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>,$stack26 = virtualinvoke $stack25.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack24),290,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack26 = virtualinvoke $stack25.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack24), 290)) => Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>,$stack27 = virtualinvoke $stack26.<java.lang.StringBuilder: java.lang.String toString()>(),290,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack27 = virtualinvoke $stack26.<java.lang.StringBuilder: java.lang.String toString()>(), 290)) => Node(<org.commonjava.maven.ext.io.rest.exception.RestException: void <init>(java.lang.String)>,msg := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke $stack28.<org.commonjava.maven.ext.io.rest.exception.RestException: void <init>(java.lang.String)>($stack36), 286)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void setOption(com.mashape.unirest.http.options.Option,java.lang.Object)>($stack4, $stack5), 88) => (<com.mashape.unirest.http.options.Options: void setOption(com.mashape.unirest.http.options.Option,java.lang.Object)>, specialinvoke $stack6.<java.lang.RuntimeException: void <init>(java.lang.String)>('You can\'t set custom timeouts when providing custom client implementations. Set the timeouts directly in your custom client configuration instead.'), 36) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void setOption(com.mashape.unirest.http.options.Option,java.lang.Object)>($stack4, $stack5), 88) => (<com.mashape.unirest.http.options.Options: void setOption(com.mashape.unirest.http.options.Option,java.lang.Object)>, specialinvoke $stack6.<java.lang.RuntimeException: void <init>(java.lang.String)>('You can\'t set custom timeouts when providing custom client implementations. Set the timeouts directly in your custom client configuration instead.'), 36) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) SINK=>BASE: Node(<org.commonjava.maven.ext.common.util.ListUtils: java.util.List partition(java.util.List,int)>,$stack4 = new java.lang.NullPointerException,57,SourceNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, virtualinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>(projects, $stack8), 244) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>(projects, queue), 109) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>, partition = staticinvoke <org.commonjava.maven.ext.common.util.ListUtils: java.util.List partition(java.util.List,int)>(projects, 128), 148) => (<org.commonjava.maven.ext.common.util.ListUtils: java.util.List partition(java.util.List,int)>, specialinvoke $stack4.<java.lang.NullPointerException: void <init>(java.lang.String)>('List must not be null'), 57)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, virtualinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>(projects, $stack8), 244) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>(projects, queue), 109) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>, partition = staticinvoke <org.commonjava.maven.ext.common.util.ListUtils: java.util.List partition(java.util.List,int)>(projects, 128), 148) => (<org.commonjava.maven.ext.common.util.ListUtils: java.util.List partition(java.util.List,int)>, specialinvoke $stack4.<java.lang.NullPointerException: void <init>(java.lang.String)>('List must not be null'), 57)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void setOption(com.mashape.unirest.http.options.Option,java.lang.Object)>($stack4, $stack5), 88) => (<com.mashape.unirest.http.options.Options: void setOption(com.mashape.unirest.http.options.Option,java.lang.Object)>, specialinvoke $stack6.<java.lang.RuntimeException: void <init>(java.lang.String)>('You can\'t set custom timeouts when providing custom client implementations. Set the timeouts directly in your custom client configuration instead.'), 36)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void setOption(com.mashape.unirest.http.options.Option,java.lang.Object)>($stack4, $stack5), 88) => (<com.mashape.unirest.http.options.Options: void setOption(com.mashape.unirest.http.options.Option,java.lang.Object)>, specialinvoke $stack6.<java.lang.RuntimeException: void <init>(java.lang.String)>('You can\'t set custom timeouts when providing custom client implementations. Set the timeouts directly in your custom client configuration instead.'), 36) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack4 = new java.lang.NullPointerException",
+				"location": {
+					"file": "",
+					"class": "org.commonjava.maven.ext.common.util.ListUtils",
+					"method": "<org.commonjava.maven.ext.common.util.ListUtils: java.util.List partition(java.util.List,int)>",
+					"line": 57
+				},
+				"stackTrace": [{
+	"class": "org.commonjava.maven.ext.common.util.ListUtils",
+	"method": "<org.commonjava.maven.ext.common.util.ListUtils: java.util.List partition(java.util.List,int)>",
+	"line": 57
+},{
+	"class": "java.lang.NullPointerException",
+	"method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": 63
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int status>",
+				"location": {
+					"file": "",
+					"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+					"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>",
+					"line": 420
+				},
+				"stackTrace": [{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator$Task",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator$Task: int getStatus()>",
+	"line": 420
+},{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+	"line": 290
+},{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+	"line": 290
+},{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+	"line": 290
+},{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+	"line": 290
+},{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+	"line": 290
+},{
+	"class": "org.commonjava.maven.ext.io.rest.exception.RestException",
+	"method": "<org.commonjava.maven.ext.io.rest.exception.RestException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": 63
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message)",
+				"location": {
+					"file": "",
+					"class": "java.lang.RuntimeException",
+					"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+					"line": 63
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>,$stack60 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: int retryDuration>,261,SourceNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack60 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: int retryDuration>, 261)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,i := @parameter0: int,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,specialinvoke $u0.<java.lang.Integer: void <init>(int)>(i),1083,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, specialinvoke $u0.<java.lang.Integer: void <init>(int)>(i), 1083)) SINK=>BASE: Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>,$stack34 = interfaceinvoke projects.<java.util.List: int size()>(),153,SourceNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, virtualinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>(projects, $stack8), 244) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>(projects, queue), 109) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>, $stack34 = interfaceinvoke projects.<java.util.List: int size()>(), 153)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,i := @parameter0: int,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,specialinvoke $u0.<java.lang.Integer: void <init>(int)>(i),1083,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, specialinvoke $u0.<java.lang.Integer: void <init>(int)>(i), 1083))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack34 = interfaceinvoke projects.<java.util.List: int size()>()",
+				"location": {
+					"file": "",
+					"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+					"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>",
+					"line": 153
+				},
+				"stackTrace": [{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void autoPartition(java.util.List,java.util.Queue)>",
+	"line": 153
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": 1083
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack60 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: int retryDuration>",
+				"location": {
+					"file": "",
+					"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+					"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+					"line": 261
+				},
+				"stackTrace": [{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+	"line": 261
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": 1083
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke $u0.<java.lang.Integer: void <init>(int)>(i)",
+				"location": {
+					"file": "",
+					"class": "java.lang.Integer",
+					"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+					"line": 1083
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>,$stack60 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: int retryDuration>,261,SourceNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, $stack60 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: int retryDuration>, 261)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,i := @parameter0: int,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,$stack4 = i + 128,1082,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082)) SINK=>BASE: Node(<org.commonjava.maven.ext.io.rest.DefaultTranslator: void userDefinedPartition(java.util.List,java.util.Queue)>,$stack11 = interfaceinvoke queue.<java.util.Queue: int size()>(),139,SourceNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, virtualinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>(projects, $stack8), 244) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void partition(java.util.List,java.util.Queue)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void userDefinedPartition(java.util.List,java.util.Queue)>(projects, queue), 113) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void userDefinedPartition(java.util.List,java.util.Queue)>, $stack11 = interfaceinvoke queue.<java.util.Queue: int size()>(), 139)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,i := @parameter0: int,-1,SimpleNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082)) => Node(<java.lang.Integer: java.lang.Integer valueOf(int)>,$stack4 = i + 128,1082,SinkNode, path: (<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>, specialinvoke this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>($stack6), 239) => (<org.commonjava.maven.ext.io.rest.DefaultTranslator: void init(com.mashape.unirest.http.ObjectMapper)>, staticinvoke <com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>(30000L, 600000L), 100) => (<com.mashape.unirest.http.Unirest: void setTimeouts(long,long)>, staticinvoke <com.mashape.unirest.http.options.Options: void refresh()>(), 92) => (<com.mashape.unirest.http.options.Options: void refresh()>, maxTotal = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(200), 58) => (<java.lang.Integer: java.lang.Integer valueOf(int)>, $stack4 = i + 128, 1082))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack11 = interfaceinvoke queue.<java.util.Queue: int size()>()",
+				"location": {
+					"file": "",
+					"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+					"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void userDefinedPartition(java.util.List,java.util.Queue)>",
+					"line": 139
+				},
+				"stackTrace": [{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: void userDefinedPartition(java.util.List,java.util.Queue)>",
+	"line": 139
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": 1082
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack60 = this.<org.commonjava.maven.ext.io.rest.DefaultTranslator: int retryDuration>",
+				"location": {
+					"file": "",
+					"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+					"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+					"line": 261
+				},
+				"stackTrace": [{
+	"class": "org.commonjava.maven.ext.io.rest.DefaultTranslator",
+	"method": "<org.commonjava.maven.ext.io.rest.DefaultTranslator: java.util.Map translateVersions(java.util.List)>",
+	"line": 261
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+	"line": 1082
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack4 = i + 128",
+				"location": {
+					"file": "",
+					"class": "java.lang.Integer",
+					"method": "<java.lang.Integer: java.lang.Integer valueOf(int)>",
+					"line": 1082
+				}
+			}
+		]
+	}
+}
+
+]

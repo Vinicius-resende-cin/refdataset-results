@@ -1,0 +1,67 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>,$stack6 = new spark.route.SimpleRouteMatcher$RouteEntry,238,SourceNode, path: (<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>, specialinvoke this.<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>(method, url, acceptType, target), 230) => (<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>, specialinvoke $stack6.<spark.route.SimpleRouteMatcher$RouteEntry: void <init>(spark.route.SimpleRouteMatcher$1)>(null), 238)) => Node(<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>,staticinvoke <spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String access$202(spark.route.SimpleRouteMatcher$RouteEntry,java.lang.String)>($stack6, url),240,SinkNode, path: (<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>, specialinvoke this.<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>(method, url, acceptType, target), 230) => (<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>, staticinvoke <spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String access$202(spark.route.SimpleRouteMatcher$RouteEntry,java.lang.String)>($stack6, url), 240)) SINK=>BASE: Node(<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>,url = virtualinvoke $stack14.<java.lang.String: java.lang.String trim()>(),216,SourceNode, path: (<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>, url = virtualinvoke $stack14.<java.lang.String: java.lang.String trim()>(), 216)) => Node(<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>,url := @parameter1: java.lang.String,-1,SimpleNode, path: (<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>, specialinvoke this.<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>(method, url, acceptType, target), 230)) => Node(<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>,staticinvoke <spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String access$202(spark.route.SimpleRouteMatcher$RouteEntry,java.lang.String)>($stack6, url),240,SinkNode, path: (<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>, specialinvoke this.<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>(method, url, acceptType, target), 230) => (<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>, staticinvoke <spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String access$202(spark.route.SimpleRouteMatcher$RouteEntry,java.lang.String)>($stack6, url), 240))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "url = virtualinvoke $stack14.<java.lang.String: java.lang.String trim()>()",
+				"location": {
+					"file": "",
+					"class": "spark.route.SimpleRouteMatcher",
+					"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+					"line": 216
+				},
+				"stackTrace": [{
+	"class": "spark.route.SimpleRouteMatcher",
+	"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+	"line": 216
+},{
+	"class": "spark.route.SimpleRouteMatcher",
+	"method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+	"line": -1
+},{
+	"class": "spark.route.SimpleRouteMatcher",
+	"method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+	"line": 240
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack6 = new spark.route.SimpleRouteMatcher$RouteEntry",
+				"location": {
+					"file": "",
+					"class": "spark.route.SimpleRouteMatcher",
+					"method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+					"line": 238
+				},
+				"stackTrace": [{
+	"class": "spark.route.SimpleRouteMatcher",
+	"method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+	"line": 238
+},{
+	"class": "spark.route.SimpleRouteMatcher",
+	"method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+	"line": 240
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "staticinvoke <spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String access$202(spark.route.SimpleRouteMatcher$RouteEntry,java.lang.String)>($stack6, url)",
+				"location": {
+					"file": "",
+					"class": "spark.route.SimpleRouteMatcher",
+					"method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+					"line": 240
+				}
+			}
+		]
+	}
+}
+
+]

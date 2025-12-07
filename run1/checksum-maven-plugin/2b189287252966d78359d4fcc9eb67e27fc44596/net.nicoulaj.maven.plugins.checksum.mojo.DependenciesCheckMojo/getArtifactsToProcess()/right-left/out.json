@@ -1,0 +1,39 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.util.HashSet: void <init>()> - <java.util.Set: boolean contains(java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = new java.util.HashSet",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesCheckMojo",
+  "method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesCheckMojo: java.util.List getArtifactsToProcess()>",
+  "line": "211"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesCheckMojo",
+"method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesCheckMojo: java.util.List getArtifactsToProcess()>",
+"line": "211"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack13 = interfaceinvoke $stack7.<java.util.Set: boolean contains(java.lang.Object)>(artifact)",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesCheckMojo",
+  "method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesCheckMojo: java.util.List getArtifactsToProcess()>",
+  "line": "217"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.mojo.DependenciesCheckMojo",
+"method": "<net.nicoulaj.maven.plugins.checksum.mojo.DependenciesCheckMojo: java.util.List getArtifactsToProcess()>",
+"line": "217"}]
+}]
+}
+}
+
+]

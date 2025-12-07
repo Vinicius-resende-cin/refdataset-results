@@ -1,0 +1,243 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,$stack85 = 0,147,SourceNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, i#13 = $stack85, 147)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,i#13 = $stack85,147,SourceNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, i#13 = $stack85, 147)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,if i#13 == 0 goto $stack50 = $stack53,159,SinkNode, path: ) SINK=>BASE: Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,$stack16 = new java.util.ArrayList,139,SourceNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, specialinvoke $stack16.<java.util.ArrayList: void <init>()>(), 139)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,$stack49 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 1, 0),159,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack49 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 1, 0), 159))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack16 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+					"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+					"line": 139
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 139
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 159
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack85 = 0",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+					"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+					"line": 147
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 147
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 147
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 159
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "if i#13 == 0 goto $stack50 = $stack53",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+					"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+					"line": 159
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,$stack85 = 0,147,SourceNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, i#13 = $stack85, 147)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,i#13 = $stack85,147,SourceNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, i#13 = $stack85, 147)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,if i#13 == 0 goto $stack72 = newarray (java.lang.Object)[2],166,SinkNode, path: ) SINK=>BASE: Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,$stack16 = new java.util.ArrayList,139,SourceNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, specialinvoke $stack16.<java.util.ArrayList: void <init>()>(), 139)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>,aliasList := @parameter0: java.util.List,-1,SimpleNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>,l5 = interfaceinvoke aliasList.<java.util.List: java.util.Iterator iterator()>(),197,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156) => (<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>, l5 = interfaceinvoke aliasList.<java.util.List: java.util.Iterator iterator()>(), 197)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>,$stack12 = interfaceinvoke l5.<java.util.Iterator: java.lang.Object next()>(),197,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156) => (<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>, $stack12 = interfaceinvoke l5.<java.util.Iterator: java.lang.Object next()>(), 197)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>,alias = (java.lang.String) $stack12,197,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156) => (<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>, alias = (java.lang.String) $stack12, 197)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>,$stack29 = virtualinvoke $stack28.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(alias),199,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156) => (<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>, $stack29 = virtualinvoke $stack28.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(alias), 199)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>,$stack30 = virtualinvoke $stack29.<java.lang.StringBuilder: java.lang.String toString()>(),199,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156) => (<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>, $stack30 = virtualinvoke $stack29.<java.lang.StringBuilder: java.lang.String toString()>(), 199)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>,$stack7 = new java.lang.StringBuilder,196,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156) => (<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>, specialinvoke $stack7.<java.lang.StringBuilder: void <init>()>(), 196)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>,$stack10 = virtualinvoke $stack7.<java.lang.StringBuilder: java.lang.String toString()>(),208,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156) => (<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>, $stack10 = virtualinvoke $stack7.<java.lang.StringBuilder: java.lang.String toString()>(), 208)) => Node(<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156) => (<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>, $stack11 = virtualinvoke $stack10.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(', ', ''), 208)) => Node(<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>,$stack4 = virtualinvoke $stack3.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(this),3025,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156) => (<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>, $stack11 = virtualinvoke $stack10.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(', ', ''), 208) => (<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke $stack3.<java.util.regex.Pattern: java.util.regex.Matcher matcher(java.lang.CharSequence)>(this), 3025)) => Node(<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>,$stack5 = virtualinvoke $stack4.<java.util.regex.Matcher: java.lang.String replaceFirst(java.lang.String)>(replacement),3025,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156) => (<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>, $stack11 = virtualinvoke $stack10.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(', ', ''), 208)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>,$stack11 = virtualinvoke $stack10.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(', ', ''),208,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,$stack77 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 1, 0),166,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack77 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 1, 0), 166))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack16 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+					"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+					"line": 139
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 139
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>",
+	"line": -1
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>",
+	"line": 197
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>",
+	"line": 197
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>",
+	"line": 197
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>",
+	"line": 199
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>",
+	"line": 199
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>",
+	"line": 196
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>",
+	"line": 208
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>",
+	"line": 208
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 166
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack85 = 0",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+					"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+					"line": 147
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 147
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 147
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 166
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "if i#13 == 0 goto $stack72 = newarray (java.lang.Object)[2]",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+					"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+					"line": 166
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,$stack85 = 0,147,SourceNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, i#13 = $stack85, 147)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,i#13 = $stack85,147,SourceNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, i#13 = $stack85, 147)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,if i#13 == 0 goto $stack55 = new java.lang.StringBuilder,156,SinkNode, path: ) SINK=>BASE: Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,$stack16 = new java.util.ArrayList,139,SourceNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, specialinvoke $stack16.<java.util.ArrayList: void <init>()>(), 139)) => Node(<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>,$stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1),156,SinkNode, path: (<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>, $stack64 = specialinvoke this.<org.tomitribe.crest.cmds.processors.Help$Item: java.lang.String getAlias(java.util.List,boolean,boolean)>($stack16, 0, 1), 156))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack16 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+					"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+					"line": 139
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 139
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 156
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack85 = 0",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+					"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+					"line": 147
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 147
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 147
+},{
+	"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+	"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+	"line": 156
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "if i#13 == 0 goto $stack55 = new java.lang.StringBuilder",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.processors.Help$Item",
+					"method": "<org.tomitribe.crest.cmds.processors.Help$Item: void <init>(org.tomitribe.crest.cmds.processors.OptionParam,java.lang.String)>",
+					"line": 156
+				}
+			}
+		]
+	}
+}
+
+]

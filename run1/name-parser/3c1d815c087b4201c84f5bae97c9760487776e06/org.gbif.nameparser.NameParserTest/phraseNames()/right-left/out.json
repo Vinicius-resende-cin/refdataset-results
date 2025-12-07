@@ -1,0 +1,1279 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack11 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,216,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack11 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 216)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack12 = virtualinvoke $stack11.<org.gbif.nameparser.api.ParsedName: java.lang.String getSpecificEpithet()>(),216,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack12 = virtualinvoke $stack11.<org.gbif.nameparser.api.ParsedName: java.lang.String getSpecificEpithet()>(), 216)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,staticinvoke <org.junit.Assert: void assertEquals(java.lang.Object,java.lang.Object)>(epithet, $stack12),216,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, staticinvoke <org.junit.Assert: void assertEquals(java.lang.Object,java.lang.Object)>(epithet, $stack12), 216)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack11 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,216,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack11 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 216)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack12 = virtualinvoke $stack11.<org.gbif.nameparser.api.ParsedName: java.lang.String getSpecificEpithet()>(),216,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack12 = virtualinvoke $stack11.<org.gbif.nameparser.api.ParsedName: java.lang.String getSpecificEpithet()>(), 216))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 216
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 216
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 216
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 216
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 216
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "staticinvoke <org.junit.Assert: void assertEquals(java.lang.Object,java.lang.Object)>(epithet, $stack12)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameAssertion",
+					"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+					"line": 216
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack5 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Pultenaea sp. \'Olinda\' (Coveny 6616)', 'Pultenaea sp. Olinda (Coveny 6616)'),2908,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack5 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Pultenaea sp. \'Olinda\' (Coveny 6616)', 'Pultenaea sp. Olinda (Coveny 6616)'), 2908)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack5 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Pultenaea sp. \'Olinda\' (Coveny 6616)', 'Pultenaea sp. Olinda (Coveny 6616)'),2908,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack5 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Pultenaea sp. \'Olinda\' (Coveny 6616)', 'Pultenaea sp. Olinda (Coveny 6616)'), 2908))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2908
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2908
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack5 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Pultenaea sp. \'Olinda\' (Coveny 6616)', 'Pultenaea sp. Olinda (Coveny 6616)')",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+					"line": 2908
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack23 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera     sp    Central  Wheatbelt (L.W.Sage,   F.Hort,   C.A.Hollister   LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'),2926,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack23 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera     sp    Central  Wheatbelt (L.W.Sage,   F.Hort,   C.A.Hollister   LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'), 2926)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack3 = virtualinvoke $stack2.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Prostanthera', 'Somersbey', $stack1, 'B.J.Conn 4024', null), 2906)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion add(org.gbif.nameparser.NameAssertion$NP[])>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack3 = virtualinvoke $stack2.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Prostanthera', 'Somersbey', $stack1, 'B.J.Conn 4024', null), 2906) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>, $stack32 = specialinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion add(org.gbif.nameparser.NameAssertion$NP[])>($stack25), 313)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>,$stack32 = specialinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion add(org.gbif.nameparser.NameAssertion$NP[])>($stack25),313,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack3 = virtualinvoke $stack2.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Prostanthera', 'Somersbey', $stack1, 'B.J.Conn 4024', null), 2906)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack24 = virtualinvoke $stack23.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Dampiera', 'Central Wheatbelt', $stack22, 'L.W.Sage, F.Hort, C.A.Hollister LWS2321', null),2927,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack24 = virtualinvoke $stack23.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Dampiera', 'Central Wheatbelt', $stack22, 'L.W.Sage, F.Hort, C.A.Hollister LWS2321', null), 2927)) SINK=>BASE: Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>,$stack32 = specialinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion add(org.gbif.nameparser.NameAssertion$NP[])>($stack25),313,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack3 = virtualinvoke $stack2.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Prostanthera', 'Somersbey', $stack1, 'B.J.Conn 4024', null), 2906)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack24 = virtualinvoke $stack23.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Dampiera', 'Central Wheatbelt', $stack22, 'L.W.Sage, F.Hort, C.A.Hollister LWS2321', null),2927,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack24 = virtualinvoke $stack23.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Dampiera', 'Central Wheatbelt', $stack22, 'L.W.Sage, F.Hort, C.A.Hollister LWS2321', null), 2927)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,virtualinvoke $stack24.<org.gbif.nameparser.NameAssertion: void nothingElse()>(),2927,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, virtualinvoke $stack24.<org.gbif.nameparser.NameAssertion: void nothingElse()>(), 2927))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack32 = specialinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion add(org.gbif.nameparser.NameAssertion$NP[])>($stack25)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameAssertion",
+					"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>",
+					"line": 313
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>",
+	"line": 313
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2927
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2927
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2926
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion add(org.gbif.nameparser.NameAssertion$NP[])>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>",
+	"line": 313
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2927
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack24 = virtualinvoke $stack23.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Dampiera', 'Central Wheatbelt', $stack22, 'L.W.Sage, F.Hort, C.A.Hollister LWS2321', null)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+					"line": 2927
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack15 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,218,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack15 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 218)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack16 = virtualinvoke $stack15.<org.gbif.nameparser.api.ParsedName: org.gbif.nameparser.api.Rank getRank()>(),218,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack16 = virtualinvoke $stack15.<org.gbif.nameparser.api.ParsedName: org.gbif.nameparser.api.Rank getRank()>(), 218)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack15 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,218,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack15 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 218)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack16 = virtualinvoke $stack15.<org.gbif.nameparser.api.ParsedName: org.gbif.nameparser.api.Rank getRank()>(),218,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack16 = virtualinvoke $stack15.<org.gbif.nameparser.api.ParsedName: org.gbif.nameparser.api.Rank getRank()>(), 218))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 218
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 218
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 218
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 218
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack16 = virtualinvoke $stack15.<org.gbif.nameparser.api.ParsedName: org.gbif.nameparser.api.Rank getRank()>()",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameAssertion",
+					"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+					"line": 218
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'),2905,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'),2905,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2905
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2905
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)')",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+					"line": 2905
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis')",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+					"line": 2915
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack23 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera     sp    Central  Wheatbelt (L.W.Sage,   F.Hort,   C.A.Hollister   LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'),2926,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack23 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera     sp    Central  Wheatbelt (L.W.Sage,   F.Hort,   C.A.Hollister   LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'), 2926)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack23 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera     sp    Central  Wheatbelt (L.W.Sage,   F.Hort,   C.A.Hollister   LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'),2926,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack23 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera     sp    Central  Wheatbelt (L.W.Sage,   F.Hort,   C.A.Hollister   LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'), 2926))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2926
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2926
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack23 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera     sp    Central  Wheatbelt (L.W.Sage,   F.Hort,   C.A.Hollister   LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)')",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+					"line": 2926
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack20 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'),2923,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack20 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'), 2923)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack21 = virtualinvoke $stack20.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Dampiera', 'Central Wheatbelt', $stack19, 'L.W.Sage, F.Hort, C.A.Hollister LWS2321', null),2924,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack21 = virtualinvoke $stack20.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Dampiera', 'Central Wheatbelt', $stack19, 'L.W.Sage, F.Hort, C.A.Hollister LWS2321', null), 2924)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,virtualinvoke $stack21.<org.gbif.nameparser.NameAssertion: void nothingElse()>(),2924,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, virtualinvoke $stack21.<org.gbif.nameparser.NameAssertion: void nothingElse()>(), 2924)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack20 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'),2923,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack20 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'), 2923)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack21 = virtualinvoke $stack20.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Dampiera', 'Central Wheatbelt', $stack19, 'L.W.Sage, F.Hort, C.A.Hollister LWS2321', null),2924,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack21 = virtualinvoke $stack20.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion phraseName(java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank,java.lang.String,java.lang.String)>('Dampiera', 'Central Wheatbelt', $stack19, 'L.W.Sage, F.Hort, C.A.Hollister LWS2321', null), 2924))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2923
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2924
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2923
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2924
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2924
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke $stack21.<org.gbif.nameparser.NameAssertion: void nothingElse()>()",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+					"line": 2924
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack9 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,215,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack9 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 215)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack10 = virtualinvoke $stack9.<org.gbif.nameparser.api.ParsedName: java.lang.String getInfragenericEpithet()>(),215,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack10 = virtualinvoke $stack9.<org.gbif.nameparser.api.ParsedName: java.lang.String getInfragenericEpithet()>(), 215)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,staticinvoke <org.junit.Assert: void assertEquals(java.lang.Object,java.lang.Object)>(infraGeneric, $stack10),215,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, staticinvoke <org.junit.Assert: void assertEquals(java.lang.Object,java.lang.Object)>(infraGeneric, $stack10), 215)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack9 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,215,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack9 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 215))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 215
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 215
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 215
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 215
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "staticinvoke <org.junit.Assert: void assertEquals(java.lang.Object,java.lang.Object)>(infraGeneric, $stack10)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameAssertion",
+					"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+					"line": 215
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack26 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Toechima sp. East Alligator (J.Russell-Smith 8418) NT Herbarium', 'Toechima sp. East Alligator (J.Russell-Smith 8418)'),2929,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack26 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Toechima sp. East Alligator (J.Russell-Smith 8418) NT Herbarium', 'Toechima sp. East Alligator (J.Russell-Smith 8418)'), 2929)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack26 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Toechima sp. East Alligator (J.Russell-Smith 8418) NT Herbarium', 'Toechima sp. East Alligator (J.Russell-Smith 8418)'),2929,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack26 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Toechima sp. East Alligator (J.Russell-Smith 8418) NT Herbarium', 'Toechima sp. East Alligator (J.Russell-Smith 8418)'), 2929))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2929
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2929
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack26 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Toechima sp. East Alligator (J.Russell-Smith 8418) NT Herbarium', 'Toechima sp. East Alligator (J.Russell-Smith 8418)')",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+					"line": 2929
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack8 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Pterostylis sp. Sandheath (D.Murfet 3190) R.J.Bates', 'Pterostylis sp. Sandheath (D.Murfet 3190)'),2911,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack8 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Pterostylis sp. Sandheath (D.Murfet 3190) R.J.Bates', 'Pterostylis sp. Sandheath (D.Murfet 3190)'), 2911)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack8 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Pterostylis sp. Sandheath (D.Murfet 3190) R.J.Bates', 'Pterostylis sp. Sandheath (D.Murfet 3190)'),2911,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack8 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Pterostylis sp. Sandheath (D.Murfet 3190) R.J.Bates', 'Pterostylis sp. Sandheath (D.Murfet 3190)'), 2911))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2911
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2911
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack8 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Pterostylis sp. Sandheath (D.Murfet 3190) R.J.Bates', 'Pterostylis sp. Sandheath (D.Murfet 3190)')",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+					"line": 2911
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack20 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'),2923,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack20 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'), 2923)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack20 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'),2923,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack20 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)'), 2923))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2923
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2923
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack20 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)', 'Dampiera sp. Central Wheatbelt (L.W.Sage, F.Hort, C.A.Hollister LWS2321)')",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+					"line": 2923
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack15 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin subsp. Young River (G.F. Craig 2052)', 'Acacia mutabilis ssp. Young River (G.F. Craig 2052)'),2919,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack15 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin subsp. Young River (G.F. Craig 2052)', 'Acacia mutabilis ssp. Young River (G.F. Craig 2052)'), 2919)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack15 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin subsp. Young River (G.F. Craig 2052)', 'Acacia mutabilis ssp. Young River (G.F. Craig 2052)'),2919,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack15 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin subsp. Young River (G.F. Craig 2052)', 'Acacia mutabilis ssp. Young River (G.F. Craig 2052)'), 2919))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2919
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2919
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack15 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin subsp. Young River (G.F. Craig 2052)', 'Acacia mutabilis ssp. Young River (G.F. Craig 2052)')",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+					"line": 2919
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack5 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,213,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack5 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 213)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack5 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,213,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack5 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 213)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack6 = virtualinvoke $stack5.<org.gbif.nameparser.api.ParsedName: java.lang.String getUninomial()>(),213,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack6 = virtualinvoke $stack5.<org.gbif.nameparser.api.ParsedName: java.lang.String getUninomial()>(), 213))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 213
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 213
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 213
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack5 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameAssertion",
+					"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+					"line": 213
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack13 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,217,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack13 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 217)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack14 = virtualinvoke $stack13.<org.gbif.nameparser.api.ParsedName: java.lang.String getInfraspecificEpithet()>(),217,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack14 = virtualinvoke $stack13.<org.gbif.nameparser.api.ParsedName: java.lang.String getInfraspecificEpithet()>(), 217)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,staticinvoke <org.junit.Assert: void assertNull(java.lang.Object)>($stack14),217,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, staticinvoke <org.junit.Assert: void assertNull(java.lang.Object)>($stack14), 217)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack13 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,217,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack13 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 217)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack14 = virtualinvoke $stack13.<org.gbif.nameparser.api.ParsedName: java.lang.String getInfraspecificEpithet()>(),217,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack14 = virtualinvoke $stack13.<org.gbif.nameparser.api.ParsedName: java.lang.String getInfraspecificEpithet()>(), 217)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,staticinvoke <org.junit.Assert: void assertNull(java.lang.Object)>($stack14),217,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, staticinvoke <org.junit.Assert: void assertNull(java.lang.Object)>($stack14), 217))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+					"line": 3011
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 217
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 217
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 217
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 217
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 217
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 217
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "staticinvoke <org.junit.Assert: void assertNull(java.lang.Object)>($stack14)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameAssertion",
+					"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+					"line": 217
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack7 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,214,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack7 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 214)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack8 = virtualinvoke $stack7.<org.gbif.nameparser.api.ParsedName: java.lang.String getGenus()>(),214,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack8 = virtualinvoke $stack7.<org.gbif.nameparser.api.ParsedName: java.lang.String getGenus()>(), 214)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,staticinvoke <org.junit.Assert: void assertEquals(java.lang.Object,java.lang.Object)>(genus, $stack8),214,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, staticinvoke <org.junit.Assert: void assertEquals(java.lang.Object,java.lang.Object)>(genus, $stack8), 214)) SINK=>BASE: Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>,$stack8 = new org.gbif.nameparser.NameAssertion,3025,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905) => (<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>, $stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors), 3011)) => Node(<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>,$stack3 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>(rawName, null, null, expectedCanonicalWithoutAuthors),3011,SourceNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack2 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Prostanthera sp. Somersbey (B.J.Conn 4024)', 'Prostanthera sp. Somersbey (B.J.Conn 4024)'), 2905)) => Node(<org.gbif.nameparser.NameParserTest: void phraseNames()>,$stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'),2915,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack10 = virtualinvoke this.<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>('Acacia mutabilis Maslin', 'Acacia mutabilis'), 2915)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,this := @this: org.gbif.nameparser.NameAssertion,-1,SimpleNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack7 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>,214,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack7 = this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.api.ParsedName n>, 214)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,$stack8 = virtualinvoke $stack7.<org.gbif.nameparser.api.ParsedName: java.lang.String getGenus()>(),214,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, $stack8 = virtualinvoke $stack7.<org.gbif.nameparser.api.ParsedName: java.lang.String getGenus()>(), 214)) => Node(<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>,staticinvoke <org.junit.Assert: void assertEquals(java.lang.Object,java.lang.Object)>(genus, $stack8),214,SinkNode, path: (<org.gbif.nameparser.NameParserTest: void phraseNames()>, $stack12 = virtualinvoke $stack10.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>('Acacia', 'mutabilis'), 2916) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>, $stack4 = virtualinvoke this.<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>(genus, null, epithet, $stack3), 205) => (<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>, staticinvoke <org.junit.Assert: void assertEquals(java.lang.Object,java.lang.Object)>(genus, $stack8), 214))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 214
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 214
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 214
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack8 = new org.gbif.nameparser.NameAssertion",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameParserTest",
+					"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+					"line": 3025
+				},
+				"stackTrace": [{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,org.gbif.nameparser.api.Rank,org.gbif.nameparser.api.NomCode,java.lang.String)>",
+	"line": 3025
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: org.gbif.nameparser.NameAssertion assertName(java.lang.String,java.lang.String)>",
+	"line": 3011
+},{
+	"class": "org.gbif.nameparser.NameParserTest",
+	"method": "<org.gbif.nameparser.NameParserTest: void phraseNames()>",
+	"line": 2915
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion species(java.lang.String,java.lang.String)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": -1
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 214
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 214
+},{
+	"class": "org.gbif.nameparser.NameAssertion",
+	"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+	"line": 214
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "staticinvoke <org.junit.Assert: void assertEquals(java.lang.Object,java.lang.Object)>(genus, $stack8)",
+				"location": {
+					"file": "",
+					"class": "org.gbif.nameparser.NameAssertion",
+					"method": "<org.gbif.nameparser.NameAssertion: org.gbif.nameparser.NameAssertion binomial(java.lang.String,java.lang.String,java.lang.String,org.gbif.nameparser.api.Rank)>",
+					"line": 214
+				}
+			}
+		]
+	}
+}
+
+]

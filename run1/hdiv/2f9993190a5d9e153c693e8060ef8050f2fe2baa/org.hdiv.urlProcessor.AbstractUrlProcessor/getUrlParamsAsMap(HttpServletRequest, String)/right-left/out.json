@@ -1,0 +1,75 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>,index = virtualinvoke token.<java.lang.String: int indexOf(int)>(61),197,SourceNode, path: (<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>, index = virtualinvoke token.<java.lang.String: int indexOf(int)>(61), 197)) => Node(<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>,param = virtualinvoke token.<java.lang.String: java.lang.String substring(int,int)>(0, index),201,SinkNode, path: (<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>, param = virtualinvoke token.<java.lang.String: java.lang.String substring(int,int)>(0, index), 201)) => Node(<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>,$stack16 = virtualinvoke param.<java.lang.String: boolean equals(java.lang.Object)>(hdivParameter),212,SinkNode, path: (<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>, $stack16 = virtualinvoke param.<java.lang.String: boolean equals(java.lang.Object)>(hdivParameter), 212)) SINK=>BASE: Node(<org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>,$stack1 = interfaceinvoke request.<javax.servlet.http.HttpServletRequest: java.lang.Object getAttribute(java.lang.String)>('HDIVParameter'),380,SourceNode, path: (<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>, hdivParameter = staticinvoke <org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>(request), 192) => (<org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>, $stack1 = interfaceinvoke request.<javax.servlet.http.HttpServletRequest: java.lang.Object getAttribute(java.lang.String)>('HDIVParameter'), 380)) => Node(<org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>,$stack2 = (java.lang.String) $stack1,380,SourceNode, path: (<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>, hdivParameter = staticinvoke <org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>(request), 192)) => Node(<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>,hdivParameter = staticinvoke <org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>(request),192,SourceNode, path: (<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>, hdivParameter = staticinvoke <org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>(request), 192)) => Node(<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>,$stack16 = virtualinvoke param.<java.lang.String: boolean equals(java.lang.Object)>(hdivParameter),212,SinkNode, path: (<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>, $stack16 = virtualinvoke param.<java.lang.String: boolean equals(java.lang.Object)>(hdivParameter), 212))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = interfaceinvoke request.<javax.servlet.http.HttpServletRequest: java.lang.Object getAttribute(java.lang.String)>('HDIVParameter')",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.util.HDIVUtil",
+					"method": "<org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>",
+					"line": 380
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.util.HDIVUtil",
+	"method": "<org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>",
+	"line": 380
+},{
+	"class": "org.hdiv.util.HDIVUtil",
+	"method": "<org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>",
+	"line": 380
+},{
+	"class": "org.hdiv.urlProcessor.AbstractUrlProcessor",
+	"method": "<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+	"line": 192
+},{
+	"class": "org.hdiv.urlProcessor.AbstractUrlProcessor",
+	"method": "<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+	"line": 212
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "index = virtualinvoke token.<java.lang.String: int indexOf(int)>(61)",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.urlProcessor.AbstractUrlProcessor",
+					"method": "<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+					"line": 197
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.urlProcessor.AbstractUrlProcessor",
+	"method": "<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+	"line": 197
+},{
+	"class": "org.hdiv.urlProcessor.AbstractUrlProcessor",
+	"method": "<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+	"line": 201
+},{
+	"class": "org.hdiv.urlProcessor.AbstractUrlProcessor",
+	"method": "<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+	"line": 212
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack16 = virtualinvoke param.<java.lang.String: boolean equals(java.lang.Object)>(hdivParameter)",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.urlProcessor.AbstractUrlProcessor",
+					"method": "<org.hdiv.urlProcessor.AbstractUrlProcessor: java.util.Map getUrlParamsAsMap(javax.servlet.http.HttpServletRequest,java.lang.String)>",
+					"line": 212
+				}
+			}
+		]
+	}
+}
+
+]

@@ -1,0 +1,76 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "<com.adamldavis.z.Z: org.slf4j.Logger log> - <com.adamldavis.z.Z: org.slf4j.Logger log>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "<com.adamldavis.z.Z: org.slf4j.Logger log> = $stack0",
+				"location": {
+					"file": "",
+					"class": "com.adamldavis.z.Z",
+					"method": "<clinit>",
+					"line": 89
+				},
+				"stackTrace": [{
+	"class": "com.adamldavis.z.Z",
+	"method": "showNewEditor",
+	"line": 923
+},{
+	"class": "com.adamldavis.z.util.ThreadingUtil",
+	"method": "runAsThread",
+	"line": 100
+},{
+	"class": "com.adamldavis.z.util.ThreadingUtil",
+	"method": "runAsThread",
+	"line": 106
+},{
+	"class": "com.adamldavis.z.Z$6",
+	"method": "run",
+	"line": 920
+},{
+	"class": "com.adamldavis.z.Z",
+	"method": "<clinit>",
+	"line": 89
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "<com.adamldavis.z.Z: org.slf4j.Logger log> = $stack0",
+				"location": {
+					"file": "",
+					"class": "com.adamldavis.z.Z",
+					"method": "<clinit>",
+					"line": 89
+				},
+				"stackTrace": [{
+	"class": "com.adamldavis.z.Z",
+	"method": "showNewEditor",
+	"line": 923
+},{
+	"class": "com.adamldavis.z.util.ThreadingUtil",
+	"method": "runAsThread",
+	"line": 100
+},{
+	"class": "com.adamldavis.z.util.ThreadingUtil",
+	"method": "runAsThread",
+	"line": 106
+},{
+	"class": "com.adamldavis.z.Z$6",
+	"method": "run",
+	"line": 920
+},{
+	"class": "com.adamldavis.z.Z",
+	"method": "<clinit>",
+	"line": 89
+}]
+			}
+		]
+	}
+}
+
+]

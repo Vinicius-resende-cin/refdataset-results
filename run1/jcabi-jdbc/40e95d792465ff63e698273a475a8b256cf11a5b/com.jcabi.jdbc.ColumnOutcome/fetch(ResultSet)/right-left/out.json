@@ -1,0 +1,839 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,$stack2 = virtualinvoke this.<java.lang.Class: boolean isInstance(java.lang.Object)>(obj),4068,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack2 = virtualinvoke this.<java.lang.Class: boolean isInstance(java.lang.Object)>(obj), 4068)) SINK=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,$stack2 = virtualinvoke this.<java.lang.Class: boolean isInstance(java.lang.Object)>(obj),4068,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack2 = virtualinvoke this.<java.lang.Class: boolean isInstance(java.lang.Object)>(obj), 4068))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": 4068
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": 4068
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = virtualinvoke this.<java.lang.Class: boolean isInstance(java.lang.Object)>(obj)",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+					"line": 4068
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack10 = virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.String toString()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,$stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj),4069,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.ClassCastException: void <init>(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, specialinvoke $stack4.<java.lang.ClassCastException: void <init>(java.lang.String)>($stack5), 4069)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack13 = staticinvoke <com.jcabi.aspects.aj.MethodLogger: com.jcabi.aspects.aj.MethodLogger aspectOf()>(), 143) => (<com.jcabi.aspects.aj.MethodLogger: com.jcabi.aspects.aj.MethodLogger aspectOf()>, specialinvoke $stack2.<org.aspectj.lang.NoAspectBoundException: void <init>(java.lang.String,java.lang.Throwable)>('com.jcabi.aspects.aj.MethodLogger', $stack3), 1) => (<org.aspectj.lang.NoAspectBoundException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack8), 24)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack13 = staticinvoke <com.jcabi.aspects.aj.MethodLogger: com.jcabi.aspects.aj.MethodLogger aspectOf()>(), 143) => (<com.jcabi.aspects.aj.MethodLogger: com.jcabi.aspects.aj.MethodLogger aspectOf()>, specialinvoke $stack2.<org.aspectj.lang.NoAspectBoundException: void <init>(java.lang.String,java.lang.Throwable)>('com.jcabi.aspects.aj.MethodLogger', $stack3), 1) => (<org.aspectj.lang.NoAspectBoundException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack8), 24) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) SINK=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack10 = virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.String toString()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,$stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj),4069,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.ClassCastException: void <init>(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, specialinvoke $stack4.<java.lang.ClassCastException: void <init>(java.lang.String)>($stack5), 4069)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack13 = staticinvoke <com.jcabi.aspects.aj.MethodLogger: com.jcabi.aspects.aj.MethodLogger aspectOf()>(), 143) => (<com.jcabi.aspects.aj.MethodLogger: com.jcabi.aspects.aj.MethodLogger aspectOf()>, specialinvoke $stack2.<org.aspectj.lang.NoAspectBoundException: void <init>(java.lang.String,java.lang.Throwable)>('com.jcabi.aspects.aj.MethodLogger', $stack3), 1) => (<org.aspectj.lang.NoAspectBoundException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack8), 24)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack13 = staticinvoke <com.jcabi.aspects.aj.MethodLogger: com.jcabi.aspects.aj.MethodLogger aspectOf()>(), 143) => (<com.jcabi.aspects.aj.MethodLogger: com.jcabi.aspects.aj.MethodLogger aspectOf()>, specialinvoke $stack2.<org.aspectj.lang.NoAspectBoundException: void <init>(java.lang.String,java.lang.Throwable)>('com.jcabi.aspects.aj.MethodLogger', $stack3), 1) => (<org.aspectj.lang.NoAspectBoundException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>($stack8), 24) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": 4069
+},{
+	"class": "java.lang.ClassCastException",
+	"method": "<java.lang.ClassCastException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": 63
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": 4069
+},{
+	"class": "java.lang.ClassCastException",
+	"method": "<java.lang.ClassCastException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.RuntimeException",
+	"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+	"line": 63
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message)",
+				"location": {
+					"file": "",
+					"class": "java.lang.RuntimeException",
+					"method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+					"line": 63
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,$stack18 = virtualinvoke tpe.<java.lang.Class: java.lang.Object cast(java.lang.Object)>(result),137,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack18 = virtualinvoke tpe.<java.lang.Class: java.lang.Object cast(java.lang.Object)>(result), 137)) SINK=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,$stack18 = virtualinvoke tpe.<java.lang.Class: java.lang.Object cast(java.lang.Object)>(result),137,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack18 = virtualinvoke tpe.<java.lang.Class: java.lang.Object cast(java.lang.Object)>(result), 137))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 137
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 137
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack18 = virtualinvoke tpe.<java.lang.Class: java.lang.Object cast(java.lang.Object)>(result)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 137
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack10 = virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.String toString()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,$stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj),4069,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,specialinvoke $stack4.<java.lang.ClassCastException: void <init>(java.lang.String)>($stack5),4069,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, specialinvoke $stack4.<java.lang.ClassCastException: void <init>(java.lang.String)>($stack5), 4069)) SINK=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack10 = virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.String toString()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,$stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj),4069,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,specialinvoke $stack4.<java.lang.ClassCastException: void <init>(java.lang.String)>($stack5),4069,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, specialinvoke $stack4.<java.lang.ClassCastException: void <init>(java.lang.String)>($stack5), 4069))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": 4069
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": 4069
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": 4069
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": 4069
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke $stack4.<java.lang.ClassCastException: void <init>(java.lang.String)>($stack5)",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+					"line": 4069
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack10 = virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.String toString()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,$stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj),4069,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.ClassCastException: void <init>(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, specialinvoke $stack4.<java.lang.ClassCastException: void <init>(java.lang.String)>($stack5), 4069)) => Node(<java.lang.ClassCastException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),57,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, specialinvoke $stack4.<java.lang.ClassCastException: void <init>(java.lang.String)>($stack5), 4069) => (<java.lang.ClassCastException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 57)) SINK=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack7), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack10 = virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.String toString()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,$stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj),4069,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.ClassCastException: void <init>(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, specialinvoke $stack4.<java.lang.ClassCastException: void <init>(java.lang.String)>($stack5), 4069)) => Node(<java.lang.ClassCastException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),57,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, specialinvoke $stack4.<java.lang.ClassCastException: void <init>(java.lang.String)>($stack5), 4069) => (<java.lang.ClassCastException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 57))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": 4069
+},{
+	"class": "java.lang.ClassCastException",
+	"method": "<java.lang.ClassCastException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.ClassCastException",
+	"method": "<java.lang.ClassCastException: void <init>(java.lang.String)>",
+	"line": 57
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": 4069
+},{
+	"class": "java.lang.ClassCastException",
+	"method": "<java.lang.ClassCastException: void <init>(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.ClassCastException",
+	"method": "<java.lang.ClassCastException: void <init>(java.lang.String)>",
+	"line": 57
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s)",
+				"location": {
+					"file": "",
+					"class": "java.lang.ClassCastException",
+					"method": "<java.lang.ClassCastException: void <init>(java.lang.String)>",
+					"line": 57
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '), 4074)) SINK=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack6 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack4), 4074)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to '), 4074))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack8 = virtualinvoke $stack6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' to ')",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+					"line": 4074
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String getName()>,name = this.<java.lang.Class: java.lang.String name>,949,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, specialinvoke $stack19.<com.jcabi.jdbc.Utc: void <init>(java.util.Date)>($stack20), 124) => (<com.jcabi.jdbc.Utc: void <init>(java.util.Date)>, virtualinvoke $stack13.<com.jcabi.aspects.aj.ImmutabilityChecker: void after(org.aspectj.lang.JoinPoint)>(l2), 106) => (<com.jcabi.aspects.aj.ImmutabilityChecker: void after(org.aspectj.lang.JoinPoint)>, specialinvoke this.<com.jcabi.aspects.aj.ImmutabilityChecker: void check(java.lang.Class)>(type), 71) => (<com.jcabi.aspects.aj.ImmutabilityChecker: void check(java.lang.Class)>, $stack24 = virtualinvoke type.<java.lang.Class: java.lang.String getName()>(), 96) => (<java.lang.Class: java.lang.String getName()>, name = this.<java.lang.Class: java.lang.String name>, 949)) SINK=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String getName()>,name = this.<java.lang.Class: java.lang.String name>,949,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, specialinvoke $stack19.<com.jcabi.jdbc.Utc: void <init>(java.util.Date)>($stack20), 124) => (<com.jcabi.jdbc.Utc: void <init>(java.util.Date)>, virtualinvoke $stack13.<com.jcabi.aspects.aj.ImmutabilityChecker: void after(org.aspectj.lang.JoinPoint)>(l2), 106) => (<com.jcabi.aspects.aj.ImmutabilityChecker: void after(org.aspectj.lang.JoinPoint)>, specialinvoke this.<com.jcabi.aspects.aj.ImmutabilityChecker: void check(java.lang.Class)>(type), 71) => (<com.jcabi.aspects.aj.ImmutabilityChecker: void check(java.lang.Class)>, $stack24 = virtualinvoke type.<java.lang.Class: java.lang.String getName()>(), 96) => (<java.lang.Class: java.lang.String getName()>, name = this.<java.lang.Class: java.lang.String name>, 949))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 949
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 949
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "name = this.<java.lang.Class: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<java.lang.Class: java.lang.String getName()>",
+					"line": 949
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String getName()>,$stack2 = virtualinvoke this.<java.lang.Class: java.lang.String initClassName()>(),950,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) SINK=>BASE: Node(<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>,result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1),126,SourceNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1), 126)) => Node(<java.lang.Class: java.lang.Object cast(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,obj := @parameter0: java.lang.Object,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069)) => Node(<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>,$stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(),4074,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack3 = virtualinvoke obj.<java.lang.Object: java.lang.Class getClass()>(), 4074)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074)) => Node(<java.lang.Class: java.lang.String getName()>,$stack2 = virtualinvoke this.<java.lang.Class: java.lang.String initClassName()>(),950,SinkNode, path: (<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>, $stack20 = staticinvoke <com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>(rset, 1), 124) => (<com.jcabi.jdbc.Utc: java.util.Date getTimestamp(java.sql.ResultSet,int)>, $stack14 = virtualinvoke $stack13.<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>($stack12), 143) => (<com.jcabi.aspects.aj.MethodLogger: java.lang.Object wrapMethod(org.aspectj.lang.ProceedingJoinPoint)>, $stack5 = virtualinvoke $stack4.<java.lang.Class: java.lang.Object cast(java.lang.Object)>($stack3), 163) => (<java.lang.Class: java.lang.Object cast(java.lang.Object)>, $stack5 = virtualinvoke this.<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>(obj), 4069) => (<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>, $stack4 = virtualinvoke $stack3.<java.lang.Class: java.lang.String getName()>(), 4074))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 950
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "result = interfaceinvoke rset.<java.sql.ResultSet: byte[] getBytes(int)>(1)",
+				"location": {
+					"file": "",
+					"class": "com.jcabi.jdbc.ColumnOutcome",
+					"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+					"line": 126
+				},
+				"stackTrace": [{
+	"class": "com.jcabi.jdbc.ColumnOutcome",
+	"method": "<com.jcabi.jdbc.ColumnOutcome: java.lang.Object fetch(java.sql.ResultSet)>",
+	"line": 126
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.Object cast(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String cannotCastMsg(java.lang.Object)>",
+	"line": 4074
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 950
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = virtualinvoke this.<java.lang.Class: java.lang.String initClassName()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<java.lang.Class: java.lang.String getName()>",
+					"line": 950
+				}
+			}
+		]
+	}
+}
+
+]

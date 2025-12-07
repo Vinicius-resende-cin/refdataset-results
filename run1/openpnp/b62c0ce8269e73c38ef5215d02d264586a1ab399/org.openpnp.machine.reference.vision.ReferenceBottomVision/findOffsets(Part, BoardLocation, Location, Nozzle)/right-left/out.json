@@ -1,0 +1,71 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>,$stack3 = this.<org.openpnp.vision.pipeline.CvPipeline: java.util.Map properties>,318,SourceNode, path: (<org.openpnp.machine.reference.vision.ReferenceBottomVision: org.openpnp.spi.PartAlignment$PartAlignmentOffset findOffsets(org.openpnp.model.Part,org.openpnp.model.BoardLocation,org.openpnp.model.Location,org.openpnp.spi.Nozzle)>, virtualinvoke $stack194.<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>('camera', camera), 102) => (<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>, $stack3 = this.<org.openpnp.vision.pipeline.CvPipeline: java.util.Map properties>, 318)) => Node(<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>,interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(name, value),318,SinkNode, path: (<org.openpnp.machine.reference.vision.ReferenceBottomVision: org.openpnp.spi.PartAlignment$PartAlignmentOffset findOffsets(org.openpnp.model.Part,org.openpnp.model.BoardLocation,org.openpnp.model.Location,org.openpnp.spi.Nozzle)>, virtualinvoke $stack194.<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>('camera', camera), 102) => (<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>, interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(name, value), 318)) SINK=>BASE: Node(<org.openpnp.machine.reference.vision.ReferenceBottomVision: org.openpnp.spi.PartAlignment$PartAlignmentOffset findOffsets(org.openpnp.model.Part,org.openpnp.model.BoardLocation,org.openpnp.model.Location,org.openpnp.spi.Nozzle)>,$stack194 = virtualinvoke partSettings.<org.openpnp.machine.reference.vision.ReferenceBottomVision$PartSettings: org.openpnp.vision.pipeline.CvPipeline getPipeline()>(),101,SourceNode, path: (<org.openpnp.machine.reference.vision.ReferenceBottomVision: org.openpnp.spi.PartAlignment$PartAlignmentOffset findOffsets(org.openpnp.model.Part,org.openpnp.model.BoardLocation,org.openpnp.model.Location,org.openpnp.spi.Nozzle)>, $stack194 = virtualinvoke partSettings.<org.openpnp.machine.reference.vision.ReferenceBottomVision$PartSettings: org.openpnp.vision.pipeline.CvPipeline getPipeline()>(), 101)) => Node(<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>,this := @this: org.openpnp.vision.pipeline.CvPipeline,-1,SimpleNode, path: (<org.openpnp.machine.reference.vision.ReferenceBottomVision: org.openpnp.spi.PartAlignment$PartAlignmentOffset findOffsets(org.openpnp.model.Part,org.openpnp.model.BoardLocation,org.openpnp.model.Location,org.openpnp.spi.Nozzle)>, virtualinvoke $stack194.<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>('camera', camera), 102)) => Node(<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>,$stack3 = this.<org.openpnp.vision.pipeline.CvPipeline: java.util.Map properties>,318,SimpleNode, path: (<org.openpnp.machine.reference.vision.ReferenceBottomVision: org.openpnp.spi.PartAlignment$PartAlignmentOffset findOffsets(org.openpnp.model.Part,org.openpnp.model.BoardLocation,org.openpnp.model.Location,org.openpnp.spi.Nozzle)>, virtualinvoke $stack194.<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>('camera', camera), 102) => (<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>, $stack3 = this.<org.openpnp.vision.pipeline.CvPipeline: java.util.Map properties>, 318)) => Node(<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>,interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(name, value),318,SinkNode, path: (<org.openpnp.machine.reference.vision.ReferenceBottomVision: org.openpnp.spi.PartAlignment$PartAlignmentOffset findOffsets(org.openpnp.model.Part,org.openpnp.model.BoardLocation,org.openpnp.model.Location,org.openpnp.spi.Nozzle)>, virtualinvoke $stack194.<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>('camera', camera), 102) => (<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>, interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(name, value), 318))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack194 = virtualinvoke partSettings.<org.openpnp.machine.reference.vision.ReferenceBottomVision$PartSettings: org.openpnp.vision.pipeline.CvPipeline getPipeline()>()",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+					"method": "<org.openpnp.machine.reference.vision.ReferenceBottomVision: org.openpnp.spi.PartAlignment$PartAlignmentOffset findOffsets(org.openpnp.model.Part,org.openpnp.model.BoardLocation,org.openpnp.model.Location,org.openpnp.spi.Nozzle)>",
+					"line": 101
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.machine.reference.vision.ReferenceBottomVision",
+	"method": "<org.openpnp.machine.reference.vision.ReferenceBottomVision: org.openpnp.spi.PartAlignment$PartAlignmentOffset findOffsets(org.openpnp.model.Part,org.openpnp.model.BoardLocation,org.openpnp.model.Location,org.openpnp.spi.Nozzle)>",
+	"line": 101
+},{
+	"class": "org.openpnp.vision.pipeline.CvPipeline",
+	"method": "<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>",
+	"line": -1
+},{
+	"class": "org.openpnp.vision.pipeline.CvPipeline",
+	"method": "<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>",
+	"line": 318
+},{
+	"class": "org.openpnp.vision.pipeline.CvPipeline",
+	"method": "<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>",
+	"line": 318
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack3 = this.<org.openpnp.vision.pipeline.CvPipeline: java.util.Map properties>",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.vision.pipeline.CvPipeline",
+					"method": "<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>",
+					"line": 318
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.vision.pipeline.CvPipeline",
+	"method": "<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>",
+	"line": 318
+},{
+	"class": "org.openpnp.vision.pipeline.CvPipeline",
+	"method": "<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>",
+	"line": 318
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(name, value)",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.vision.pipeline.CvPipeline",
+					"method": "<org.openpnp.vision.pipeline.CvPipeline: void setProperty(java.lang.String,java.lang.Object)>",
+					"line": 318
+				}
+			}
+		]
+	}
+}
+
+]

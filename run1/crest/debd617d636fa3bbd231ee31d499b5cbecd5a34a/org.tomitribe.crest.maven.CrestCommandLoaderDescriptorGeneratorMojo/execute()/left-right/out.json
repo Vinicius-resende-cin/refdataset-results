@@ -1,0 +1,83 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>,$u5 = new java.io.FileWriter,73,SourceNode, path: (<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>, specialinvoke $u5.<java.io.FileWriter: void <init>(java.io.File)>($stack26), 73)) => Node(<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>,virtualinvoke $u5.<java.io.FileWriter: void write(java.lang.String)>($stack32),75,SinkNode, path: (<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>, virtualinvoke $u5.<java.io.FileWriter: void write(java.lang.String)>($stack32), 75)) SINK=>BASE: Node(<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>,$u1 = new java.util.TreeSet,62,SourceNode, path: (<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>, specialinvoke $u1.<java.util.TreeSet: void <init>()>(), 62)) => Node(<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>,$stack40 = interfaceinvoke $u1.<java.util.Collection: java.util.Iterator iterator()>(),74,SinkNode, path: (<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>, $stack40 = interfaceinvoke $u1.<java.util.Collection: java.util.Iterator iterator()>(), 74)) => Node(<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>,$stack28 = interfaceinvoke $stack40.<java.util.Iterator: java.lang.Object next()>(),74,SinkNode, path: (<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>, $stack28 = interfaceinvoke $stack40.<java.util.Iterator: java.lang.Object next()>(), 74)) => Node(<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>,cmd = (java.lang.String) $stack28,74,SinkNode, path: (<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>, cmd = (java.lang.String) $stack28, 74)) => Node(<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>,$u6 = new java.lang.StringBuilder,75,SinkNode, path: (<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>, specialinvoke $u6.<java.lang.StringBuilder: void <init>()>(), 75)) => Node(<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>,$stack30 = virtualinvoke $u6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(cmd),75,SinkNode, path: (<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>, $stack30 = virtualinvoke $u6.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(cmd), 75)) => Node(<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>,$stack31 = virtualinvoke $stack30.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>(10),75,SinkNode, path: (<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>, $stack31 = virtualinvoke $stack30.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>(10), 75))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$u1 = new java.util.TreeSet",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+					"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+					"line": 62
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+	"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+	"line": 62
+},{
+	"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+	"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+	"line": 74
+},{
+	"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+	"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+	"line": 74
+},{
+	"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+	"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+	"line": 74
+},{
+	"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+	"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+	"line": 75
+},{
+	"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+	"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+	"line": 75
+},{
+	"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+	"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+	"line": 75
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$u5 = new java.io.FileWriter",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+					"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+					"line": 73
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+	"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+	"line": 73
+},{
+	"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+	"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+	"line": 75
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke $u5.<java.io.FileWriter: void write(java.lang.String)>($stack32)",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo",
+					"method": "<org.tomitribe.crest.maven.CrestCommandLoaderDescriptorGeneratorMojo: void execute()>",
+					"line": 75
+				}
+			}
+		]
+	}
+}
+
+]

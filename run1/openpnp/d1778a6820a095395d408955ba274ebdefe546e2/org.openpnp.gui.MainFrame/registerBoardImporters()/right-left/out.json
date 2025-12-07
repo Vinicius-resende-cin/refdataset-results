@@ -1,0 +1,1752 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<javax.swing.JMenuItem: void <init>(javax.swing.Action)> - <javax.swing.JMenu: javax.swing.JMenuItem add(javax.swing.JMenuItem)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = new javax.swing.JMenuItem",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "502"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack7.<javax.swing.JMenu: javax.swing.JMenuItem add(javax.swing.JMenuItem)>($stack5)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "513"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "513"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "boardImporter = (org.openpnp.gui.importer.BoardImporter) $stack4",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "497"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "497"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "l2 := @parameter1: org.openpnp.gui.importer.BoardImporter",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter> = l2",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "502"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "502"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = interfaceinvoke $stack4.<org.openpnp.gui.importer.BoardImporter: java.lang.String getImporterName()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>('Name', $stack5)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter> - <org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter> = l2",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "502"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "502"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack6 = this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = interfaceinvoke $stack6.<org.openpnp.gui.importer.BoardImporter: java.lang.String getImporterDescription()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>('ShortDescription', $stack7)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.Error: void <init>(java.lang.Throwable)> - <java.lang.Error: void <init>(java.lang.Throwable)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack10 = new java.lang.Error",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "500"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "500"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "500"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "500"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter> - <org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = interfaceinvoke $stack4.<org.openpnp.gui.importer.BoardImporter: java.lang.String getImporterName()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>('Name', $stack5)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "boardImporter = (org.openpnp.gui.importer.BoardImporter) $stack4",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "497"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "497"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $stack6.<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>(this, boardImporter, boardImporterClass)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "502"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter> - <org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack6 = this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = interfaceinvoke $stack6.<org.openpnp.gui.importer.BoardImporter: java.lang.String getImporterDescription()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>('ShortDescription', $stack7)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter> - <org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack6 = this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = interfaceinvoke $stack6.<org.openpnp.gui.importer.BoardImporter: java.lang.String getImporterDescription()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>('ShortDescription', $stack7)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "boardImporter = (org.openpnp.gui.importer.BoardImporter) $stack4",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "497"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "497"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "l2 := @parameter1: org.openpnp.gui.importer.BoardImporter",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter> = l2",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "502"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "502"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack6 = this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = interfaceinvoke $stack6.<org.openpnp.gui.importer.BoardImporter: java.lang.String getImporterDescription()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>('ShortDescription', $stack7)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "505"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "505"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.gui.MainFrame: javax.swing.JMenu mnImport> - <javax.swing.JMenu: javax.swing.JMenuItem add(javax.swing.JMenuItem)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = this.<org.openpnp.gui.MainFrame: javax.swing.JMenu mnImport>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "513"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "513"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack7.<javax.swing.JMenu: javax.swing.JMenuItem add(javax.swing.JMenuItem)>($stack5)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "513"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "513"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter> - <org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter> = l2",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "502"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "502"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = this.<org.openpnp.gui.MainFrame$7: org.openpnp.gui.importer.BoardImporter val$boardImporter>",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = interfaceinvoke $stack4.<org.openpnp.gui.importer.BoardImporter: java.lang.String getImporterName()>()",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<org.openpnp.gui.MainFrame$7: void putValue(java.lang.String,java.lang.Object)>('Name', $stack5)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame$7",
+  "method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+  "line": "504"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"},{
+"class": "org.openpnp.gui.MainFrame$7",
+"method": "<org.openpnp.gui.MainFrame$7: void <init>(org.openpnp.gui.MainFrame,org.openpnp.gui.importer.BoardImporter,java.lang.Class)>",
+"line": "504"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<javax.swing.JMenuItem: void <init>(javax.swing.Action)> - <javax.swing.JMenuItem: void <init>(javax.swing.Action)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = new javax.swing.JMenuItem",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "502"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $stack5.<javax.swing.JMenuItem: void <init>(javax.swing.Action)>($stack6)",
+"location": {
+  "file": "",
+  "class": "org.openpnp.gui.MainFrame",
+  "method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+  "line": "502"
+},
+"stackTrace": [{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporters()>",
+"line": "482"},{
+"class": "org.openpnp.gui.MainFrame",
+"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+"line": "502"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,$stack1 = this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace>,818,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318) => (<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>, $stack1 = this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace>, 818)) SINK=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,$stack4 = this.<java.lang.Throwable: java.lang.Object backtrace>,818,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318) => (<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>, $stack4 = this.<java.lang.Throwable: java.lang.Object backtrace>, 818))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": 818
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": 818
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack1 = this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace>",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+					"line": 818
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(),318,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318)) SINK=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(),318,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 318
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 318
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+					"line": 318
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace(int)>(0),820,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318) => (<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace(int)>(0), 820)) SINK=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace(int)>(0),820,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318) => (<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace(int)>(0), 820))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": 820
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": 820
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace(int)>(0)",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+					"line": 820
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this.<java.lang.Throwable: java.lang.Throwable cause> = cause,320,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, this.<java.lang.Throwable: java.lang.Throwable cause> = cause, 320)) SINK=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this.<java.lang.Throwable: java.lang.Throwable cause> = cause,320,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, this.<java.lang.Throwable: java.lang.Throwable cause> = cause, 320))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 320
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 320
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.lang.Throwable cause> = cause",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+					"line": 320
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this.<java.lang.Throwable: java.lang.String detailMessage> = $stack5,319,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, this.<java.lang.Throwable: java.lang.String detailMessage> = $stack5, 319)) SINK=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this.<java.lang.Throwable: java.lang.String detailMessage> = $stack5,319,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, this.<java.lang.Throwable: java.lang.String detailMessage> = $stack5, 319))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 319
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 319
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.lang.String detailMessage> = $stack5",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+					"line": 319
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack3,821,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318) => (<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>, this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack3, 821)) SINK=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318)) => Node(<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>,this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack3,821,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, virtualinvoke this.<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>(), 318) => (<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>, this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack3, 821))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": 821
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+	"line": 821
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack3",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: java.lang.Throwable fillInStackTrace()>",
+					"line": 821
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,specialinvoke this.<java.lang.Object: void <init>()>(),317,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Object: void <init>()>(), 317)) SINK=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,specialinvoke this.<java.lang.Object: void <init>()>(),317,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Object: void <init>()>(), 317))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 317
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 317
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+					"line": 317
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2,213,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2, 213)) SINK=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2,213,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2, 213))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 213
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 213
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.lang.StackTraceElement[] stackTrace> = $stack2",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+					"line": 213
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause),102,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) SINK=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause),102,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": 102
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": 102
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause)",
+				"location": {
+					"file": "",
+					"class": "java.lang.Error",
+					"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+					"line": 102
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3,234,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3, 234)) SINK=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3,234,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3, 234))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 234
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 234
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack3",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+					"line": 234
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this.<java.lang.Throwable: java.lang.Throwable cause> = this,200,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, this.<java.lang.Throwable: java.lang.Throwable cause> = this, 200)) SINK=>BASE: Node(<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>,$stack10 = new java.lang.Error,500,SourceNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Error: void <init>(java.lang.Throwable)>,this := @this: java.lang.Error,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102)) => Node(<java.lang.Throwable: void <init>(java.lang.Throwable)>,this.<java.lang.Throwable: java.lang.Throwable cause> = this,200,SinkNode, path: (<org.openpnp.gui.MainFrame: void registerBoardImporters()>, virtualinvoke this.<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>(class 'Lorg/openpnp/gui/importer/EagleBoardImporter;'), 482) => (<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>, specialinvoke $stack10.<java.lang.Error: void <init>(java.lang.Throwable)>($stack9), 500) => (<java.lang.Error: void <init>(java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.Throwable)>(cause), 102) => (<java.lang.Throwable: void <init>(java.lang.Throwable)>, this.<java.lang.Throwable: java.lang.Throwable cause> = this, 200))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 200
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack10 = new java.lang.Error",
+				"location": {
+					"file": "",
+					"class": "org.openpnp.gui.MainFrame",
+					"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+					"line": 500
+				},
+				"stackTrace": [{
+	"class": "org.openpnp.gui.MainFrame",
+	"method": "<org.openpnp.gui.MainFrame: void registerBoardImporter(java.lang.Class)>",
+	"line": 500
+},{
+	"class": "java.lang.Error",
+	"method": "<java.lang.Error: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": -1
+},{
+	"class": "java.lang.Throwable",
+	"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+	"line": 200
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<java.lang.Throwable: java.lang.Throwable cause> = this",
+				"location": {
+					"file": "",
+					"class": "java.lang.Throwable",
+					"method": "<java.lang.Throwable: void <init>(java.lang.Throwable)>",
+					"line": 200
+				}
+			}
+		]
+	}
+}
+
+]

@@ -1,0 +1,71 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>,$stack14[1] = $stack36,75,SourceNode, path: (<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>, virtualinvoke context.<org.sonar.api.Plugin$Context: org.sonar.api.Plugin$Context addExtensions(java.lang.Object,java.lang.Object,java.lang.Object[])>($stack49, $stack48, $stack14), 49)) => Node(<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>,virtualinvoke context.<org.sonar.api.Plugin$Context: org.sonar.api.Plugin$Context addExtensions(java.lang.Object,java.lang.Object,java.lang.Object[])>($stack49, $stack48, $stack14),49,SinkNode, path: (<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>, virtualinvoke context.<org.sonar.api.Plugin$Context: org.sonar.api.Plugin$Context addExtensions(java.lang.Object,java.lang.Object,java.lang.Object[])>($stack49, $stack48, $stack14), 49)) SINK=>BASE: Node(<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>,$stack7 = virtualinvoke $stack6.<org.sonar.api.config.PropertyDefinition$Builder: org.sonar.api.config.PropertyDefinition$Builder description(java.lang.String)>('path to the \'dependency-check-report.xml\' file'),54,SourceNode, path: (<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>, $stack7 = virtualinvoke $stack6.<org.sonar.api.config.PropertyDefinition$Builder: org.sonar.api.config.PropertyDefinition$Builder description(java.lang.String)>('path to the \'dependency-check-report.xml\' file'), 54)) => Node(<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>,$stack8 = virtualinvoke $stack7.<org.sonar.api.config.PropertyDefinition$Builder: org.sonar.api.config.PropertyDefinition$Builder defaultValue(java.lang.String)>('${WORKSPACE}/dependency-check-report.xml'),55,SinkNode, path: (<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>, $stack8 = virtualinvoke $stack7.<org.sonar.api.config.PropertyDefinition$Builder: org.sonar.api.config.PropertyDefinition$Builder defaultValue(java.lang.String)>('${WORKSPACE}/dependency-check-report.xml'), 55)) => Node(<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>,$stack49 = virtualinvoke $stack8.<org.sonar.api.config.PropertyDefinition$Builder: org.sonar.api.config.PropertyDefinition build()>(),49,SinkNode, path: (<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>, $stack49 = virtualinvoke $stack8.<org.sonar.api.config.PropertyDefinition$Builder: org.sonar.api.config.PropertyDefinition build()>(), 49)) => Node(<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>,virtualinvoke context.<org.sonar.api.Plugin$Context: org.sonar.api.Plugin$Context addExtensions(java.lang.Object,java.lang.Object,java.lang.Object[])>($stack49, $stack48, $stack14),49,SinkNode, path: (<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>, virtualinvoke context.<org.sonar.api.Plugin$Context: org.sonar.api.Plugin$Context addExtensions(java.lang.Object,java.lang.Object,java.lang.Object[])>($stack49, $stack48, $stack14), 49))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = virtualinvoke $stack6.<org.sonar.api.config.PropertyDefinition$Builder: org.sonar.api.config.PropertyDefinition$Builder description(java.lang.String)>('path to the \'dependency-check-report.xml\' file')",
+				"location": {
+					"file": "",
+					"class": "org.sonar.dependencycheck.DependencyCheckPlugin",
+					"method": "<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>",
+					"line": 54
+				},
+				"stackTrace": [{
+	"class": "org.sonar.dependencycheck.DependencyCheckPlugin",
+	"method": "<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>",
+	"line": 54
+},{
+	"class": "org.sonar.dependencycheck.DependencyCheckPlugin",
+	"method": "<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>",
+	"line": 55
+},{
+	"class": "org.sonar.dependencycheck.DependencyCheckPlugin",
+	"method": "<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>",
+	"line": 49
+},{
+	"class": "org.sonar.dependencycheck.DependencyCheckPlugin",
+	"method": "<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>",
+	"line": 49
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack14[1] = $stack36",
+				"location": {
+					"file": "",
+					"class": "org.sonar.dependencycheck.DependencyCheckPlugin",
+					"method": "<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>",
+					"line": 75
+				},
+				"stackTrace": [{
+	"class": "org.sonar.dependencycheck.DependencyCheckPlugin",
+	"method": "<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>",
+	"line": 75
+},{
+	"class": "org.sonar.dependencycheck.DependencyCheckPlugin",
+	"method": "<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>",
+	"line": 49
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke context.<org.sonar.api.Plugin$Context: org.sonar.api.Plugin$Context addExtensions(java.lang.Object,java.lang.Object,java.lang.Object[])>($stack49, $stack48, $stack14)",
+				"location": {
+					"file": "",
+					"class": "org.sonar.dependencycheck.DependencyCheckPlugin",
+					"method": "<org.sonar.dependencycheck.DependencyCheckPlugin: void define(org.sonar.api.Plugin$Context)>",
+					"line": 49
+				}
+			}
+		]
+	}
+}
+
+]

@@ -1,0 +1,71 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>,diff#19 = (java.lang.String) $stack32,151,SourceNode, path: (<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>, diff#19 = (java.lang.String) $stack32, 151)) => Node(<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>,$stack35 = new java.lang.StringBuilder,153,SinkNode, path: (<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>, specialinvoke $stack35.<java.lang.StringBuilder: void <init>()>(), 153)) => Node(<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>,$stack36 = virtualinvoke $stack35.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(diff#19),153,SinkNode, path: (<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>, $stack36 = virtualinvoke $stack35.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(diff#19), 153)) => Node(<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>,$stack37 = virtualinvoke $stack36.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' '),153,SinkNode, path: (<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>, $stack37 = virtualinvoke $stack36.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' '), 153)) SINK=>BASE: Node(<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>,$stack9 = new java.util.ArrayList,119,SourceNode, path: (<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>, specialinvoke $stack9.<java.util.ArrayList: void <init>()>(), 119)) => Node(<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>,interfaceinvoke $stack9.<java.util.List: boolean add(java.lang.Object)>($stack38),153,SinkNode, path: (<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>, interfaceinvoke $stack9.<java.util.List: boolean add(java.lang.Object)>($stack38), 153))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack9 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdGroup",
+					"method": "<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>",
+					"line": 119
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdGroup",
+	"method": "<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>",
+	"line": 119
+},{
+	"class": "org.tomitribe.crest.cmds.CmdGroup",
+	"method": "<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>",
+	"line": 153
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "diff#19 = (java.lang.String) $stack32",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdGroup",
+					"method": "<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>",
+					"line": 151
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdGroup",
+	"method": "<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>",
+	"line": 151
+},{
+	"class": "org.tomitribe.crest.cmds.CmdGroup",
+	"method": "<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>",
+	"line": 153
+},{
+	"class": "org.tomitribe.crest.cmds.CmdGroup",
+	"method": "<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>",
+	"line": 153
+},{
+	"class": "org.tomitribe.crest.cmds.CmdGroup",
+	"method": "<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>",
+	"line": 153
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack37 = virtualinvoke $stack36.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' ')",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdGroup",
+					"method": "<org.tomitribe.crest.cmds.CmdGroup: java.util.Collection complete(java.lang.String,int)>",
+					"line": 153
+				}
+			}
+		]
+	}
+}
+
+]

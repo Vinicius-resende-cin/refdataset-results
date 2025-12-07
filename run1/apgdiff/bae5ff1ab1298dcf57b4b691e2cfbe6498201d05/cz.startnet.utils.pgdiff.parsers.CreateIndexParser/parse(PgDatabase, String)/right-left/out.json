@@ -1,0 +1,1579 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database),52,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20),71,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20),71,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 62
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 71
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+					"line": 192
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 52
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 71
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 71
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String name>,348,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,$stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),282,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5),1863,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5), 1863)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>,79,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgSchema,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database),52,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,name := @parameter0: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack3 = anObject instanceof java.lang.String,1863,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack3 = anObject instanceof java.lang.String, 1863))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+					"line": 79
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 52
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+					"line": 348
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": 348
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 282
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5)",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1863
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>,79,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),110,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String name>,348,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 53
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+					"line": 79
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 110
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": 348
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 74
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database),52,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String name>,348,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 62
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+					"line": 192
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 52
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": 348
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 74
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>,79,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),110,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String name>,348,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,tableName := @parameter0: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName,148,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74) => (<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>, this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName, 148)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),110,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,tableName := @parameter0: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName,148,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74) => (<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>, this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName, 148))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>()",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+					"line": 110
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 110
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": 148
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+					"line": 79
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 110
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": 348
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": 148
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+					"line": 148
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,$stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>,281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>, 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,l2 = interfaceinvoke $stack4.<java.util.List: java.util.Iterator iterator()>(),281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, l2 = interfaceinvoke $stack4.<java.util.List: java.util.Iterator iterator()>(), 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,$stack6 = interfaceinvoke l2.<java.util.Iterator: java.lang.Object next()>(),281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack6 = interfaceinvoke l2.<java.util.Iterator: java.lang.Object next()>(), 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,table = (cz.startnet.utils.pgdiff.schema.PgTable) $stack6,281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String name>,348,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,tableName := @parameter0: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName,148,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74) => (<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>, this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName, 148)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),110,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,tableName := @parameter0: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName,148,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74) => (<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>, this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName, 148))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>()",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+					"line": 110
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 110
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": 148
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+					"line": 281
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": 348
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": 148
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+					"line": 148
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,schema = (cz.startnet.utils.pgdiff.schema.PgSchema) $stack6,113,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgSchema,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack7 = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),114,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53) => (<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>, $stack7 = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 114)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5),1863,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5), 1863)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,$stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),282,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>()",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+					"line": 282
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 282
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "schema = (cz.startnet.utils.pgdiff.schema.PgSchema) $stack6",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+					"line": 113
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 113
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 114
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5)",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1863
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>,79,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),110,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,$stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>,420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, $stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>, 420)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index),420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index), 420)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),110,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,$stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>,420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, $stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>, 420)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index),420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index), 420))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>()",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+					"line": 110
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 110
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+					"line": 79
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 110
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+					"line": 420
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,$stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>,281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>, 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,l2 = interfaceinvoke $stack4.<java.util.List: java.util.Iterator iterator()>(),281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, l2 = interfaceinvoke $stack4.<java.util.List: java.util.Iterator iterator()>(), 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,$stack6 = interfaceinvoke l2.<java.util.Iterator: java.lang.Object next()>(),281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack6 = interfaceinvoke l2.<java.util.Iterator: java.lang.Object next()>(), 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,table = (cz.startnet.utils.pgdiff.schema.PgTable) $stack6,281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20),71,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>,79,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),110,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20),71,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+					"line": 79
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 110
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 71
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+					"line": 281
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 71
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 71
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>,79,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgSchema,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database),52,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,name := @parameter0: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack9 = aString.<java.lang.String: byte coder>,1861,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack9 = aString.<java.lang.String: byte coder>, 1861)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack4 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: java.util.List schemas>,113,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53) => (<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>, $stack4 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: java.util.List schemas>, 113)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,l2 = interfaceinvoke $stack4.<java.util.List: java.util.Iterator iterator()>(),113,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53) => (<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>, l2 = interfaceinvoke $stack4.<java.util.List: java.util.Iterator iterator()>(), 113)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack6 = interfaceinvoke l2.<java.util.Iterator: java.lang.Object next()>(),113,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53) => (<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>, $stack6 = interfaceinvoke l2.<java.util.Iterator: java.lang.Object next()>(), 113)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,schema = (cz.startnet.utils.pgdiff.schema.PgSchema) $stack6,113,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgSchema,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack7 = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),114,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53) => (<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>, $stack7 = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 114)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack12.<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>($stack13), 37) => (<cz.startnet.utils.pgdiff.parsers.Parser: void expect(java.lang.String[])>, virtualinvoke this.<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>(word, 0), 46) => (<cz.startnet.utils.pgdiff.parsers.Parser: boolean expect(java.lang.String,boolean)>, $stack42 = virtualinvoke $stack41.<java.lang.String: boolean equals(java.lang.Object)>(word), 72) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack4 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: java.util.List schemas>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+					"line": 113
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 113
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 113
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 113
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 113
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 114
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+					"line": 79
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 52
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack9 = aString.<java.lang.String: byte coder>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1861
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,$stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>,281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>, 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,l2 = interfaceinvoke $stack4.<java.util.List: java.util.Iterator iterator()>(),281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, l2 = interfaceinvoke $stack4.<java.util.List: java.util.Iterator iterator()>(), 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,$stack6 = interfaceinvoke l2.<java.util.Iterator: java.lang.Object next()>(),281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack6 = interfaceinvoke l2.<java.util.Iterator: java.lang.Object next()>(), 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,table = (cz.startnet.utils.pgdiff.schema.PgTable) $stack6,281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,$stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>,420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, $stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>, 420)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index),420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index), 420)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,$stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>,420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, $stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>, 420)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index),420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index), 420))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 62
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+					"line": 281
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+					"line": 420
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,$stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>,281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>, 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,l2 = interfaceinvoke $stack4.<java.util.List: java.util.Iterator iterator()>(),281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, l2 = interfaceinvoke $stack4.<java.util.List: java.util.Iterator iterator()>(), 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,$stack6 = interfaceinvoke l2.<java.util.Iterator: java.lang.Object next()>(),281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack6 = interfaceinvoke l2.<java.util.Iterator: java.lang.Object next()>(), 281)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>,table = (cz.startnet.utils.pgdiff.schema.PgTable) $stack6,281,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String name>,348,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 53
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack4 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.util.List tables>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+					"line": 281
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>",
+	"line": 281
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": 348
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 74
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>,79,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),110,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20),71,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database),52,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20),71,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+					"line": 192
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 52
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 71
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+					"line": 79
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 110
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 71
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 71
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database),52,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,$stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>,420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, $stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>, 420)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index),420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index), 420)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,$stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>,420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, $stack2 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.util.List indexes>, 420)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>,interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index),420,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>($stack20), 71) => (<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>, interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index), 420))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 62
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+					"line": 192
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 52
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+	"line": 420
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "interfaceinvoke $stack2.<java.util.List: boolean add(java.lang.Object)>(index)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgTable: void addIndex(cz.startnet.utils.pgdiff.schema.PgIndex)>",
+					"line": 420
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>,79,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgSchema,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database),52,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database),52,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+					"line": 192
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 52
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+					"line": 79
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 52
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database)",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+					"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+					"line": 52
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>,79,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack5 = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgSchema,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema defaultSchema>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+					"line": 79
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+					"line": 192
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>()",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+					"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+					"line": 79
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>,192,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52) => (<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>, $stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(), 79)) => Node(<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>,$stack6 = virtualinvoke $stack5.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>(),79,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database),52,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schemaName = staticinvoke <cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>(tableName, database), 52)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,this := @this: cz.startnet.utils.pgdiff.schema.PgTable,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String name>,348,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62) => (<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>, $stack7 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 282)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,tableName := @parameter0: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName,148,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74) => (<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>, this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName, 148)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>,$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>(),110,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName),53,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, schema = virtualinvoke database.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>(schemaName), 53)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName),62,SourceNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, table = virtualinvoke schema.<cz.startnet.utils.pgdiff.schema.PgSchema: cz.startnet.utils.pgdiff.schema.PgTable getTable(java.lang.String)>(objectName), 62)) => Node(<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>,$stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(),74,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, $stack22 = virtualinvoke table.<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>(), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,tableName := @parameter0: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74)) => Node(<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>,this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName,148,SinkNode, path: (<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>, virtualinvoke $stack20.<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>($stack22), 74) => (<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>, this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName, 148))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = virtualinvoke this.<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getDefaultSchema()>()",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+					"line": 110
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgDatabase",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgDatabase: cz.startnet.utils.pgdiff.schema.PgSchema getSchema(java.lang.String)>",
+	"line": 110
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": 148
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+					"line": 192
+				},
+				"stackTrace": [{
+	"class": "cz.startnet.utils.pgdiff.schema.PgSchema",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgSchema: java.lang.String getName()>",
+	"line": 192
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.ParserUtils",
+	"method": "<cz.startnet.utils.pgdiff.parsers.ParserUtils: java.lang.String getSchemaName(java.lang.String,cz.startnet.utils.pgdiff.schema.PgDatabase)>",
+	"line": 79
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 52
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 53
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 62
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgTable",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgTable: java.lang.String getName()>",
+	"line": 348
+},{
+	"class": "cz.startnet.utils.pgdiff.parsers.CreateIndexParser",
+	"method": "<cz.startnet.utils.pgdiff.parsers.CreateIndexParser: void parse(cz.startnet.utils.pgdiff.schema.PgDatabase,java.lang.String)>",
+	"line": 74
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": -1
+},{
+	"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+	"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+	"line": 148
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "this.<cz.startnet.utils.pgdiff.schema.PgIndex: java.lang.String tableName> = tableName",
+				"location": {
+					"file": "",
+					"class": "cz.startnet.utils.pgdiff.schema.PgIndex",
+					"method": "<cz.startnet.utils.pgdiff.schema.PgIndex: void setTableName(java.lang.String)>",
+					"line": 148
+				}
+			}
+		]
+	}
+}
+
+]

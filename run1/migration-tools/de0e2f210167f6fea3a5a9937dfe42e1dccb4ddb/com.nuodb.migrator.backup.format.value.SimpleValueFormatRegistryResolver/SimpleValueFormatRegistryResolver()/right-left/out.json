@@ -1,0 +1,3452 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = new com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "38"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"},{
+"class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+"line": "38"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $stack1.<com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "38"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"},{
+"class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+"line": "38"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack8 = <com.nuodb.migrator.jdbc.metadata.DatabaseInfos: com.nuodb.migrator.jdbc.metadata.DatabaseInfo POSTGRE_SQL>",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "databaseInfo := @parameter0: com.nuodb.migrator.jdbc.metadata.DatabaseInfo",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver",
+  "method": "<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(databaseInfo, service)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver",
+  "method": "<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)>",
+  "line": "75"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver",
+"method": "<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)>",
+"line": "75"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)> - <com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = <com.nuodb.migrator.jdbc.type.jdbc2.JdbcTimestampValue: com.nuodb.migrator.jdbc.type.JdbcTypeValue INSTANCE>",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "41"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack3, $stack2)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "41"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = new com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "46"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack7, $stack6)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "43"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()> - <java.lang.Object: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = new com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "46"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "48"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "48"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = new com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "42"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "42"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat: void <init>()>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat: void <init>()>",
+"line": "44"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcDateValueFormat: void <init>()> - <java.lang.Object: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack6 = new com.nuodb.migrator.backup.format.value.JdbcDateValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "43"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.JdbcDateValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcDateValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcDateValueFormat: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "43"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+"line": "53"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+"line": "53"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+"line": "45"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = new com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "40"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $stack1.<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "40"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = new com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "46"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack5, $stack4)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "42"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = new com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "37"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"},{
+"class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = new com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: java.util.Map valueFormatMap> = $stack2",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "42"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: java.util.Map valueFormatMap>",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "76"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "76"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(jdbcTypeDesc, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "76"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "76"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = new com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "46"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>($stack1)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "40"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)> - <com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = <com.nuodb.migrator.jdbc.type.jdbc2.JdbcTimestampValue: com.nuodb.migrator.jdbc.type.JdbcTypeValue INSTANCE>",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "41"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "jdbcTypeValue := @parameter0: com.nuodb.migrator.jdbc.type.JdbcTypeValue",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = interfaceinvoke jdbcTypeValue.<com.nuodb.migrator.jdbc.type.JdbcTypeValue: com.nuodb.migrator.jdbc.type.JdbcTypeDesc getJdbcTypeDesc()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack3, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = new com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack7, $stack6)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "43"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = new com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack2, $stack1)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "38"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"},{
+"class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+"line": "38"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcDateValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack6 = new com.nuodb.migrator.backup.format.value.JdbcDateValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "43"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack7, $stack6)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "43"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = new com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack5, $stack4)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "42"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.jdbc.type.JdbcTypeValue: com.nuodb.migrator.jdbc.type.JdbcTypeDesc getJdbcTypeDesc()> - <com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = interfaceinvoke jdbcTypeValue.<com.nuodb.migrator.jdbc.type.JdbcTypeValue: com.nuodb.migrator.jdbc.type.JdbcTypeDesc getJdbcTypeDesc()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack3, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat: void <init>()> - <java.lang.Object: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = new com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "41"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+"line": "53"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+"line": "53"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+"line": "45"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = new com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "38"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"},{
+"class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+"line": "38"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"},{
+"class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+"line": "38"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat: void <init>()>",
+  "line": "40"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"},{
+"class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+"line": "38"},{
+"class": "com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.PostgreSQLBitVaryingValueFormat: void <init>()>",
+"line": "40"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: java.util.Map serviceMap> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = this.<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: java.util.Map serviceMap>",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver",
+  "method": "<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)>",
+  "line": "75"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver",
+"method": "<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)>",
+"line": "75"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(databaseInfo, service)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver",
+  "method": "<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)>",
+  "line": "75"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver",
+"method": "<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)>",
+"line": "75"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = new com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "41"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat: void <init>()>",
+  "line": "48"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcTimestampValueFormat: void <init>()>",
+"line": "48"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = new com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "42"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "valueFormat := @parameter1: com.nuodb.migrator.backup.format.value.ValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack3, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = new com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>($stack1)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "40"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.MSSQLServerTimeValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = new com.nuodb.migrator.backup.format.value.MSSQLServerTimeValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+  "line": "38"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"},{
+"class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+"line": "38"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "valueFormat := @parameter1: com.nuodb.migrator.backup.format.value.ValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack3, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack10 = <com.nuodb.migrator.jdbc.metadata.DatabaseInfos: com.nuodb.migrator.jdbc.metadata.DatabaseInfo MSSQL_SERVER>",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "46"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "databaseInfo := @parameter0: com.nuodb.migrator.jdbc.metadata.DatabaseInfo",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver",
+  "method": "<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(databaseInfo, service)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver",
+  "method": "<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)>",
+  "line": "75"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver",
+"method": "<com.nuodb.migrator.jdbc.metadata.resolver.SimpleServiceResolver: void register(com.nuodb.migrator.jdbc.metadata.DatabaseInfo,java.lang.Object)>",
+"line": "75"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = new com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack3, $stack2)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "41"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = new com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "40"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+  "line": "53"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+"line": "53"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = new com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "46"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack3, $stack2)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "41"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat: void <init>()> - <java.lang.Object: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = new com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "42"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "42"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+"line": "53"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+"line": "53"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+"line": "45"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcDateValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack6 = new com.nuodb.migrator.backup.format.value.JdbcDateValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "43"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.JdbcDateValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcDateValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcDateValueFormat: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "43"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcDateValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcDateValueFormat: void <init>()>",
+  "line": "49"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "43"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcDateValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcDateValueFormat: void <init>()>",
+"line": "49"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = new com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "46"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: java.util.Map valueFormatMap>",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "76"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "76"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(jdbcTypeDesc, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "76"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "76"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = <com.nuodb.migrator.jdbc.type.jdbc2.JdbcTimestampValue: com.nuodb.migrator.jdbc.type.JdbcTypeValue INSTANCE>",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "41"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "jdbcTypeValue := @parameter0: com.nuodb.migrator.jdbc.type.JdbcTypeValue",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = interfaceinvoke jdbcTypeValue.<com.nuodb.migrator.jdbc.type.JdbcTypeValue: com.nuodb.migrator.jdbc.type.JdbcTypeDesc getJdbcTypeDesc()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "jdbcTypeDesc := @parameter0: com.nuodb.migrator.jdbc.type.JdbcTypeDesc",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(jdbcTypeDesc, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "76"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "76"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = new com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack3, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()> - <java.lang.Object: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = new com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "40"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+"line": "53"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+"line": "53"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+"line": "45"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: java.util.Map valueFormatMap> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: java.util.Map valueFormatMap>",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "76"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "76"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(jdbcTypeDesc, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "76"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "76"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.MSSQLServerTimeValueFormat: void <init>()> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = new com.nuodb.migrator.backup.format.value.MSSQLServerTimeValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+  "line": "38"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"},{
+"class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+"line": "38"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "valueFormat := @parameter1: com.nuodb.migrator.backup.format.value.ValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "valueFormat := @parameter1: com.nuodb.migrator.backup.format.value.ValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(jdbcTypeDesc, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "76"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "76"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = new com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "42"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack5, $stack4)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "42"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.MSSQLServerTimeValueFormat: void <init>()> - <java.lang.Object: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = new com.nuodb.migrator.backup.format.value.MSSQLServerTimeValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+  "line": "38"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"},{
+"class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+"line": "38"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.MSSQLServerTimeValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.MSSQLServerTimeValueFormat",
+  "method": "<com.nuodb.migrator.backup.format.value.MSSQLServerTimeValueFormat: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"},{
+"class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+"line": "38"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+"line": "53"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.JdbcValueFormat",
+"method": "<com.nuodb.migrator.backup.format.value.JdbcValueFormat: void <init>()>",
+"line": "53"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatBase: void <init>()>",
+"line": "45"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat: void <init>()> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = new com.nuodb.migrator.backup.format.value.JdbcTimeValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "42"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "42"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "valueFormat := @parameter1: com.nuodb.migrator.backup.format.value.ValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "valueFormat := @parameter1: com.nuodb.migrator.backup.format.value.ValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(jdbcTypeDesc, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "76"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "76"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcDateValueFormat: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack6 = new com.nuodb.migrator.backup.format.value.JdbcDateValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "43"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "valueFormat := @parameter1: com.nuodb.migrator.backup.format.value.ValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack3, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.jdbc.type.JdbcTypeValue: com.nuodb.migrator.jdbc.type.JdbcTypeDesc getJdbcTypeDesc()> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = interfaceinvoke jdbcTypeValue.<com.nuodb.migrator.jdbc.type.JdbcTypeValue: com.nuodb.migrator.jdbc.type.JdbcTypeDesc getJdbcTypeDesc()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "jdbcTypeDesc := @parameter0: com.nuodb.migrator.jdbc.type.JdbcTypeDesc",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(jdbcTypeDesc, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "76"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "76"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()> - <java.lang.Object: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack7 = new com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.PostgreSQLValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "45"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "48"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "40"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void <init>(com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "48"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()> - <com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = new com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+  "line": "46"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.MSSQLServerValueFormatRegistry: void <init>()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "46"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>($stack3, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "71"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.nuodb.migrator.backup.format.value.JdbcDateValueFormat: void <init>()> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack6 = new com.nuodb.migrator.backup.format.value.JdbcDateValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+  "method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+  "line": "43"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "43"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "valueFormat := @parameter1: com.nuodb.migrator.backup.format.value.ValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "valueFormat := @parameter1: com.nuodb.migrator.backup.format.value.ValueFormat",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(jdbcTypeDesc, valueFormat)",
+"location": {
+  "file": "",
+  "class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+  "method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+  "line": "76"
+},
+"stackTrace": [{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistryResolver: void <init>()>",
+"line": "42"},{
+"class": "com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.DB2ValueFormatRegistry: void <init>()>",
+"line": "37"},{
+"class": "com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry",
+"method": "<com.nuodb.migrator.backup.format.value.SimpleValueFormatRegistry: void <init>()>",
+"line": "41"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeValue,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "71"},{
+"class": "com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase",
+"method": "<com.nuodb.migrator.backup.format.value.ValueFormatRegistryBase: void addValueFormat(com.nuodb.migrator.jdbc.type.JdbcTypeDesc,com.nuodb.migrator.backup.format.value.ValueFormat)>",
+"line": "76"}]
+}]
+}
+}
+
+]

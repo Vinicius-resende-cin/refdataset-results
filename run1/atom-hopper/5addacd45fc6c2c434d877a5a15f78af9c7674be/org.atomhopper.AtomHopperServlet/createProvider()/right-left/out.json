@@ -1,0 +1,158 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "toffset - toffset",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "toffset = toffset << 1",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "startsWith",
+					"line": 2295
+				},
+				"stackTrace": [{
+	"class": "org.atomhopper.AtomHopperServlet",
+	"method": "createProvider",
+	"line": 131
+},{
+	"class": "org.atomhopper.config.WorkspaceConfigProcessor",
+	"method": "<init>",
+	"line": 45
+},{
+	"class": "org.atomhopper.util.TargetRegexBuilder",
+	"method": "setContextPath",
+	"line": 34
+},{
+	"class": "java.lang.String",
+	"method": "startsWith",
+	"line": 2327
+},{
+	"class": "java.lang.String",
+	"method": "startsWith",
+	"line": 2295
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "toffset = toffset << 1",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "startsWith",
+					"line": 2295
+				},
+				"stackTrace": [{
+	"class": "org.atomhopper.AtomHopperServlet",
+	"method": "createProvider",
+	"line": 131
+},{
+	"class": "org.atomhopper.config.WorkspaceConfigProcessor",
+	"method": "<init>",
+	"line": 45
+},{
+	"class": "org.atomhopper.util.TargetRegexBuilder",
+	"method": "setContextPath",
+	"line": 34
+},{
+	"class": "java.lang.String",
+	"method": "startsWith",
+	"line": 2327
+},{
+	"class": "java.lang.String",
+	"method": "startsWith",
+	"line": 2295
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "cfgProcessor - cfgProcessor",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "cfgProcessor = $stack30",
+				"location": {
+					"file": "",
+					"class": "org.atomhopper.AtomHopperServlet",
+					"method": "createProvider",
+					"line": 131
+				},
+				"stackTrace": [{
+	"class": "org.atomhopper.AtomHopperServlet",
+	"method": "createProvider",
+	"line": 131
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "cfgProcessor = $stack30",
+				"location": {
+					"file": "",
+					"class": "org.atomhopper.AtomHopperServlet",
+					"method": "createProvider",
+					"line": 131
+				},
+				"stackTrace": [{
+	"class": "org.atomhopper.AtomHopperServlet",
+	"method": "createProvider",
+	"line": 131
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "atomhopperUrlPattern - atomhopperUrlPattern",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "atomhopperUrlPattern = $stack36",
+				"location": {
+					"file": "",
+					"class": "org.atomhopper.AtomHopperServlet",
+					"method": "createProvider",
+					"line": 118
+				},
+				"stackTrace": [{
+	"class": "org.atomhopper.AtomHopperServlet",
+	"method": "createProvider",
+	"line": 118
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "atomhopperUrlPattern = $stack36",
+				"location": {
+					"file": "",
+					"class": "org.atomhopper.AtomHopperServlet",
+					"method": "createProvider",
+					"line": 118
+				},
+				"stackTrace": [{
+	"class": "org.atomhopper.AtomHopperServlet",
+	"method": "createProvider",
+	"line": 118
+}]
+			}
+		]
+	}
+}
+
+]

@@ -1,0 +1,2857 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.apache.accumulo.server.conf.ZooConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getInstance(org.apache.accumulo.core.client.Instance,org.apache.accumulo.core.conf.AccumuloConfiguration)> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack3 = <org.apache.accumulo.server.conf.ZooConfiguration: org.apache.accumulo.server.conf.ZooConfiguration instance>",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ZooConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ZooConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getInstance(org.apache.accumulo.core.client.Instance,org.apache.accumulo.core.conf.AccumuloConfiguration)>",
+  "line": "56"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+"line": "104"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+"line": "50"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <org.apache.accumulo.server.conf.ZooConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getInstance(org.apache.accumulo.core.client.Instance,org.apache.accumulo.core.conf.AccumuloConfiguration)>(instance, $r0)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+"line": "104"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>($stack1)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+  "line": "104"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.TabletServer",
+  "method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+  "line": "897"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3057"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack41 = virtualinvoke $stack33.<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "acuconf := @parameter1: org.apache.accumulo.core.conf.AccumuloConfiguration",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack67 = staticinvoke <org.apache.accumulo.server.util.FileUtil: long countIndexEntries(org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,boolean,org.apache.hadoop.conf.Configuration,org.apache.accumulo.server.fs.VolumeManager,java.util.ArrayList)>(acuconf, prevEndRow, endRow, mapFiles, 1, conf, fs, $u0)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "218"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "218"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack30 = $stack67 + 2L",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack31 = (double) $stack30",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "l15 = $stack32 / $stack31",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack42 = staticinvoke <org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>($stack34, $stack41, $stack40, $stack39, $stack38, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "specialinvoke $u6.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: void <init>(double,org.apache.hadoop.io.Text)>($stack42, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "tsp = splitPoint.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: org.apache.hadoop.io.Text row>",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3533"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3533"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.apache.hadoop.fs.Path: void <init>(java.lang.String)> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = new org.apache.hadoop.fs.Path",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "51"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"},{
+"class": "org.apache.accumulo.server.util.TabletOperations",
+"method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+"line": "51"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack31 = interfaceinvoke fs.<org.apache.accumulo.server.fs.VolumeManager: org.apache.hadoop.fs.FileSystem getFileSystemByPath(org.apache.hadoop.fs.Path)>($stack12)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "55"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"},{
+"class": "org.apache.accumulo.server.util.TabletOperations",
+"method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+"line": "55"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack32 = virtualinvoke $stack12.<org.apache.hadoop.fs.Path: org.apache.hadoop.fs.Path makeQualified(org.apache.hadoop.fs.FileSystem)>($stack31)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "55"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"},{
+"class": "org.apache.accumulo.server.util.TabletOperations",
+"method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+"line": "55"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack33 = virtualinvoke $stack32.<org.apache.hadoop.fs.Path: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "55"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.TabletServer",
+  "method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+  "line": "897"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3057"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack41 = virtualinvoke $stack33.<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "acuconf := @parameter1: org.apache.accumulo.core.conf.AccumuloConfiguration",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack67 = staticinvoke <org.apache.accumulo.server.util.FileUtil: long countIndexEntries(org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,boolean,org.apache.hadoop.conf.Configuration,org.apache.accumulo.server.fs.VolumeManager,java.util.ArrayList)>(acuconf, prevEndRow, endRow, mapFiles, 1, conf, fs, $u0)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "218"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "218"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack30 = $stack67 + 2L",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack31 = (double) $stack30",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "l15 = $stack32 / $stack31",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack42 = staticinvoke <org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>($stack34, $stack41, $stack40, $stack39, $stack38, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "specialinvoke $u6.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: void <init>(double,org.apache.hadoop.io.Text)>($stack42, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "tsp = splitPoint.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: org.apache.hadoop.io.Text row>",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3533"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3533"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.util.TreeMap: void <init>()> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.util.SortedMap datafiles>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u9 = new java.util.TreeMap",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3542"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3542"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "dfv := @parameter1: java.util.SortedMap",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.util.SortedMap datafiles> = dfv",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3474"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3474"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "unknown - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$r0 = (org.apache.accumulo.core.conf.AccumuloConfiguration) $stack1",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+"line": "104"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+"line": "-1"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <org.apache.accumulo.server.conf.ZooConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getInstance(org.apache.accumulo.core.client.Instance,org.apache.accumulo.core.conf.AccumuloConfiguration)>(instance, $r0)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+"line": "104"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>($stack1)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+  "line": "104"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.TabletServer",
+  "method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+  "line": "897"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3057"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack41 = virtualinvoke $stack33.<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "acuconf := @parameter1: org.apache.accumulo.core.conf.AccumuloConfiguration",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack67 = staticinvoke <org.apache.accumulo.server.util.FileUtil: long countIndexEntries(org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,boolean,org.apache.hadoop.conf.Configuration,org.apache.accumulo.server.fs.VolumeManager,java.util.ArrayList)>(acuconf, prevEndRow, endRow, mapFiles, 1, conf, fs, $u0)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "218"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "218"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack30 = $stack67 + 2L",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack31 = (double) $stack30",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "l15 = $stack32 / $stack31",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack42 = staticinvoke <org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>($stack34, $stack41, $stack40, $stack39, $stack38, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "specialinvoke $u6.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: void <init>(double,org.apache.hadoop.io.Text)>($stack42, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "tsp = splitPoint.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: org.apache.hadoop.io.Text row>",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3533"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3533"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.DefaultConfiguration getDefaultConfiguration()> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack0 = staticinvoke <org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.DefaultConfiguration getDefaultConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.SiteConfiguration getSiteConfiguration()>",
+  "line": "38"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+"line": "104"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+"line": "50"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.SiteConfiguration getSiteConfiguration()>",
+"line": "38"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$r0 = (org.apache.accumulo.core.conf.AccumuloConfiguration) $stack0",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.SiteConfiguration getSiteConfiguration()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+"line": "104"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+"line": "50"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.SiteConfiguration getSiteConfiguration()>",
+"line": "-1"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = staticinvoke <org.apache.accumulo.core.conf.SiteConfiguration: org.apache.accumulo.core.conf.SiteConfiguration getInstance(org.apache.accumulo.core.conf.AccumuloConfiguration)>($r0)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.SiteConfiguration getSiteConfiguration()>",
+  "line": "38"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2659"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: long getFlushID()>",
+"line": "2362"},{
+"class": "org.apache.accumulo.server.client.HdfsZooInstance",
+"method": "<org.apache.accumulo.server.client.HdfsZooInstance: org.apache.accumulo.core.client.Instance getInstance()>",
+"line": "73"},{
+"class": "org.apache.accumulo.server.client.HdfsZooInstance",
+"method": "<org.apache.accumulo.server.client.HdfsZooInstance: void <init>()>",
+"line": "65"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = staticinvoke <org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.SiteConfiguration getSiteConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+"line": "104"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+"line": "50"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$r0 = (org.apache.accumulo.core.conf.AccumuloConfiguration) $stack1",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+"line": "104"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+"line": "-1"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <org.apache.accumulo.server.conf.ZooConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getInstance(org.apache.accumulo.core.client.Instance,org.apache.accumulo.core.conf.AccumuloConfiguration)>(instance, $r0)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+"line": "104"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>($stack1)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+  "line": "104"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.TabletServer",
+  "method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+  "line": "897"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3057"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack41 = virtualinvoke $stack33.<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "acuconf := @parameter1: org.apache.accumulo.core.conf.AccumuloConfiguration",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack67 = staticinvoke <org.apache.accumulo.server.util.FileUtil: long countIndexEntries(org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,boolean,org.apache.hadoop.conf.Configuration,org.apache.accumulo.server.fs.VolumeManager,java.util.ArrayList)>(acuconf, prevEndRow, endRow, mapFiles, 1, conf, fs, $u0)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "218"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "218"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack30 = $stack67 + 2L",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack31 = (double) $stack30",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "l15 = $stack32 / $stack31",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack42 = staticinvoke <org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>($stack34, $stack41, $stack40, $stack39, $stack38, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "specialinvoke $u6.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: void <init>(double,org.apache.hadoop.io.Text)>($stack42, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "tsp = splitPoint.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: org.apache.hadoop.io.Text row>",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3533"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3533"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.apache.hadoop.fs.Path: org.apache.hadoop.fs.Path makeQualified(org.apache.hadoop.fs.FileSystem)> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack32 = virtualinvoke $stack12.<org.apache.hadoop.fs.Path: org.apache.hadoop.fs.Path makeQualified(org.apache.hadoop.fs.FileSystem)>($stack31)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "55"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"},{
+"class": "org.apache.accumulo.server.util.TabletOperations",
+"method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+"line": "55"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack33 = virtualinvoke $stack32.<org.apache.hadoop.fs.Path: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "55"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.client.Instance instance> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.client.Instance instance>",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+  "line": "104"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+"line": "104"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>($stack1)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+  "line": "104"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.TabletServer",
+  "method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+  "line": "897"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3057"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack41 = virtualinvoke $stack33.<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "acuconf := @parameter1: org.apache.accumulo.core.conf.AccumuloConfiguration",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack67 = staticinvoke <org.apache.accumulo.server.util.FileUtil: long countIndexEntries(org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,boolean,org.apache.hadoop.conf.Configuration,org.apache.accumulo.server.fs.VolumeManager,java.util.ArrayList)>(acuconf, prevEndRow, endRow, mapFiles, 1, conf, fs, $u0)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "218"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "218"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack30 = $stack67 + 2L",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack31 = (double) $stack30",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "l15 = $stack32 / $stack31",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack42 = staticinvoke <org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>($stack34, $stack41, $stack40, $stack39, $stack38, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "specialinvoke $u6.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: void <init>(double,org.apache.hadoop.io.Text)>($stack42, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "tsp = splitPoint.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: org.apache.hadoop.io.Text row>",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3533"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3533"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.util.TreeMap: void <init>()> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u10 = new java.util.TreeMap",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3543"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3543"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke $u15.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>($stack114, $u10, time, $stack113, $stack112)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3566"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <org.apache.accumulo.server.conf.ZooConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getInstance(org.apache.accumulo.core.client.Instance,org.apache.accumulo.core.conf.AccumuloConfiguration)>(instance, $r0)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>",
+  "line": "50"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"},{
+"class": "org.apache.accumulo.server.conf.ServerConfiguration",
+"method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+"line": "104"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = staticinvoke <org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.server.conf.ZooConfiguration getZooConfiguration(org.apache.accumulo.core.client.Instance)>($stack1)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.conf.ServerConfiguration",
+  "method": "<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>",
+  "line": "104"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3506"},{
+"class": "org.apache.accumulo.server.tabletserver.TabletServer",
+"method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+"line": "897"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<org.apache.accumulo.server.conf.ServerConfiguration: org.apache.accumulo.core.conf.AccumuloConfiguration getConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.TabletServer",
+  "method": "<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>",
+  "line": "897"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3057"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack41 = virtualinvoke $stack33.<org.apache.accumulo.server.tabletserver.TabletServer: org.apache.accumulo.core.conf.AccumuloConfiguration getSystemConfiguration()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "acuconf := @parameter1: org.apache.accumulo.core.conf.AccumuloConfiguration",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack67 = staticinvoke <org.apache.accumulo.server.util.FileUtil: long countIndexEntries(org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,boolean,org.apache.hadoop.conf.Configuration,org.apache.accumulo.server.fs.VolumeManager,java.util.ArrayList)>(acuconf, prevEndRow, endRow, mapFiles, 1, conf, fs, $u0)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "218"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "218"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack30 = $stack67 + 2L",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack31 = (double) $stack30",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"},{
+"class": "org.apache.accumulo.server.util.FileUtil",
+"method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+"line": "247"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "l15 = $stack32 / $stack31",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.FileUtil",
+  "method": "<org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>",
+  "line": "247"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack42 = staticinvoke <org.apache.accumulo.server.util.FileUtil: double estimatePercentageLTE(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,org.apache.hadoop.io.Text)>($stack34, $stack41, $stack40, $stack39, $stack38, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "specialinvoke $u6.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: void <init>(double,org.apache.hadoop.io.Text)>($stack42, $u5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3520"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3520"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "tsp = splitPoint.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: org.apache.hadoop.io.Text row>",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3533"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3533"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.util.TreeMap: void <init>()> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.util.SortedMap datafiles>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u10 = new java.util.TreeMap",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3543"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3543"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "dfv := @parameter1: java.util.SortedMap",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.util.SortedMap datafiles> = dfv",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3474"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3474"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.apache.hadoop.fs.Path: org.apache.hadoop.fs.Path makeQualified(org.apache.hadoop.fs.FileSystem)> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack49 = virtualinvoke $stack39.<org.apache.hadoop.fs.Path: org.apache.hadoop.fs.Path makeQualified(org.apache.hadoop.fs.FileSystem)>($stack48)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "47"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"},{
+"class": "org.apache.accumulo.server.util.TabletOperations",
+"method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+"line": "47"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack50 = virtualinvoke $stack49.<org.apache.hadoop.fs.Path: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "47"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.apache.hadoop.fs.Path: void <init>(java.lang.String)> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack39 = new org.apache.hadoop.fs.Path",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"},{
+"class": "org.apache.accumulo.server.util.TabletOperations",
+"method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+"line": "45"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack48 = interfaceinvoke fs.<org.apache.accumulo.server.fs.VolumeManager: org.apache.hadoop.fs.FileSystem getFileSystemByPath(org.apache.hadoop.fs.Path)>($stack39)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "47"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"},{
+"class": "org.apache.accumulo.server.util.TabletOperations",
+"method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+"line": "47"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack49 = virtualinvoke $stack39.<org.apache.hadoop.fs.Path: org.apache.hadoop.fs.Path makeQualified(org.apache.hadoop.fs.FileSystem)>($stack48)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "47"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"},{
+"class": "org.apache.accumulo.server.util.TabletOperations",
+"method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+"line": "47"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack50 = virtualinvoke $stack49.<org.apache.hadoop.fs.Path: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "47"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.util.HashSet: void <init>(java.util.Collection)> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack5 = new java.util.HashSet",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$DatafileManager",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$DatafileManager: java.util.Set getFiles()>",
+  "line": "1068"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$DatafileManager",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$DatafileManager: java.util.Set getFiles()>",
+"line": "1068"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = staticinvoke <java.util.Collections: java.util.Set unmodifiableSet(java.util.Set)>($stack5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$DatafileManager",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$DatafileManager: java.util.Set getFiles()>",
+  "line": "1069"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack133 = virtualinvoke $stack132.<org.apache.accumulo.server.tabletserver.Tablet$DatafileManager: java.util.Set getFiles()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3517"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3517"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "files := @parameter0: java.util.Collection",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack111 = staticinvoke <org.apache.accumulo.server.util.FileUtil: java.util.SortedMap findMidPoint(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,double)>($stack20, $stack25, $stack24, $stack23, files, 0.25)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+  "line": "3057"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3057"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack68 = interfaceinvoke $stack111.<java.util.SortedMap: java.lang.Object get(java.lang.Object)>($stack67)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+  "line": "3077"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3077"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "lastKey = (org.apache.accumulo.core.data.Key) $stack68",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+  "line": "3077"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3077"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack86 = virtualinvoke lastKey.<org.apache.accumulo.core.data.Key: org.apache.hadoop.io.Text getRow()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+  "line": "3082"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3082"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "row := @parameter1: org.apache.hadoop.io.Text",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: void <init>(double,org.apache.hadoop.io.Text)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3082"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "tsp = splitPoint.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: org.apache.hadoop.io.Text row>",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3533"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3533"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.apache.accumulo.server.tabletserver.Tablet$DatafileManager: java.util.Set getFiles()> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack9 = staticinvoke <java.util.Collections: java.util.Set unmodifiableSet(java.util.Set)>($stack5)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$DatafileManager",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$DatafileManager: java.util.Set getFiles()>",
+  "line": "1069"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack133 = virtualinvoke $stack132.<org.apache.accumulo.server.tabletserver.Tablet$DatafileManager: java.util.Set getFiles()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3517"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3517"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "files := @parameter0: java.util.Collection",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack111 = staticinvoke <org.apache.accumulo.server.util.FileUtil: java.util.SortedMap findMidPoint(org.apache.accumulo.server.fs.VolumeManager,org.apache.accumulo.core.conf.AccumuloConfiguration,org.apache.hadoop.io.Text,org.apache.hadoop.io.Text,java.util.Collection,double)>($stack20, $stack25, $stack24, $stack23, files, 0.25)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+  "line": "3057"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3057"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack68 = interfaceinvoke $stack111.<java.util.SortedMap: java.lang.Object get(java.lang.Object)>($stack67)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+  "line": "3077"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3077"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "lastKey = (org.apache.accumulo.core.data.Key) $stack68",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+  "line": "3077"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3077"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack86 = virtualinvoke lastKey.<org.apache.accumulo.core.data.Key: org.apache.hadoop.io.Text getRow()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+  "line": "3082"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3082"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "row := @parameter1: org.apache.hadoop.io.Text",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: void <init>(double,org.apache.hadoop.io.Text)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3495"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: void initiateClose(boolean,boolean,boolean)>",
+"line": "2673"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$MinorCompactionTask: void run()>",
+"line": "2198"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: boolean needsSplit()>",
+"line": "3131"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec findSplitRow(java.util.Collection)>",
+"line": "3082"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "tsp = splitPoint.<org.apache.accumulo.server.tabletserver.Tablet$SplitRowSpec: org.apache.hadoop.io.Text row>",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3533"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3533"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.fs.VolumeManager fs> - <org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack57 = this.<org.apache.accumulo.server.tabletserver.Tablet: org.apache.accumulo.server.fs.VolumeManager fs>",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "fs := @parameter0: org.apache.accumulo.server.fs.VolumeManager",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack48 = interfaceinvoke fs.<org.apache.accumulo.server.fs.VolumeManager: org.apache.hadoop.fs.FileSystem getFileSystemByPath(org.apache.hadoop.fs.Path)>($stack39)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "47"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"},{
+"class": "org.apache.accumulo.server.util.TabletOperations",
+"method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+"line": "47"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack49 = virtualinvoke $stack39.<org.apache.hadoop.fs.Path: org.apache.hadoop.fs.Path makeQualified(org.apache.hadoop.fs.FileSystem)>($stack48)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "47"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"},{
+"class": "org.apache.accumulo.server.util.TabletOperations",
+"method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+"line": "47"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack50 = virtualinvoke $stack49.<org.apache.hadoop.fs.Path: java.lang.String toString()>()",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.util.TabletOperations",
+  "method": "<org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>",
+  "line": "47"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "lowDirectory = staticinvoke <org.apache.accumulo.server.util.TabletOperations: java.lang.String createTabletDirectory(org.apache.accumulo.server.fs.VolumeManager,java.lang.String,org.apache.hadoop.io.Text)>($stack57, $stack59, tsp)",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+  "line": "3539"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3539"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "d := @parameter0: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: java.lang.String dir> = d",
+"location": {
+  "file": "",
+  "class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+  "method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+  "line": "3473"
+},
+"stackTrace": [{
+"class": "org.apache.accumulo.server.tabletserver.Tablet",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet: java.util.TreeMap split(byte[])>",
+"line": "3566"},{
+"class": "org.apache.accumulo.server.tabletserver.Tablet$SplitInfo",
+"method": "<org.apache.accumulo.server.tabletserver.Tablet$SplitInfo: void <init>(java.lang.String,java.util.SortedMap,java.lang.String,long,long)>",
+"line": "3473"}]
+}]
+}
+}
+
+]

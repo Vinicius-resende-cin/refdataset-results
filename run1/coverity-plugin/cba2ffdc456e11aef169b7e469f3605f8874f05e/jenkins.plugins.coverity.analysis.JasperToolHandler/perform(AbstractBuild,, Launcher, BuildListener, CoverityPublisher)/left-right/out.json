@@ -1,0 +1,723 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack29 = virtualinvoke $stack28.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(),184,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack29 = virtualinvoke $stack28.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 184)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) SINK=>BASE: Node(<jenkins.plugins.coverity.analysis.CoverityToolHandler: boolean importMsvsca(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,java.lang.String,jenkins.plugins.coverity.CoverityTempDir,boolean)>,$u1 = new java.util.ArrayList,170,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, givenJar#218 = virtualinvoke this.<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean importMsvsca(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,java.lang.String,jenkins.plugins.coverity.CoverityTempDir,boolean)>(build, launcher, listener, home, temp, result_1#217), 451) => (<jenkins.plugins.coverity.analysis.CoverityToolHandler: boolean importMsvsca(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,java.lang.String,jenkins.plugins.coverity.CoverityTempDir,boolean)>, specialinvoke $u1.<java.util.ArrayList: void <init>()>(), 170)) => Node(<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>,cmd := @parameter0: java.util.List,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>,input := @parameter0: java.util.List,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,input := @parameter0: java.util.List,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,e = interfaceinvoke input.<java.util.List: java.util.Iterator iterator()>(),142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, e = interfaceinvoke input.<java.util.List: java.util.Iterator iterator()>(), 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,$stack7 = interfaceinvoke e.<java.util.Iterator: java.lang.Object next()>(),142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, $stack7 = interfaceinvoke e.<java.util.Iterator: java.lang.Object next()>(), 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,arg = (java.lang.String) $stack7,142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, arg = (java.lang.String) $stack7, 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, $stack8 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>(arg, environment), 143)) => Node(<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack5 = aString.<java.lang.String: byte[] value>,1863,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack5 = aString.<java.lang.String: byte[] value>, 1863))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$u1 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.analysis.CoverityToolHandler",
+					"method": "<jenkins.plugins.coverity.analysis.CoverityToolHandler: boolean importMsvsca(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,java.lang.String,jenkins.plugins.coverity.CoverityTempDir,boolean)>",
+					"line": 170
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.analysis.CoverityToolHandler",
+	"method": "<jenkins.plugins.coverity.analysis.CoverityToolHandler: boolean importMsvsca(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,java.lang.String,jenkins.plugins.coverity.CoverityTempDir,boolean)>",
+	"line": 170
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.EnvParser",
+	"method": "<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack29 = virtualinvoke $stack28.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>()",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.DefectFilters",
+					"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+					"line": 184
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 184
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack6 = this.<java.lang.String: byte[] value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1863
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack35 = virtualinvoke $stack34.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(),190,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack35 = virtualinvoke $stack34.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 190)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) SINK=>BASE: Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,arg = (java.lang.String) $stack7,142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, arg = (java.lang.String) $stack7, 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, $stack8 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>(arg, environment), 143)) => Node(<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack5 = aString.<java.lang.String: byte[] value>,1863,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack5 = aString.<java.lang.String: byte[] value>, 1863))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "arg = (java.lang.String) $stack7",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.CoverityUtils",
+					"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.EnvParser",
+	"method": "<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack35 = virtualinvoke $stack34.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>()",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.DefectFilters",
+					"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+					"line": 190
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 190
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack6 = this.<java.lang.String: byte[] value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1863
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack35 = virtualinvoke $stack34.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(),190,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack35 = virtualinvoke $stack34.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 190)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861)) SINK=>BASE: Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,arg = (java.lang.String) $stack7,142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, arg = (java.lang.String) $stack7, 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, $stack8 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>(arg, environment), 143)) => Node(<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack9 = aString.<java.lang.String: byte coder>,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack9 = aString.<java.lang.String: byte coder>, 1861))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "arg = (java.lang.String) $stack7",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.CoverityUtils",
+					"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.EnvParser",
+	"method": "<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack35 = virtualinvoke $stack34.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>()",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.DefectFilters",
+					"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+					"line": 190
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 190
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack10 = this.<java.lang.String: byte coder>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1861
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack37 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>(),193,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack37 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>(), 193)) => Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack38 = virtualinvoke $stack37.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(),193,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack38 = virtualinvoke $stack37.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 193)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861)) SINK=>BASE: Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,arg = (java.lang.String) $stack7,142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, arg = (java.lang.String) $stack7, 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, $stack8 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>(arg, environment), 143)) => Node(<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack9 = aString.<java.lang.String: byte coder>,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack9 = aString.<java.lang.String: byte coder>, 1861))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "arg = (java.lang.String) $stack7",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.CoverityUtils",
+					"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.EnvParser",
+	"method": "<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack37 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>()",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.DefectFilters",
+					"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+					"line": 193
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 193
+},{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 193
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack10 = this.<java.lang.String: byte coder>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1861
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack31 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>(),187,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack31 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>(), 187)) => Node(<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>,this := @this: com.coverity.ws.v9.AttributeDefinitionIdDataObj,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack29 = virtualinvoke $stack28.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 184)) => Node(<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>,$stack1 = this.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String name>,47,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack29 = virtualinvoke $stack28.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 184)) => Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack32 = virtualinvoke $stack31.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(),187,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack32 = virtualinvoke $stack31.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 187)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) SINK=>BASE: Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,arg = (java.lang.String) $stack7,142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, arg = (java.lang.String) $stack7, 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, $stack8 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>(arg, environment), 143)) => Node(<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack5 = aString.<java.lang.String: byte[] value>,1863,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack5 = aString.<java.lang.String: byte[] value>, 1863))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "arg = (java.lang.String) $stack7",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.CoverityUtils",
+					"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.EnvParser",
+	"method": "<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack31 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>()",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.DefectFilters",
+					"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+					"line": 187
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 187
+},{
+	"class": "com.coverity.ws.v9.AttributeDefinitionIdDataObj",
+	"method": "<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "com.coverity.ws.v9.AttributeDefinitionIdDataObj",
+	"method": "<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>",
+	"line": 47
+},{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 187
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack6 = this.<java.lang.String: byte[] value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1863
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack29 = virtualinvoke $stack28.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(),184,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack29 = virtualinvoke $stack28.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 184)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861)) SINK=>BASE: Node(<jenkins.plugins.coverity.analysis.CoverityToolHandler: boolean importMsvsca(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,java.lang.String,jenkins.plugins.coverity.CoverityTempDir,boolean)>,$u1 = new java.util.ArrayList,170,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, givenJar#218 = virtualinvoke this.<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean importMsvsca(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,java.lang.String,jenkins.plugins.coverity.CoverityTempDir,boolean)>(build, launcher, listener, home, temp, result_1#217), 451) => (<jenkins.plugins.coverity.analysis.CoverityToolHandler: boolean importMsvsca(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,java.lang.String,jenkins.plugins.coverity.CoverityTempDir,boolean)>, specialinvoke $u1.<java.util.ArrayList: void <init>()>(), 170)) => Node(<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>,cmd := @parameter0: java.util.List,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>,input := @parameter0: java.util.List,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,input := @parameter0: java.util.List,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,e = interfaceinvoke input.<java.util.List: java.util.Iterator iterator()>(),142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, e = interfaceinvoke input.<java.util.List: java.util.Iterator iterator()>(), 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,$stack7 = interfaceinvoke e.<java.util.Iterator: java.lang.Object next()>(),142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, $stack7 = interfaceinvoke e.<java.util.Iterator: java.lang.Object next()>(), 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,arg = (java.lang.String) $stack7,142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, arg = (java.lang.String) $stack7, 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, $stack8 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>(arg, environment), 143)) => Node(<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack9 = aString.<java.lang.String: byte coder>,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack9 = aString.<java.lang.String: byte coder>, 1861))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$u1 = new java.util.ArrayList",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.analysis.CoverityToolHandler",
+					"method": "<jenkins.plugins.coverity.analysis.CoverityToolHandler: boolean importMsvsca(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,java.lang.String,jenkins.plugins.coverity.CoverityTempDir,boolean)>",
+					"line": 170
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.analysis.CoverityToolHandler",
+	"method": "<jenkins.plugins.coverity.analysis.CoverityToolHandler: boolean importMsvsca(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,java.lang.String,jenkins.plugins.coverity.CoverityTempDir,boolean)>",
+	"line": 170
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.EnvParser",
+	"method": "<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack29 = virtualinvoke $stack28.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>()",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.DefectFilters",
+					"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+					"line": 184
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 184
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack10 = this.<java.lang.String: byte coder>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1861
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack37 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>(),193,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack37 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>(), 193)) => Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack38 = virtualinvoke $stack37.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(),193,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack38 = virtualinvoke $stack37.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 193)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) SINK=>BASE: Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,arg = (java.lang.String) $stack7,142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, arg = (java.lang.String) $stack7, 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, $stack8 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>(arg, environment), 143)) => Node(<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack5 = aString.<java.lang.String: byte[] value>,1863,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack5 = aString.<java.lang.String: byte[] value>, 1863))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "arg = (java.lang.String) $stack7",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.CoverityUtils",
+					"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.EnvParser",
+	"method": "<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack37 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>()",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.DefectFilters",
+					"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+					"line": 193
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 193
+},{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 193
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1863
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack6 = this.<java.lang.String: byte[] value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1863
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack31 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>(),187,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack31 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>(), 187)) => Node(<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>,this := @this: com.coverity.ws.v9.AttributeDefinitionIdDataObj,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack29 = virtualinvoke $stack28.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 184)) => Node(<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>,$stack1 = this.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String name>,47,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack29 = virtualinvoke $stack28.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 184)) => Node(<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>,$stack32 = virtualinvoke $stack31.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(),187,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, match = virtualinvoke $stack171.<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>(defect, listener), 608) => (<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>, $stack32 = virtualinvoke $stack31.<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>(), 187)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_22), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861)) SINK=>BASE: Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>,arg = (java.lang.String) $stack7,142,SourceNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, arg = (java.lang.String) $stack7, 142)) => Node(<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, result_1 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>($u1, build, launcher, listener, envVars, useAdvancedParser#4_17), 97) => (<jenkins.plugins.coverity.CoverityUtils: int runCmd(java.util.List,hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,hudson.EnvVars,boolean)>, cmd#4 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>(cmd, launcherEnvVars, useAdvancedParser), 292) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List prepareCmds(java.util.List,java.lang.String[],boolean)>, $stack6 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>(input, $stack4), 188) => (<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>, $stack8 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>(arg, environment), 143)) => Node(<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>,input := @parameter0: java.lang.String,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack9 = aString.<java.lang.String: byte coder>,1861,SinkNode, path: (<jenkins.plugins.coverity.analysis.JasperToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>, $stack799 = staticinvoke <jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>($stack798, envVars, useAdvancedParser#4_26), 65) => (<jenkins.plugins.coverity.CoverityUtils: java.lang.String evaluateEnvVars(java.lang.String,hudson.EnvVars,boolean)>, interpolated = staticinvoke <jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>(input, 1, environment), 47) => (<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>, $stack4 = virtualinvoke interpolated.<java.lang.String: boolean equals(java.lang.Object)>(input), 300) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack9 = aString.<java.lang.String: byte coder>, 1861))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "arg = (java.lang.String) $stack7",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.CoverityUtils",
+					"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List evaluateEnvVars(java.util.List,hudson.EnvVars)>",
+	"line": 142
+},{
+	"class": "jenkins.plugins.coverity.CoverityUtils",
+	"method": "<jenkins.plugins.coverity.CoverityUtils: java.util.List expand(java.lang.String,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "jenkins.plugins.coverity.EnvParser",
+	"method": "<jenkins.plugins.coverity.EnvParser: java.lang.String interpolateRecursively(java.lang.String,int,hudson.EnvVars)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack31 = virtualinvoke defectAttribute.<com.coverity.ws.v9.DefectStateAttributeValueDataObj: com.coverity.ws.v9.AttributeDefinitionIdDataObj getAttributeDefinitionId()>()",
+				"location": {
+					"file": "",
+					"class": "jenkins.plugins.coverity.DefectFilters",
+					"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+					"line": 187
+				},
+				"stackTrace": [{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 187
+},{
+	"class": "com.coverity.ws.v9.AttributeDefinitionIdDataObj",
+	"method": "<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "com.coverity.ws.v9.AttributeDefinitionIdDataObj",
+	"method": "<com.coverity.ws.v9.AttributeDefinitionIdDataObj: java.lang.String getName()>",
+	"line": 47
+},{
+	"class": "jenkins.plugins.coverity.DefectFilters",
+	"method": "<jenkins.plugins.coverity.DefectFilters: boolean matches(com.coverity.ws.v9.MergedDefectDataObj,hudson.model.BuildListener)>",
+	"line": 187
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+	"line": 1861
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack10 = this.<java.lang.String: byte coder>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean equals(java.lang.Object)>",
+					"line": 1861
+				}
+			}
+		]
+	}
+}
+
+]

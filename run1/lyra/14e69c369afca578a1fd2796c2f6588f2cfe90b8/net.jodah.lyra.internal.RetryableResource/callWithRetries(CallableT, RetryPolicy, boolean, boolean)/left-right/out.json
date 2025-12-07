@@ -1,0 +1,150 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "$i0 - $i0",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "$i0 = (int) -1",
+				"location": {
+					"file": "",
+					"class": "net.jodah.lyra.internal.RecurringStats",
+					"method": "isPolicyExceeded",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "net.jodah.lyra.internal.RetryableResource",
+	"method": "callWithRetries",
+	"line": 78
+},{
+	"class": "net.jodah.lyra.internal.RecurringStats",
+	"method": "isPolicyExceeded",
+	"line": -1
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "$i0 = (int) -1",
+				"location": {
+					"file": "",
+					"class": "net.jodah.lyra.internal.RecurringStats",
+					"method": "isPolicyExceeded",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "net.jodah.lyra.internal.RetryableResource",
+	"method": "callWithRetries",
+	"line": 78
+},{
+	"class": "net.jodah.lyra.internal.RecurringStats",
+	"method": "isPolicyExceeded",
+	"line": -1
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "command - command",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "command = (com.rabbitmq.client.Command) reason",
+				"location": {
+					"file": "",
+					"class": "net.jodah.lyra.internal.util.Exceptions",
+					"method": "isRetryable",
+					"line": 99
+				},
+				"stackTrace": [{
+	"class": "net.jodah.lyra.internal.RetryableResource",
+	"method": "callWithRetries",
+	"line": 60
+},{
+	"class": "net.jodah.lyra.internal.util.Exceptions",
+	"method": "isRetryable",
+	"line": 45
+},{
+	"class": "net.jodah.lyra.internal.util.Exceptions",
+	"method": "isRetryable",
+	"line": 99
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "command = (com.rabbitmq.client.Command) reason",
+				"location": {
+					"file": "",
+					"class": "net.jodah.lyra.internal.util.Exceptions",
+					"method": "isRetryable",
+					"line": 99
+				},
+				"stackTrace": [{
+	"class": "net.jodah.lyra.internal.RetryableResource",
+	"method": "callWithRetries",
+	"line": 60
+},{
+	"class": "net.jodah.lyra.internal.util.Exceptions",
+	"method": "isRetryable",
+	"line": 45
+},{
+	"class": "net.jodah.lyra.internal.util.Exceptions",
+	"method": "isRetryable",
+	"line": 99
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "recovery - recovery",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "recovery = $stack15",
+				"location": {
+					"file": "",
+					"class": "net.jodah.lyra.internal.RetryableResource",
+					"method": "callWithRetries",
+					"line": 42
+				},
+				"stackTrace": [{
+	"class": "net.jodah.lyra.internal.RetryableResource",
+	"method": "callWithRetries",
+	"line": 42
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "recovery = $stack15",
+				"location": {
+					"file": "",
+					"class": "net.jodah.lyra.internal.RetryableResource",
+					"method": "callWithRetries",
+					"line": 42
+				},
+				"stackTrace": [{
+	"class": "net.jodah.lyra.internal.RetryableResource",
+	"method": "callWithRetries",
+	"line": 42
+}]
+			}
+		]
+	}
+}
+
+]

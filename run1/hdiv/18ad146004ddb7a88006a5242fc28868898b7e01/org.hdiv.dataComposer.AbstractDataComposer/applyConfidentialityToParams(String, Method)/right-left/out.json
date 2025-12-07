@@ -1,0 +1,1010 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.String: int length()> - unknown",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack62 = virtualinvoke parameters#2.<java.lang.String: int length()>()",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "289"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "289"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "endIndex = $stack62",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "289"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "289"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "endIndex := @parameter1: int",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String substring(int,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "291"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack11 = endIndex - beginIndex",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String substring(int,int)>",
+  "line": "2838"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "291"},{
+"class": "java.lang.String",
+"method": "<java.lang.String: java.lang.String substring(int,int)>",
+"line": "2838"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack7 = staticinvoke <java.lang.StringLatin1: java.lang.String newString(byte[],int,int)>($stack8, beginIndex, $stack11)",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String substring(int,int)>",
+  "line": "2839"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "291"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex)",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "291"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "291"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack54 = virtualinvoke $stack19.<java.lang.String: int length()>()",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "293"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "293"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack58 = virtualinvoke $stack19.<java.lang.String: java.lang.String substring(int,int)>(0, $stack54)",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "294"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "294"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack26 = interfaceinvoke $stack13.<java.util.Map: java.lang.Object get(java.lang.Object)>($stack58)",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "298"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "count = (java.lang.Integer) $stack26",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "298"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Integer",
+"location": {
+  "file": "",
+  "class": "java.lang.Integer",
+  "method": "<java.lang.Integer: int intValue()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "299"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<java.lang.Integer: int value>",
+"location": {
+  "file": "",
+  "class": "java.lang.Integer",
+  "method": "<java.lang.Integer: int intValue()>",
+  "line": "1156"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "299"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack27 = virtualinvoke count.<java.lang.Integer: int intValue()>()",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "299"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "299"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack44 = $stack27 + 1",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "299"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "299"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.String: int indexOf(int)> - unknown",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38)",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "288"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "288"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack62 = ampIndex",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "289"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "289"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "endIndex = $stack62",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "289"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "289"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "endIndex := @parameter1: int",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String substring(int,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "291"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack11 = endIndex - beginIndex",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String substring(int,int)>",
+  "line": "2838"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "291"},{
+"class": "java.lang.String",
+"method": "<java.lang.String: java.lang.String substring(int,int)>",
+"line": "2838"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack7 = staticinvoke <java.lang.StringLatin1: java.lang.String newString(byte[],int,int)>($stack8, beginIndex, $stack11)",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String substring(int,int)>",
+  "line": "2839"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "291"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex)",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "291"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "291"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack54 = virtualinvoke $stack19.<java.lang.String: int length()>()",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "293"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "293"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack58 = virtualinvoke $stack19.<java.lang.String: java.lang.String substring(int,int)>(0, $stack54)",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "294"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "294"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack26 = interfaceinvoke $stack13.<java.util.Map: java.lang.Object get(java.lang.Object)>($stack58)",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "298"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "count = (java.lang.Integer) $stack26",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "298"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "298"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.Integer",
+"location": {
+  "file": "",
+  "class": "java.lang.Integer",
+  "method": "<java.lang.Integer: int intValue()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "299"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<java.lang.Integer: int value>",
+"location": {
+  "file": "",
+  "class": "java.lang.Integer",
+  "method": "<java.lang.Integer: int intValue()>",
+  "line": "1156"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "299"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack27 = virtualinvoke count.<java.lang.Integer: int intValue()>()",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "299"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "299"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack44 = $stack27 + 1",
+"location": {
+  "file": "",
+  "class": "org.hdiv.dataComposer.AbstractDataComposer",
+  "method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+  "line": "299"
+},
+"stackTrace": [{
+"class": "org.hdiv.dataComposer.AbstractDataComposer",
+"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+"line": "299"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38),288,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack62 = ampIndex,289,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack62 = ampIndex, 289)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,endIndex = $stack62,289,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, endIndex = $stack62, 289)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex),291,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303)) SINK=>BASE: Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack44 = $stack27 + 1,299,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack44 = $stack27 + 1, 299)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('='),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('='), 303)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack33 = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack44),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack33 = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack44), 303))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack44 = $stack27 + 1",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.dataComposer.AbstractDataComposer",
+					"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+					"line": 299
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 299
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38)",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.dataComposer.AbstractDataComposer",
+					"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+					"line": 288
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 288
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 289
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 289
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 291
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34)",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.dataComposer.AbstractDataComposer",
+					"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+					"line": 303
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38),288,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack62 = ampIndex,289,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack62 = ampIndex, 289)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,endIndex = $stack62,289,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, endIndex = $stack62, 289)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack15 = endIndex + 1,308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack15 = endIndex + 1, 308)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack42 = virtualinvoke parameters#2.<java.lang.String: int indexOf(int,int)>(38, $stack15),308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack42 = virtualinvoke parameters#2.<java.lang.String: int indexOf(int,int)>(38, $stack15), 308)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,endIndex = $stack42,308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack37 = endIndex + 1,307,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack37 = endIndex + 1, 307)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,beginIndex = $stack37,307,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex),291,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,target := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,trgtStr = interfaceinvoke target.<java.lang.CharSequence: java.lang.String toString()>(),3085,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, trgtStr = interfaceinvoke target.<java.lang.CharSequence: java.lang.String toString()>(), 3085)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,$stack23 = trgtStr.<java.lang.String: byte[] value>,3103,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, $stack23 = trgtStr.<java.lang.String: byte[] value>, 3103)) SINK=>BASE: Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack44 = $stack27 + 1,299,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack44 = $stack27 + 1, 299)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('='),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('='), 303)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack33 = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack44),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack33 = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack44), 303)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.String toString()>(),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.String toString()>(), 303)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,replacement := @parameter1: java.lang.CharSequence,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,replStr = interfaceinvoke replacement.<java.lang.CharSequence: java.lang.String toString()>(),3086,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, replStr = interfaceinvoke replacement.<java.lang.CharSequence: java.lang.String toString()>(), 3086)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,$stack22 = replStr.<java.lang.String: byte[] value>,3103,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, $stack22 = replStr.<java.lang.String: byte[] value>, 3103))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack44 = $stack27 + 1",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.dataComposer.AbstractDataComposer",
+					"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+					"line": 299
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 299
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": 3086
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": 3103
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38)",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.dataComposer.AbstractDataComposer",
+					"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+					"line": 288
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 288
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 289
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 289
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 307
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 307
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 291
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": 3085
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": 3103
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack23 = trgtStr.<java.lang.String: byte[] value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+					"line": 3103
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38),288,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack62 = ampIndex,289,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack62 = ampIndex, 289)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,endIndex = $stack62,289,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, endIndex = $stack62, 289)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack15 = endIndex + 1,308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack15 = endIndex + 1, 308)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack42 = virtualinvoke parameters#2.<java.lang.String: int indexOf(int,int)>(38, $stack15),308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack42 = virtualinvoke parameters#2.<java.lang.String: int indexOf(int,int)>(38, $stack15), 308)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,endIndex = $stack42,308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack37 = endIndex + 1,307,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack37 = endIndex + 1, 307)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,beginIndex = $stack37,307,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex),291,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) => Node(<java.lang.String: int length()>,$stack3 = lengthof $stack1,1519,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461) => (<java.lang.String: int length()>, $stack3 = lengthof $stack1, 1519)) SINK=>BASE: Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack44 = $stack27 + 1,299,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack44 = $stack27 + 1, 299)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('='),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('='), 303)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack33 = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack44),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack33 = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack44), 303)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.String toString()>(),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.String toString()>(), 303)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,replacement := @parameter1: java.lang.CharSequence,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,replStr = interfaceinvoke replacement.<java.lang.CharSequence: java.lang.String toString()>(),3086,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, replStr = interfaceinvoke replacement.<java.lang.CharSequence: java.lang.String toString()>(), 3086)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: int length()>,$stack2 = virtualinvoke this.<java.lang.String: byte coder()>(),1519,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack44 = $stack27 + 1",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.dataComposer.AbstractDataComposer",
+					"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+					"line": 299
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 299
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": 3086
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: byte coder()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: byte coder()>",
+	"line": 4813
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38)",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.dataComposer.AbstractDataComposer",
+					"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+					"line": 288
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 288
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 289
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 289
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 307
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 307
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 291
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": 1519
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack3 = lengthof $stack1",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: int length()>",
+					"line": 1519
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38),288,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack62 = ampIndex,289,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack62 = ampIndex, 289)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,endIndex = $stack62,289,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, endIndex = $stack62, 289)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack15 = endIndex + 1,308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack15 = endIndex + 1, 308)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack42 = virtualinvoke parameters#2.<java.lang.String: int indexOf(int,int)>(38, $stack15),308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack42 = virtualinvoke parameters#2.<java.lang.String: int indexOf(int,int)>(38, $stack15), 308)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,endIndex = $stack42,308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack37 = endIndex + 1,307,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack37 = endIndex + 1, 307)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,beginIndex = $stack37,307,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex),291,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,target := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,trgtStr = interfaceinvoke target.<java.lang.CharSequence: java.lang.String toString()>(),3085,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, trgtStr = interfaceinvoke target.<java.lang.CharSequence: java.lang.String toString()>(), 3085)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,$stack37 = trgtStr.<java.lang.String: byte[] value>,3100,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, $stack37 = trgtStr.<java.lang.String: byte[] value>, 3100)) SINK=>BASE: Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack44 = $stack27 + 1,299,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack44 = $stack27 + 1, 299)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('='),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('='), 303)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack33 = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack44),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack33 = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack44), 303)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.String toString()>(),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.String toString()>(), 303)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,replacement := @parameter1: java.lang.CharSequence,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,replStr = interfaceinvoke replacement.<java.lang.CharSequence: java.lang.String toString()>(),3086,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, replStr = interfaceinvoke replacement.<java.lang.CharSequence: java.lang.String toString()>(), 3086)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,$stack36 = replStr.<java.lang.String: byte[] value>,3100,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, $stack36 = replStr.<java.lang.String: byte[] value>, 3100))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack44 = $stack27 + 1",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.dataComposer.AbstractDataComposer",
+					"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+					"line": 299
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 299
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": 3086
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": 3100
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38)",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.dataComposer.AbstractDataComposer",
+					"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+					"line": 288
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 288
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 289
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 289
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 307
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 307
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 291
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": 3085
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": 3100
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack37 = trgtStr.<java.lang.String: byte[] value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+					"line": 3100
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38),288,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack62 = ampIndex,289,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack62 = ampIndex, 289)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,endIndex = $stack62,289,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, endIndex = $stack62, 289)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack15 = endIndex + 1,308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack15 = endIndex + 1, 308)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack42 = virtualinvoke parameters#2.<java.lang.String: int indexOf(int,int)>(38, $stack15),308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack42 = virtualinvoke parameters#2.<java.lang.String: int indexOf(int,int)>(38, $stack15), 308)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,endIndex = $stack42,308,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack37 = endIndex + 1,307,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack37 = endIndex + 1, 307)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,beginIndex = $stack37,307,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex),291,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack19 = virtualinvoke parameters#2.<java.lang.String: java.lang.String substring(int,int)>(beginIndex, endIndex), 291)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) SINK=>BASE: Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack44 = $stack27 + 1,299,SourceNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack44 = $stack27 + 1, 299)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('='),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('='), 303)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack33 = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack44),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack33 = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.StringBuilder append(int)>($stack44), 303)) => Node(<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>,$stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.String toString()>(),303,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, $stack34 = virtualinvoke $stack33.<java.lang.StringBuilder: java.lang.String toString()>(), 303)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,replacement := @parameter1: java.lang.CharSequence,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303)) => Node(<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>,replStr = interfaceinvoke replacement.<java.lang.CharSequence: java.lang.String toString()>(),3086,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, newParameters = virtualinvoke newParameters.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>($stack19, $stack34), 303) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, replStr = interfaceinvoke replacement.<java.lang.CharSequence: java.lang.String toString()>(), 3086)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>, ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38), 288) => (<java.lang.String: int indexOf(int)>, $stack2 = virtualinvoke this.<java.lang.String: int indexOf(int,int)>(ch, 0), 2405) => (<java.lang.String: int indexOf(int,int)>, $stack8 = virtualinvoke this.<java.lang.String: int length()>(), 2461) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack44 = $stack27 + 1",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.dataComposer.AbstractDataComposer",
+					"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+					"line": 299
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 299
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 303
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>",
+	"line": 3086
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: byte coder()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: byte coder()>",
+	"line": 4813
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "ampIndex = virtualinvoke parameters#2.<java.lang.String: int indexOf(int)>(38)",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.dataComposer.AbstractDataComposer",
+					"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+					"line": 288
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 288
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 289
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 289
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 308
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 307
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 307
+},{
+	"class": "org.hdiv.dataComposer.AbstractDataComposer",
+	"method": "<org.hdiv.dataComposer.AbstractDataComposer: java.lang.String applyConfidentialityToParams(java.lang.String,org.hdiv.util.Method)>",
+	"line": 291
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: int length()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: byte coder()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: byte coder()>",
+	"line": 4813
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = this.<java.lang.String: byte coder>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: byte coder()>",
+					"line": 4813
+				}
+			}
+		]
+	}
+}
+
+]

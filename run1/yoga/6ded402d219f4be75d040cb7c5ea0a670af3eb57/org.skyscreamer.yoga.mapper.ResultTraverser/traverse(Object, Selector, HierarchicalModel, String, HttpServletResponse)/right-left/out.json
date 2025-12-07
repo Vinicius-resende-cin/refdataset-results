@@ -1,0 +1,2794 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(fieldSelector, model, property, $stack21, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "135"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(fieldSelector, model, populator, instance, instanceType, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "62"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(e#7, model, $stack30, $stack29, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "101"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.HierarchicalModel: void addSimple(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.lang.String)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "179"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "179"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke listModel.<org.skyscreamer.yoga.mapper.HierarchicalModel: void addSimple(java.lang.String,java.lang.Object)>(property, list)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "185"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "185"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(instance, fieldSelector, model, $stack13, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "47"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.lang.String)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "179"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "179"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.enrich.Enricher: void enrich(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.populator.FieldPopulator,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke enricher.<org.skyscreamer.yoga.mapper.enrich.Enricher: void enrich(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.populator.FieldPopulator,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(instance, fieldSelector, model, instanceType, populator, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "59"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "59"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(fieldSelector, listModel, property, o, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "167"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.lang.String)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "179"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "179"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(fieldSelector, listModel, property, o, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "189"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "189"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.lang.String)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "179"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "179"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "189"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.lang.String)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "204"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "189"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "204"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(value, $stack7, $stack6, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "204"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "101"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "189"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "204"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.HierarchicalModel: void addSimple(java.beans.PropertyDescriptor,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: void addSimple(java.beans.PropertyDescriptor,java.lang.Object)>(property, value)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "130"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "130"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.HierarchicalModel: void addSimple(java.beans.PropertyDescriptor,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke listModel.<org.skyscreamer.yoga.mapper.HierarchicalModel: void addSimple(java.beans.PropertyDescriptor,java.lang.Object)>(property, list)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "163"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "163"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.HierarchicalModel: void addSimple(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: void addSimple(java.lang.String,java.lang.Object)>($stack31, fieldValue)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "96"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "96"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(value, $stack7, $stack6, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(fieldSelector, model, property, value, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "139"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "139"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.String,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(e#7, model, $stack28, fieldValue, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "106"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "47"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addExtraInfo(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "62"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addAnnotatedExtraFields(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.populator.FieldPopulator,java.lang.Object,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "106"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.skyscreamer.yoga.mapper.ObservedHierarchicalModel: void <init>(org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.HierarchicalModelObserver[])> - <org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$u1 = new org.skyscreamer.yoga.mapper.ObservedHierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "model = $u1",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "listModel = interfaceinvoke model.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createList(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "157"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "157"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "parent := @parameter1: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack6 = interfaceinvoke parent.<org.skyscreamer.yoga.mapper.HierarchicalModel: org.skyscreamer.yoga.mapper.HierarchicalModel createChild(java.beans.PropertyDescriptor)>(property)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "197"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "135"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseIterable(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Iterable,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "167"},{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverseChild(org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.beans.PropertyDescriptor,java.lang.Object,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "197"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "model := @parameter2: org.skyscreamer.yoga.mapper.HierarchicalModel",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "44"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke this.<org.skyscreamer.yoga.mapper.ResultTraverser: void addProperties(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,java.lang.Class,org.skyscreamer.yoga.mapper.ResultTraverserContext)>(instance, fieldSelector, model, $stack13, context)",
+"location": {
+  "file": "",
+  "class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+  "method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+  "line": "48"
+},
+"stackTrace": [{
+"class": "org.skyscreamer.yoga.mapper.ResultTraverser",
+"method": "<org.skyscreamer.yoga.mapper.ResultTraverser: void traverse(java.lang.Object,org.skyscreamer.yoga.selector.Selector,org.skyscreamer.yoga.mapper.HierarchicalModel,org.skyscreamer.yoga.mapper.ResultTraverserContext)>",
+"line": "48"}]
+}]
+}
+}
+
+]

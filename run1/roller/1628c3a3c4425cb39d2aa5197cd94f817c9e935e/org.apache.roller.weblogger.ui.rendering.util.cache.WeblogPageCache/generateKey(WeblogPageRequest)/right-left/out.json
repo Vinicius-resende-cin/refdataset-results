@@ -1,0 +1,131 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.util.Map getCustomParams()>,$stack1 = this.<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.util.Map customParams>,328,SourceNode, path: (<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>, $stack26 = virtualinvoke pageRequest.<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.util.Map getCustomParams()>(), 234)) => Node(<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>,$stack29 = virtualinvoke pageRequest.<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.util.Map getCustomParams()>(),235,SinkNode, path: (<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>, $stack29 = virtualinvoke pageRequest.<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.util.Map getCustomParams()>(), 235)) => Node(<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>,anchor = virtualinvoke this.<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String paramsToString(java.util.Map)>($stack29),235,SinkNode, path: (<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>, anchor = virtualinvoke this.<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String paramsToString(java.util.Map)>($stack29), 235)) => Node(<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>,$stack30 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/qp='),237,SinkNode, path: (<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>, $stack30 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/qp='), 237)) SINK=>BASE: Node(<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>,$stack5 = new java.lang.StringBuilder,169,SourceNode, path: (<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>, specialinvoke $stack5.<java.lang.StringBuilder: void <init>(int)>(128), 169)) => Node(<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>,$stack30 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/qp='),237,SinkNode, path: (<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>, $stack30 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/qp='), 237))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack5 = new java.lang.StringBuilder",
+				"location": {
+					"file": "",
+					"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+					"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+					"line": 169
+				},
+				"stackTrace": [{
+	"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+	"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+	"line": 169
+},{
+	"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+	"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+	"line": 237
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.util.Map customParams>",
+				"location": {
+					"file": "",
+					"class": "org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest",
+					"method": "<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.util.Map getCustomParams()>",
+					"line": 328
+				},
+				"stackTrace": [{
+	"class": "org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest",
+	"method": "<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.util.Map getCustomParams()>",
+	"line": 328
+},{
+	"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+	"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+	"line": 235
+},{
+	"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+	"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+	"line": 235
+},{
+	"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+	"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+	"line": 237
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack30 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/qp=')",
+				"location": {
+					"file": "",
+					"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+					"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+					"line": 237
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.lang.String getWeblogPageName()>,$stack1 = this.<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.lang.String weblogPageName>,296,SourceNode, path: (<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>, $stack11 = virtualinvoke pageRequest.<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.lang.String getWeblogPageName()>(), 187)) => Node(<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>,$stack67 = virtualinvoke pageRequest.<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.lang.String getWeblogPageName()>(),188,SinkNode, path: (<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>, $stack67 = virtualinvoke pageRequest.<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.lang.String getWeblogPageName()>(), 188)) SINK=>BASE: Node(<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>,$stack5 = new java.lang.StringBuilder,169,SourceNode, path: (<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>, specialinvoke $stack5.<java.lang.StringBuilder: void <init>(int)>(128), 169)) => Node(<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>,$stack68 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/page/'),188,SinkNode, path: (<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>, $stack68 = virtualinvoke $stack5.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('/page/'), 188))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack5 = new java.lang.StringBuilder",
+				"location": {
+					"file": "",
+					"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+					"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+					"line": 169
+				},
+				"stackTrace": [{
+	"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+	"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+	"line": 169
+},{
+	"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+	"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+	"line": 188
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.lang.String weblogPageName>",
+				"location": {
+					"file": "",
+					"class": "org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest",
+					"method": "<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.lang.String getWeblogPageName()>",
+					"line": 296
+				},
+				"stackTrace": [{
+	"class": "org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest",
+	"method": "<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.lang.String getWeblogPageName()>",
+	"line": 296
+},{
+	"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+	"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+	"line": 188
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack67 = virtualinvoke pageRequest.<org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest: java.lang.String getWeblogPageName()>()",
+				"location": {
+					"file": "",
+					"class": "org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache",
+					"method": "<org.apache.roller.weblogger.ui.rendering.util.cache.WeblogPageCache: java.lang.String generateKey(org.apache.roller.weblogger.ui.rendering.util.WeblogPageRequest)>",
+					"line": 188
+				}
+			}
+		]
+	}
+}
+
+]

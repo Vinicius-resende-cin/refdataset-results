@@ -1,0 +1,791 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"},{
+"class": "com.stuartwarren.logit.layout.LayoutFactory",
+"method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+"line": "45"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.stuartwarren.logit.layout.Log",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack10 = this.<com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "240"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"},{
+"class": "com.stuartwarren.logit.layout.Log",
+"method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+"line": "240"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack10.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(key, $stack9)",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "240"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"},{
+"class": "com.stuartwarren.logit.layout.Log",
+"method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+"line": "240"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()> - <com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.stuartwarren.logit.layout.Log",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack5 = this.<com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "244"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"},{
+"class": "com.stuartwarren.logit.layout.Log",
+"method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+"line": "244"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout> - <com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"},{
+"class": "com.stuartwarren.logit.layout.LayoutFactory",
+"method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+"line": "45"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke log.<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>($stack14, $stack15)",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "80"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout> - <com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"},{
+"class": "com.stuartwarren.logit.layout.LayoutFactory",
+"method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+"line": "45"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.stuartwarren.logit.layout.Log",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack5 = this.<com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "244"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"},{
+"class": "com.stuartwarren.logit.layout.Log",
+"method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+"line": "244"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout> - <com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"},{
+"class": "com.stuartwarren.logit.layout.LayoutFactory",
+"method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+"line": "45"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke log.<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>($stack17, $stack18)",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "85"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "85"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()> - <com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.stuartwarren.logit.layout.Log",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack3 = this.<com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "234"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"},{
+"class": "com.stuartwarren.logit.layout.Log",
+"method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+"line": "234"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout> - <com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"},{
+"class": "com.stuartwarren.logit.layout.LayoutFactory",
+"method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+"line": "45"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.stuartwarren.logit.layout.Log",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<com.stuartwarren.logit.layout.Log: java.util.Map fields> = $stack12",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "235"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"},{
+"class": "com.stuartwarren.logit.layout.Log",
+"method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+"line": "235"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()> - <com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.stuartwarren.logit.layout.Log",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<com.stuartwarren.logit.layout.Log: java.util.Map fields> = $stack12",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "235"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"},{
+"class": "com.stuartwarren.logit.layout.Log",
+"method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+"line": "235"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout> - <com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.LayoutFactory layout>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"},{
+"class": "com.stuartwarren.logit.layout.LayoutFactory",
+"method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+"line": "45"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.LayoutFactory",
+  "method": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>",
+  "line": "45"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.stuartwarren.logit.layout.Log",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack3 = this.<com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "234"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"},{
+"class": "com.stuartwarren.logit.layout.Log",
+"method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+"line": "234"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()> - <com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke log.<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>($stack14, $stack15)",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "80"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.stuartwarren.logit.layout.Log",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack10 = this.<com.stuartwarren.logit.layout.Log: java.util.Map fields>",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "240"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"},{
+"class": "com.stuartwarren.logit.layout.Log",
+"method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+"line": "240"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack10.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(key, $stack9)",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.layout.Log",
+  "method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "line": "240"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "80"},{
+"class": "com.stuartwarren.logit.layout.Log",
+"method": "<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+"line": "240"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()> - <com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "log = virtualinvoke $stack5.<com.stuartwarren.logit.layout.LayoutFactory: com.stuartwarren.logit.layout.Log getLog()>()",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "66"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke log.<com.stuartwarren.logit.layout.Log: void addField(com.stuartwarren.logit.fields.IFieldName,java.lang.Object)>($stack17, $stack18)",
+"location": {
+  "file": "",
+  "class": "com.stuartwarren.logit.log4j1.Layout",
+  "method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+  "line": "85"
+},
+"stackTrace": [{
+"class": "com.stuartwarren.logit.log4j1.Layout",
+"method": "<com.stuartwarren.logit.log4j1.Layout: com.stuartwarren.logit.layout.Log doFormat(org.apache.log4j.spi.LoggingEvent)>",
+"line": "85"}]
+}]
+}
+}
+
+]

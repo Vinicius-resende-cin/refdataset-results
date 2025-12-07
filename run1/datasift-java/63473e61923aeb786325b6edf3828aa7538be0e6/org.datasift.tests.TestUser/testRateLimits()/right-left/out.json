@@ -1,0 +1,2167 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.datasift.tests.TestUser: org.datasift.User user> - <org.datasift.ApiResponse: java.lang.String _reason_phrase>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = this.<org.datasift.tests.TestUser: org.datasift.User user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "def = virtualinvoke $stack4.<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack10 = this.<org.datasift.Definition: org.datasift.User _user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "230"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.User",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.datasift.User: org.datasift.ApiClient _api_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "660"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.ApiClient",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = this.<org.datasift.ApiClient: org.apache.http.client.HttpClient _http_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "key#6 = interfaceinvoke $stack34.<org.apache.http.client.HttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r1)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack38 = interfaceinvoke key#6.<org.apache.http.HttpResponse: org.apache.http.StatusLine getStatusLine()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "96"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "96"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack39 = interfaceinvoke $stack38.<org.apache.http.StatusLine: java.lang.String getReasonPhrase()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "96"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "96"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "reason_phrase := @parameter1: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.datasift.ApiResponse: java.lang.String _reason_phrase> = reason_phrase",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "33"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"},{
+"class": "org.datasift.ApiResponse",
+"method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+"line": "33"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)> - <org.datasift.ApiResponse: int _rate_limit_remaining>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = new org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>",
+  "line": "196"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "def = virtualinvoke $stack4.<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack10 = this.<org.datasift.Definition: org.datasift.User _user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "230"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.User",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.datasift.User: org.datasift.ApiClient _api_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "660"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.ApiClient",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = this.<org.datasift.ApiClient: org.apache.http.client.HttpClient _http_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "key#6 = interfaceinvoke $stack34.<org.apache.http.client.HttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r1)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "headers = interfaceinvoke key#6.<org.apache.http.HttpResponse: org.apache.http.Header[] getAllHeaders()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "74"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack51 = headers[i]",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "81"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "81"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack52 = interfaceinvoke $stack51.<org.apache.http.Header: java.lang.String getValue()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "80"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "80"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "rate_limit_remaining = staticinvoke <java.lang.Integer: int parseInt(java.lang.String)>($stack52)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "80"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "80"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "rate_limit_remaining := @parameter4: int",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.datasift.ApiResponse: int _rate_limit_remaining> = rate_limit_remaining",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "36"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"},{
+"class": "org.datasift.ApiResponse",
+"method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+"line": "36"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)> - <org.datasift.ApiResponse: java.lang.String _body>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = new org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>",
+  "line": "196"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "def = virtualinvoke $stack4.<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack10 = this.<org.datasift.Definition: org.datasift.User _user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "230"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.User",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.datasift.User: org.datasift.ApiClient _api_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "660"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.ApiClient",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = this.<org.datasift.ApiClient: org.apache.http.client.HttpClient _http_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "key#6 = interfaceinvoke $stack34.<org.apache.http.client.HttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r1)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "entity = interfaceinvoke key#6.<org.apache.http.HttpResponse: org.apache.http.HttpEntity getEntity()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "69"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "69"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "i#10 = staticinvoke <org.apache.http.util.EntityUtils: java.lang.String toString(org.apache.http.HttpEntity)>(entity)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "87"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "87"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "body := @parameter2: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.datasift.ApiResponse: java.lang.String _body> = body",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "34"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"},{
+"class": "org.datasift.ApiResponse",
+"method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+"line": "34"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.datasift.tests.TestUser: org.datasift.User user> - <org.datasift.ApiResponse: int _status_code>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = this.<org.datasift.tests.TestUser: org.datasift.User user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "def = virtualinvoke $stack4.<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack10 = this.<org.datasift.Definition: org.datasift.User _user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "230"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.User",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.datasift.User: org.datasift.ApiClient _api_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "660"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.ApiClient",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = this.<org.datasift.ApiClient: org.apache.http.client.HttpClient _http_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "key#6 = interfaceinvoke $stack34.<org.apache.http.client.HttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r1)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack37 = interfaceinvoke key#6.<org.apache.http.HttpResponse: org.apache.http.StatusLine getStatusLine()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "95"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "95"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack40 = interfaceinvoke $stack37.<org.apache.http.StatusLine: int getStatusCode()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "96"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "96"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "status_code := @parameter0: int",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.datasift.ApiResponse: int _status_code> = status_code",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "32"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"},{
+"class": "org.datasift.ApiResponse",
+"method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+"line": "32"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)> - <org.datasift.ApiResponse: java.lang.String _reason_phrase>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = new org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>",
+  "line": "196"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "def = virtualinvoke $stack4.<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack10 = this.<org.datasift.Definition: org.datasift.User _user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "230"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.User",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.datasift.User: org.datasift.ApiClient _api_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "660"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.ApiClient",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = this.<org.datasift.ApiClient: org.apache.http.client.HttpClient _http_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "key#6 = interfaceinvoke $stack34.<org.apache.http.client.HttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r1)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack38 = interfaceinvoke key#6.<org.apache.http.HttpResponse: org.apache.http.StatusLine getStatusLine()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "96"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "96"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack39 = interfaceinvoke $stack38.<org.apache.http.StatusLine: java.lang.String getReasonPhrase()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "96"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "96"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "reason_phrase := @parameter1: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.datasift.ApiResponse: java.lang.String _reason_phrase> = reason_phrase",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "33"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"},{
+"class": "org.datasift.ApiResponse",
+"method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+"line": "33"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.datasift.tests.TestUser: org.datasift.User user> - <org.datasift.ApiResponse: java.lang.String _body>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = this.<org.datasift.tests.TestUser: org.datasift.User user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "def = virtualinvoke $stack4.<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack10 = this.<org.datasift.Definition: org.datasift.User _user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "230"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.User",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.datasift.User: org.datasift.ApiClient _api_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "660"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.ApiClient",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = this.<org.datasift.ApiClient: org.apache.http.client.HttpClient _http_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "key#6 = interfaceinvoke $stack34.<org.apache.http.client.HttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r1)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "entity = interfaceinvoke key#6.<org.apache.http.HttpResponse: org.apache.http.HttpEntity getEntity()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "69"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "69"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "i#10 = staticinvoke <org.apache.http.util.EntityUtils: java.lang.String toString(org.apache.http.HttpEntity)>(entity)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "87"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "87"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "body := @parameter2: java.lang.String",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.datasift.ApiResponse: java.lang.String _body> = body",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "34"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"},{
+"class": "org.datasift.ApiResponse",
+"method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+"line": "34"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.datasift.tests.TestUser: org.datasift.User user> - <org.datasift.ApiResponse: int _rate_limit_remaining>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack4 = this.<org.datasift.tests.TestUser: org.datasift.User user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "def = virtualinvoke $stack4.<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack10 = this.<org.datasift.Definition: org.datasift.User _user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "230"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.User",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.datasift.User: org.datasift.ApiClient _api_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "660"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.ApiClient",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = this.<org.datasift.ApiClient: org.apache.http.client.HttpClient _http_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "key#6 = interfaceinvoke $stack34.<org.apache.http.client.HttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r1)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "headers = interfaceinvoke key#6.<org.apache.http.HttpResponse: org.apache.http.Header[] getAllHeaders()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "74"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack51 = headers[i]",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "81"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "81"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack52 = interfaceinvoke $stack51.<org.apache.http.Header: java.lang.String getValue()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "80"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "80"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "rate_limit_remaining = staticinvoke <java.lang.Integer: int parseInt(java.lang.String)>($stack52)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "80"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "80"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "rate_limit_remaining := @parameter4: int",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.datasift.ApiResponse: int _rate_limit_remaining> = rate_limit_remaining",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "36"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"},{
+"class": "org.datasift.ApiResponse",
+"method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+"line": "36"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)> - <org.datasift.ApiResponse: int _status_code>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = new org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>",
+  "line": "196"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "def = virtualinvoke $stack4.<org.datasift.User: org.datasift.Definition createDefinition(java.lang.String)>($stack3)",
+"location": {
+  "file": "",
+  "class": "org.datasift.tests.TestUser",
+  "method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+  "line": "74"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "74"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.Definition",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack10 = this.<org.datasift.Definition: org.datasift.User _user>",
+"location": {
+  "file": "",
+  "class": "org.datasift.Definition",
+  "method": "<org.datasift.Definition: void validate()>",
+  "line": "230"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.User",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = this.<org.datasift.User: org.datasift.ApiClient _api_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.User",
+  "method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+  "line": "660"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.datasift.ApiClient",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack34 = this.<org.datasift.ApiClient: org.apache.http.client.HttpClient _http_client>",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "key#6 = interfaceinvoke $stack34.<org.apache.http.client.HttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r1)",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "67"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack37 = interfaceinvoke key#6.<org.apache.http.HttpResponse: org.apache.http.StatusLine getStatusLine()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "95"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "95"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack40 = interfaceinvoke $stack37.<org.apache.http.StatusLine: int getStatusCode()>()",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiClient",
+  "method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+  "line": "96"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "79"},{
+"class": "org.datasift.Definition",
+"method": "<org.datasift.Definition: void validate()>",
+"line": "230"},{
+"class": "org.datasift.User",
+"method": "<org.datasift.User: org.json.JSONObject callAPI(java.lang.String,java.util.HashMap)>",
+"line": "660"},{
+"class": "org.datasift.ApiClient",
+"method": "<org.datasift.ApiClient: org.datasift.ApiResponse call(java.lang.String,java.util.HashMap)>",
+"line": "96"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "status_code := @parameter0: int",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "this.<org.datasift.ApiResponse: int _status_code> = status_code",
+"location": {
+  "file": "",
+  "class": "org.datasift.ApiResponse",
+  "method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+  "line": "32"
+},
+"stackTrace": [{
+"class": "org.datasift.tests.TestUser",
+"method": "<org.datasift.tests.TestUser: void testRateLimits()>",
+"line": "76"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int)>",
+"line": "55"},{
+"class": "org.datasift.MockApiClient",
+"method": "<org.datasift.MockApiClient: void setResponse(java.lang.String,int,int,int,java.lang.String)>",
+"line": "69"},{
+"class": "org.datasift.ApiResponse",
+"method": "<org.datasift.ApiResponse: void <init>(int,java.lang.String,java.lang.String,int,int)>",
+"line": "32"}]
+}]
+}
+}
+
+]

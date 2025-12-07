@@ -1,0 +1,109 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator$1: com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator this$0> - this.<com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator$1: com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator this$0>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator$1: com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator this$0> = this$0",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator$1",
+					"method": "<init>",
+					"line": 100
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator",
+	"method": "getCreateScripts",
+	"line": 100
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator$1",
+	"method": "<init>",
+	"line": 100
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator$1: com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator this$0> = this$0",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator$1",
+					"method": "<init>",
+					"line": 100
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator",
+	"method": "getCreateScripts",
+	"line": 100
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator$1",
+	"method": "<init>",
+	"line": 100
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "nonRepeatingIndex - nonRepeatingIndex",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "nonRepeatingIndex = (com.nuodb.migrator.jdbc.metadata.Index) $stack13",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.IndexUtils",
+					"method": "getNonRepeatingIndexes",
+					"line": 61
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator",
+	"method": "getCreateScripts",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.IndexUtils",
+	"method": "getNonRepeatingIndexes",
+	"line": 47
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.IndexUtils",
+	"method": "getNonRepeatingIndexes",
+	"line": 61
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "nonRepeatingIndex = (com.nuodb.migrator.jdbc.metadata.Index) $stack13",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.IndexUtils",
+					"method": "getNonRepeatingIndexes",
+					"line": 61
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.TableScriptGenerator",
+	"method": "getCreateScripts",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.IndexUtils",
+	"method": "getNonRepeatingIndexes",
+	"line": 47
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.IndexUtils",
+	"method": "getNonRepeatingIndexes",
+	"line": 61
+}]
+			}
+		]
+	}
+}
+
+]

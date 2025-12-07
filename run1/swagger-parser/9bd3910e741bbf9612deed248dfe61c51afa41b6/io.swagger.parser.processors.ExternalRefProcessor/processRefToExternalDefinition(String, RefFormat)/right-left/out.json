@@ -1,0 +1,44 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "$u4 - $u4",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "$u4 = new java.lang.StringBuilder",
+				"location": {
+					"file": "",
+					"class": "io.swagger.parser.processors.ExternalRefProcessor",
+					"method": "processRefToExternalDefinition",
+					"line": 84
+				},
+				"stackTrace": [{
+	"class": "io.swagger.parser.processors.ExternalRefProcessor",
+	"method": "processRefToExternalDefinition",
+	"line": 84
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "$u4 = new java.lang.StringBuilder",
+				"location": {
+					"file": "",
+					"class": "io.swagger.parser.processors.ExternalRefProcessor",
+					"method": "processRefToExternalDefinition",
+					"line": 84
+				},
+				"stackTrace": [{
+	"class": "io.swagger.parser.processors.ExternalRefProcessor",
+	"method": "processRefToExternalDefinition",
+	"line": 84
+}]
+			}
+		]
+	}
+}
+
+]

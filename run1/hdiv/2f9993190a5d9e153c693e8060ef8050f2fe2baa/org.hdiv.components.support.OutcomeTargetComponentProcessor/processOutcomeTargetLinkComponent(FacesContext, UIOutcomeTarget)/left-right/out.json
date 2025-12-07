@@ -1,0 +1,179 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,hdivParameter = staticinvoke <org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>(request),47,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, hdivParameter = staticinvoke <org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>(request), 47)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,urlData = virtualinvoke $stack16.<org.hdiv.urlProcessor.LinkUrlProcessor: org.hdiv.urlProcessor.UrlData createUrlData(java.lang.String,org.hdiv.util.Method,java.lang.String,javax.servlet.http.HttpServletRequest)>(url, $stack15, hdivParameter, request),48,SimpleNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, urlData = virtualinvoke $stack16.<org.hdiv.urlProcessor.LinkUrlProcessor: org.hdiv.urlProcessor.UrlData createUrlData(java.lang.String,org.hdiv.util.Method,java.lang.String,javax.servlet.http.HttpServletRequest)>(url, $stack15, hdivParameter, request), 48)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,$stack25 = virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: java.lang.String getUrlParams()>(),63,SinkNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, $stack25 = virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: java.lang.String getUrlParams()>(), 63)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,$stack38 = interfaceinvoke $stack32.<org.hdiv.dataComposer.IDataComposer: java.lang.String composeParams(java.lang.String,org.hdiv.util.Method,java.lang.String)>($stack25, $stack24, 'UTF-8'),63,SinkNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, $stack38 = interfaceinvoke $stack32.<org.hdiv.dataComposer.IDataComposer: java.lang.String composeParams(java.lang.String,org.hdiv.util.Method,java.lang.String)>($stack25, $stack24, 'UTF-8'), 63)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: void setUrlParams(java.lang.String)>($stack38),64,SinkNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: void setUrlParams(java.lang.String)>($stack38), 64)) SINK=>BASE: Node(<org.hdiv.components.support.OutcomeTargetComponentHelper: java.util.Map getParamOverrides(javax.faces.component.UIComponent)>,$u0 = new java.util.LinkedHashMap,138,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, url = virtualinvoke $stack14.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>(context, component), 46) => (<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, url = virtualinvoke this.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getEncodedTargetURL(javax.faces.context.FacesContext,javax.faces.component.UIComponent,javax.faces.application.NavigationCase)>(context, $r1, navCase), 62) => (<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getEncodedTargetURL(javax.faces.context.FacesContext,javax.faces.component.UIComponent,javax.faces.application.NavigationCase)>, params = virtualinvoke this.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.util.Map getParamOverrides(javax.faces.component.UIComponent)>(component), 125)) => Node(<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getEncodedTargetURL(javax.faces.context.FacesContext,javax.faces.component.UIComponent,javax.faces.application.NavigationCase)>,params = virtualinvoke this.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.util.Map getParamOverrides(javax.faces.component.UIComponent)>(component),125,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, url = virtualinvoke $stack14.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>(context, component), 46) => (<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, url = virtualinvoke this.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getEncodedTargetURL(javax.faces.context.FacesContext,javax.faces.component.UIComponent,javax.faces.application.NavigationCase)>(context, $r1, navCase), 62) => (<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getEncodedTargetURL(javax.faces.context.FacesContext,javax.faces.component.UIComponent,javax.faces.application.NavigationCase)>, params = virtualinvoke this.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.util.Map getParamOverrides(javax.faces.component.UIComponent)>(component), 125)) => Node(<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getEncodedTargetURL(javax.faces.context.FacesContext,javax.faces.component.UIComponent,javax.faces.application.NavigationCase)>,$stack9 = virtualinvoke $stack8.<javax.faces.application.ViewHandler: java.lang.String getBookmarkableURL(javax.faces.context.FacesContext,java.lang.String,java.util.Map,boolean)>(context, toViewId, params, $stack7),127,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, url = virtualinvoke $stack14.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>(context, component), 46) => (<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, url = virtualinvoke this.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getEncodedTargetURL(javax.faces.context.FacesContext,javax.faces.component.UIComponent,javax.faces.application.NavigationCase)>(context, $r1, navCase), 62)) => Node(<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,url = virtualinvoke this.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getEncodedTargetURL(javax.faces.context.FacesContext,javax.faces.component.UIComponent,javax.faces.application.NavigationCase)>(context, $r1, navCase),62,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, url = virtualinvoke $stack14.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>(context, component), 46)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,url = virtualinvoke $stack14.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>(context, component),46,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, url = virtualinvoke $stack14.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>(context, component), 46)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,urlData = virtualinvoke $stack16.<org.hdiv.urlProcessor.LinkUrlProcessor: org.hdiv.urlProcessor.UrlData createUrlData(java.lang.String,org.hdiv.util.Method,java.lang.String,javax.servlet.http.HttpServletRequest)>(url, $stack15, hdivParameter, request),48,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, urlData = virtualinvoke $stack16.<org.hdiv.urlProcessor.LinkUrlProcessor: org.hdiv.urlProcessor.UrlData createUrlData(java.lang.String,org.hdiv.util.Method,java.lang.String,javax.servlet.http.HttpServletRequest)>(url, $stack15, hdivParameter, request), 48)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: void setUrlParams(java.lang.String)>($stack38),64,SinkNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: void setUrlParams(java.lang.String)>($stack38), 64))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$u0 = new java.util.LinkedHashMap",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.components.support.OutcomeTargetComponentHelper",
+					"method": "<org.hdiv.components.support.OutcomeTargetComponentHelper: java.util.Map getParamOverrides(javax.faces.component.UIComponent)>",
+					"line": 138
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentHelper",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentHelper: java.util.Map getParamOverrides(javax.faces.component.UIComponent)>",
+	"line": 138
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentHelper",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getEncodedTargetURL(javax.faces.context.FacesContext,javax.faces.component.UIComponent,javax.faces.application.NavigationCase)>",
+	"line": 125
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentHelper",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getEncodedTargetURL(javax.faces.context.FacesContext,javax.faces.component.UIComponent,javax.faces.application.NavigationCase)>",
+	"line": 127
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentHelper",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 62
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 46
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 48
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 64
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "hdivParameter = staticinvoke <org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>(request)",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+					"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+					"line": 47
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 47
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 48
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 63
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 63
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 64
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: void setUrlParams(java.lang.String)>($stack38)",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+					"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+					"line": 64
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,hdivParameter = staticinvoke <org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>(request),47,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, hdivParameter = staticinvoke <org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>(request), 47)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,urlData = virtualinvoke $stack16.<org.hdiv.urlProcessor.LinkUrlProcessor: org.hdiv.urlProcessor.UrlData createUrlData(java.lang.String,org.hdiv.util.Method,java.lang.String,javax.servlet.http.HttpServletRequest)>(url, $stack15, hdivParameter, request),48,SimpleNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, urlData = virtualinvoke $stack16.<org.hdiv.urlProcessor.LinkUrlProcessor: org.hdiv.urlProcessor.UrlData createUrlData(java.lang.String,org.hdiv.util.Method,java.lang.String,javax.servlet.http.HttpServletRequest)>(url, $stack15, hdivParameter, request), 48)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,$stack25 = virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: java.lang.String getUrlParams()>(),63,SinkNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, $stack25 = virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: java.lang.String getUrlParams()>(), 63)) SINK=>BASE: Node(<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,$r1 = (javax.faces.component.UIComponent) component,-1,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, url = virtualinvoke $stack14.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>(context, component), 46) => (<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, $r1 = (javax.faces.component.UIComponent) component, -1)) => Node(<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,url = virtualinvoke this.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getEncodedTargetURL(javax.faces.context.FacesContext,javax.faces.component.UIComponent,javax.faces.application.NavigationCase)>(context, $r1, navCase),62,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, url = virtualinvoke $stack14.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>(context, component), 46)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,url = virtualinvoke $stack14.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>(context, component),46,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, url = virtualinvoke $stack14.<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>(context, component), 46)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,urlData = virtualinvoke $stack16.<org.hdiv.urlProcessor.LinkUrlProcessor: org.hdiv.urlProcessor.UrlData createUrlData(java.lang.String,org.hdiv.util.Method,java.lang.String,javax.servlet.http.HttpServletRequest)>(url, $stack15, hdivParameter, request),48,SourceNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, urlData = virtualinvoke $stack16.<org.hdiv.urlProcessor.LinkUrlProcessor: org.hdiv.urlProcessor.UrlData createUrlData(java.lang.String,org.hdiv.util.Method,java.lang.String,javax.servlet.http.HttpServletRequest)>(url, $stack15, hdivParameter, request), 48)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,$stack25 = virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: java.lang.String getUrlParams()>(),63,SinkNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, $stack25 = virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: java.lang.String getUrlParams()>(), 63)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,$stack38 = interfaceinvoke $stack32.<org.hdiv.dataComposer.IDataComposer: java.lang.String composeParams(java.lang.String,org.hdiv.util.Method,java.lang.String)>($stack25, $stack24, 'UTF-8'),63,SinkNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, $stack38 = interfaceinvoke $stack32.<org.hdiv.dataComposer.IDataComposer: java.lang.String composeParams(java.lang.String,org.hdiv.util.Method,java.lang.String)>($stack25, $stack24, 'UTF-8'), 63)) => Node(<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>,processedParams = $stack38,63,SinkNode, path: (<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>, processedParams = $stack38, 63))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$r1 = (javax.faces.component.UIComponent) component",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.components.support.OutcomeTargetComponentHelper",
+					"method": "<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentHelper",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": -1
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentHelper",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentHelper: java.lang.String getUrl(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 62
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 46
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 48
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 63
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 63
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 63
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "hdivParameter = staticinvoke <org.hdiv.util.HDIVUtil: java.lang.String getHdivStateParameterName(javax.servlet.http.HttpServletRequest)>(request)",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+					"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+					"line": 47
+				},
+				"stackTrace": [{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 47
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 48
+},{
+	"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+	"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+	"line": 63
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack25 = virtualinvoke urlData.<org.hdiv.urlProcessor.UrlData: java.lang.String getUrlParams()>()",
+				"location": {
+					"file": "",
+					"class": "org.hdiv.components.support.OutcomeTargetComponentProcessor",
+					"method": "<org.hdiv.components.support.OutcomeTargetComponentProcessor: void processOutcomeTargetLinkComponent(javax.faces.context.FacesContext,javax.faces.component.UIOutcomeTarget)>",
+					"line": 63
+				}
+			}
+		]
+	}
+}
+
+]

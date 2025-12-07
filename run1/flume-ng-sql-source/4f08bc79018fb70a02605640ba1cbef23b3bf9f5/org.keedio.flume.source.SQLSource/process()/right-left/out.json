@@ -1,0 +1,383 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,j = 0,154,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack16 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j), 155)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,j = j + 1,154,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack16 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j), 155)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,$stack19 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j),156,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack19 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j), 156)) => Node(<java.lang.Object: java.lang.String toString()>,this := @this: java.lang.Object,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156)) => Node(<java.lang.Object: java.lang.String toString()>,$stack2 = virtualinvoke this.<java.lang.Object: java.lang.Class getClass()>(),257,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack2 = virtualinvoke this.<java.lang.Object: java.lang.Class getClass()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,$stack2 = virtualinvoke this.<java.lang.Class: java.lang.String initClassName()>(),950,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257)) SINK=>BASE: Node(<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>,$stack11 = new org.hibernate.internal.SessionFactoryImpl,1859,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, virtualinvoke $stack11.<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>, virtualinvoke this.<org.keedio.flume.source.HibernateHelper: void establishSession()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void establishSession()>, $stack9 = virtualinvoke $stack8.<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>($stack7), 60)) => Node(<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>,this := @this: org.hibernate.internal.SessionFactoryImpl,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, virtualinvoke $stack11.<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>, virtualinvoke this.<org.keedio.flume.source.HibernateHelper: void establishSession()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void establishSession()>, $stack9 = virtualinvoke $stack8.<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>($stack7), 60) => (<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>, specialinvoke $stack11.<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>(this, $stack13, serviceRegistry, $stack23, $stack12), 1859)) => Node(<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>,$stack68 = this.<org.hibernate.internal.SessionFactoryImpl: org.hibernate.engine.spi.CacheImplementor cacheAccess>,340,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, virtualinvoke $stack11.<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>, virtualinvoke this.<org.keedio.flume.source.HibernateHelper: void establishSession()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void establishSession()>, $stack9 = virtualinvoke $stack8.<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>($stack7), 60) => (<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>, specialinvoke $stack11.<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>(this, $stack13, serviceRegistry, $stack23, $stack12), 1859) => (<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>, $stack68 = this.<org.hibernate.internal.SessionFactoryImpl: org.hibernate.engine.spi.CacheImplementor cacheAccess>, 340)) => Node(<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>,integrator#10 = interfaceinvoke $stack68.<org.hibernate.engine.spi.CacheImplementor: org.hibernate.cache.spi.RegionFactory getRegionFactory()>(),340,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, virtualinvoke $stack11.<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>, virtualinvoke this.<org.keedio.flume.source.HibernateHelper: void establishSession()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void establishSession()>, $stack9 = virtualinvoke $stack8.<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>($stack7), 60) => (<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>, specialinvoke $stack11.<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>(this, $stack13, serviceRegistry, $stack23, $stack12), 1859) => (<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>, integrator#10 = interfaceinvoke $stack68.<org.hibernate.engine.spi.CacheImplementor: org.hibernate.cache.spi.RegionFactory getRegionFactory()>(), 340)) => Node(<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>,$stack385 = virtualinvoke integrator#10.<java.lang.Object: java.lang.Class getClass()>(),385,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, virtualinvoke $stack11.<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>, virtualinvoke this.<org.keedio.flume.source.HibernateHelper: void establishSession()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void establishSession()>, $stack9 = virtualinvoke $stack8.<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>($stack7), 60) => (<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>, specialinvoke $stack11.<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>(this, $stack13, serviceRegistry, $stack23, $stack12), 1859) => (<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>, $stack385 = virtualinvoke integrator#10.<java.lang.Object: java.lang.Class getClass()>(), 385)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,name = this.<java.lang.Class: java.lang.String name>,949,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257) => (<java.lang.Class: java.lang.String getName()>, name = this.<java.lang.Class: java.lang.String name>, 949)) => Node(<java.lang.Class: java.lang.String getName()>,$stack2 = name,950,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack11 = new org.hibernate.internal.SessionFactoryImpl",
+				"location": {
+					"file": "",
+					"class": "org.hibernate.cfg.Configuration",
+					"method": "<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>",
+					"line": 1859
+				},
+				"stackTrace": [{
+	"class": "org.hibernate.cfg.Configuration",
+	"method": "<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>",
+	"line": 1859
+},{
+	"class": "org.hibernate.internal.SessionFactoryImpl",
+	"method": "<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>",
+	"line": -1
+},{
+	"class": "org.hibernate.internal.SessionFactoryImpl",
+	"method": "<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>",
+	"line": 340
+},{
+	"class": "org.hibernate.internal.SessionFactoryImpl",
+	"method": "<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>",
+	"line": 340
+},{
+	"class": "org.hibernate.internal.SessionFactoryImpl",
+	"method": "<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>",
+	"line": 385
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 949
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 950
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "j = 0",
+				"location": {
+					"file": "",
+					"class": "org.keedio.flume.source.SQLSourceHelper",
+					"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+					"line": 154
+				},
+				"stackTrace": [{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 154
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 154
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 156
+},{
+	"class": "java.lang.Object",
+	"method": "<java.lang.Object: java.lang.String toString()>",
+	"line": -1
+},{
+	"class": "java.lang.Object",
+	"method": "<java.lang.Object: java.lang.String toString()>",
+	"line": 257
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 950
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = virtualinvoke this.<java.lang.Class: java.lang.String initClassName()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<java.lang.Class: java.lang.String getName()>",
+					"line": 950
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,i = 0,150,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack10 = interfaceinvoke queryResult.<java.util.List: java.lang.Object get(int)>(i), 152)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,i = i + 1,150,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack10 = interfaceinvoke queryResult.<java.util.List: java.lang.Object get(int)>(i), 152)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,$stack10 = interfaceinvoke queryResult.<java.util.List: java.lang.Object get(int)>(i),152,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack10 = interfaceinvoke queryResult.<java.util.List: java.lang.Object get(int)>(i), 152)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,rawRow = (java.util.List) $stack10,152,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, rawRow = (java.util.List) $stack10, 152)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,$stack19 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j),156,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack19 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j), 156)) => Node(<java.lang.Object: java.lang.String toString()>,this := @this: java.lang.Object,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156)) => Node(<java.lang.Object: java.lang.String toString()>,$stack2 = virtualinvoke this.<java.lang.Object: java.lang.Class getClass()>(),257,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack2 = virtualinvoke this.<java.lang.Object: java.lang.Class getClass()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,$stack2 = virtualinvoke this.<java.lang.Class: java.lang.String initClassName()>(),950,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257)) SINK=>BASE: Node(<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>,$stack385 = virtualinvoke integrator#10.<java.lang.Object: java.lang.Class getClass()>(),385,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, virtualinvoke $stack11.<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>, virtualinvoke this.<org.keedio.flume.source.HibernateHelper: void establishSession()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void establishSession()>, $stack9 = virtualinvoke $stack8.<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>($stack7), 60) => (<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>, specialinvoke $stack11.<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>(this, $stack13, serviceRegistry, $stack23, $stack12), 1859) => (<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>, $stack385 = virtualinvoke integrator#10.<java.lang.Object: java.lang.Class getClass()>(), 385)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,name = this.<java.lang.Class: java.lang.String name>,949,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257) => (<java.lang.Class: java.lang.String getName()>, name = this.<java.lang.Class: java.lang.String name>, 949)) => Node(<java.lang.Class: java.lang.String getName()>,$stack2 = name,950,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack385 = virtualinvoke integrator#10.<java.lang.Object: java.lang.Class getClass()>()",
+				"location": {
+					"file": "",
+					"class": "org.hibernate.internal.SessionFactoryImpl",
+					"method": "<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>",
+					"line": 385
+				},
+				"stackTrace": [{
+	"class": "org.hibernate.internal.SessionFactoryImpl",
+	"method": "<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>",
+	"line": 385
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 949
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 950
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "i = 0",
+				"location": {
+					"file": "",
+					"class": "org.keedio.flume.source.SQLSourceHelper",
+					"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+					"line": 150
+				},
+				"stackTrace": [{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 150
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 150
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 152
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 152
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 156
+},{
+	"class": "java.lang.Object",
+	"method": "<java.lang.Object: java.lang.String toString()>",
+	"line": -1
+},{
+	"class": "java.lang.Object",
+	"method": "<java.lang.Object: java.lang.String toString()>",
+	"line": 257
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 950
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = virtualinvoke this.<java.lang.Class: java.lang.String initClassName()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<java.lang.Class: java.lang.String getName()>",
+					"line": 950
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,i = 0,150,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack10 = interfaceinvoke queryResult.<java.util.List: java.lang.Object get(int)>(i), 152)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,i = i + 1,150,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack10 = interfaceinvoke queryResult.<java.util.List: java.lang.Object get(int)>(i), 152)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,$stack10 = interfaceinvoke queryResult.<java.util.List: java.lang.Object get(int)>(i),152,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack10 = interfaceinvoke queryResult.<java.util.List: java.lang.Object get(int)>(i), 152)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,rawRow = (java.util.List) $stack10,152,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, rawRow = (java.util.List) $stack10, 152)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,$stack19 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j),156,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack19 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j), 156)) => Node(<java.lang.Object: java.lang.String toString()>,this := @this: java.lang.Object,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156)) => Node(<java.lang.Object: java.lang.String toString()>,$stack2 = virtualinvoke this.<java.lang.Object: java.lang.Class getClass()>(),257,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack2 = virtualinvoke this.<java.lang.Object: java.lang.Class getClass()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,name = this.<java.lang.Class: java.lang.String name>,949,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257) => (<java.lang.Class: java.lang.String getName()>, name = this.<java.lang.Class: java.lang.String name>, 949)) SINK=>BASE: Node(<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>,$stack385 = virtualinvoke integrator#10.<java.lang.Object: java.lang.Class getClass()>(),385,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, virtualinvoke $stack11.<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>, virtualinvoke this.<org.keedio.flume.source.HibernateHelper: void establishSession()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void establishSession()>, $stack9 = virtualinvoke $stack8.<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>($stack7), 60) => (<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>, specialinvoke $stack11.<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>(this, $stack13, serviceRegistry, $stack23, $stack12), 1859) => (<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>, $stack385 = virtualinvoke integrator#10.<java.lang.Object: java.lang.Class getClass()>(), 385)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,name = this.<java.lang.Class: java.lang.String name>,949,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257) => (<java.lang.Class: java.lang.String getName()>, name = this.<java.lang.Class: java.lang.String name>, 949))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack385 = virtualinvoke integrator#10.<java.lang.Object: java.lang.Class getClass()>()",
+				"location": {
+					"file": "",
+					"class": "org.hibernate.internal.SessionFactoryImpl",
+					"method": "<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>",
+					"line": 385
+				},
+				"stackTrace": [{
+	"class": "org.hibernate.internal.SessionFactoryImpl",
+	"method": "<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>",
+	"line": 385
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 949
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "i = 0",
+				"location": {
+					"file": "",
+					"class": "org.keedio.flume.source.SQLSourceHelper",
+					"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+					"line": 150
+				},
+				"stackTrace": [{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 150
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 150
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 152
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 152
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 156
+},{
+	"class": "java.lang.Object",
+	"method": "<java.lang.Object: java.lang.String toString()>",
+	"line": -1
+},{
+	"class": "java.lang.Object",
+	"method": "<java.lang.Object: java.lang.String toString()>",
+	"line": 257
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 949
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "name = this.<java.lang.Class: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<java.lang.Class: java.lang.String getName()>",
+					"line": 949
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,j = 0,154,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack16 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j), 155)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,j = j + 1,154,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack16 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j), 155)) => Node(<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>,$stack19 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j),156,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack19 = interfaceinvoke rawRow.<java.util.List: java.lang.Object get(int)>(j), 156)) => Node(<java.lang.Object: java.lang.String toString()>,this := @this: java.lang.Object,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156)) => Node(<java.lang.Object: java.lang.String toString()>,$stack2 = virtualinvoke this.<java.lang.Object: java.lang.Class getClass()>(),257,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack2 = virtualinvoke this.<java.lang.Object: java.lang.Class getClass()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,name = this.<java.lang.Class: java.lang.String name>,949,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257) => (<java.lang.Class: java.lang.String getName()>, name = this.<java.lang.Class: java.lang.String name>, 949)) SINK=>BASE: Node(<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>,integrator#10 = interfaceinvoke $stack68.<org.hibernate.engine.spi.CacheImplementor: org.hibernate.cache.spi.RegionFactory getRegionFactory()>(),340,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, virtualinvoke $stack11.<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>, virtualinvoke this.<org.keedio.flume.source.HibernateHelper: void establishSession()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void establishSession()>, $stack9 = virtualinvoke $stack8.<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>($stack7), 60) => (<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>, specialinvoke $stack11.<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>(this, $stack13, serviceRegistry, $stack23, $stack12), 1859) => (<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>, integrator#10 = interfaceinvoke $stack68.<org.hibernate.engine.spi.CacheImplementor: org.hibernate.cache.spi.RegionFactory getRegionFactory()>(), 340)) => Node(<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>,$stack385 = virtualinvoke integrator#10.<java.lang.Object: java.lang.Class getClass()>(),385,SourceNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, virtualinvoke $stack11.<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void resetConnectionAndSleep()>, virtualinvoke this.<org.keedio.flume.source.HibernateHelper: void establishSession()>(), 103) => (<org.keedio.flume.source.HibernateHelper: void establishSession()>, $stack9 = virtualinvoke $stack8.<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>($stack7), 60) => (<org.hibernate.cfg.Configuration: org.hibernate.SessionFactory buildSessionFactory(org.hibernate.service.ServiceRegistry)>, specialinvoke $stack11.<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>(this, $stack13, serviceRegistry, $stack23, $stack12), 1859) => (<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>, $stack385 = virtualinvoke integrator#10.<java.lang.Object: java.lang.Class getClass()>(), 385)) => Node(<java.lang.Class: java.lang.String getName()>,this := @this: java.lang.Class,-1,SimpleNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257)) => Node(<java.lang.Class: java.lang.String getName()>,name = this.<java.lang.Class: java.lang.String name>,949,SinkNode, path: (<org.keedio.flume.source.SQLSource: org.apache.flume.PollableSource$Status process()>, $stack14 = virtualinvoke $stack12.<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>(result), 93) => (<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>, $stack20 = virtualinvoke $stack19.<java.lang.Object: java.lang.String toString()>(), 156) => (<java.lang.Object: java.lang.String toString()>, $stack3 = virtualinvoke $stack2.<java.lang.Class: java.lang.String getName()>(), 257) => (<java.lang.Class: java.lang.String getName()>, name = this.<java.lang.Class: java.lang.String name>, 949))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "integrator#10 = interfaceinvoke $stack68.<org.hibernate.engine.spi.CacheImplementor: org.hibernate.cache.spi.RegionFactory getRegionFactory()>()",
+				"location": {
+					"file": "",
+					"class": "org.hibernate.internal.SessionFactoryImpl",
+					"method": "<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>",
+					"line": 340
+				},
+				"stackTrace": [{
+	"class": "org.hibernate.internal.SessionFactoryImpl",
+	"method": "<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>",
+	"line": 340
+},{
+	"class": "org.hibernate.internal.SessionFactoryImpl",
+	"method": "<org.hibernate.internal.SessionFactoryImpl: void <init>(org.hibernate.cfg.Configuration,org.hibernate.engine.spi.Mapping,org.hibernate.service.ServiceRegistry,org.hibernate.cfg.Settings,org.hibernate.SessionFactoryObserver)>",
+	"line": 385
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 949
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "j = 0",
+				"location": {
+					"file": "",
+					"class": "org.keedio.flume.source.SQLSourceHelper",
+					"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+					"line": 154
+				},
+				"stackTrace": [{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 154
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 154
+},{
+	"class": "org.keedio.flume.source.SQLSourceHelper",
+	"method": "<org.keedio.flume.source.SQLSourceHelper: java.util.List getAllRows(java.util.List)>",
+	"line": 156
+},{
+	"class": "java.lang.Object",
+	"method": "<java.lang.Object: java.lang.String toString()>",
+	"line": -1
+},{
+	"class": "java.lang.Object",
+	"method": "<java.lang.Object: java.lang.String toString()>",
+	"line": 257
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "java.lang.Class",
+	"method": "<java.lang.Class: java.lang.String getName()>",
+	"line": 949
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "name = this.<java.lang.Class: java.lang.String name>",
+				"location": {
+					"file": "",
+					"class": "java.lang.Class",
+					"method": "<java.lang.Class: java.lang.String getName()>",
+					"line": 949
+				}
+			}
+		]
+	}
+}
+
+]

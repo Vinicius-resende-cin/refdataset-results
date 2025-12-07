@@ -1,0 +1,183 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "DebMaker.<org.vafer.jdeb.DebMaker: java.lang.String key> - this.<org.vafer.jdeb.DebMaker: java.lang.String key>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "DebMaker.<org.vafer.jdeb.DebMaker: java.lang.String key> = null",
+				"location": {
+					"file": "",
+					"class": "org.vafer.jdeb.DebMaker",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.vafer.jdeb.maven.DebMojo",
+	"method": "execute",
+	"line": 461
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<org.vafer.jdeb.DebMaker: java.lang.String key> = key",
+				"location": {
+					"file": "",
+					"class": "org.vafer.jdeb.DebMaker",
+					"method": "setKey",
+					"line": 171
+				},
+				"stackTrace": [{
+	"class": "org.vafer.jdeb.maven.DebMojo",
+	"method": "execute",
+	"line": 472
+},{
+	"class": "org.vafer.jdeb.DebMaker",
+	"method": "setKey",
+	"line": 171
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "DebMaker.<org.vafer.jdeb.DebMaker: java.io.File keyring> - this.<org.vafer.jdeb.DebMaker: java.io.File keyring>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "DebMaker.<org.vafer.jdeb.DebMaker: java.io.File keyring> = null",
+				"location": {
+					"file": "",
+					"class": "org.vafer.jdeb.DebMaker",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.vafer.jdeb.maven.DebMojo",
+	"method": "execute",
+	"line": 461
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<org.vafer.jdeb.DebMaker: java.io.File keyring> = keyring",
+				"location": {
+					"file": "",
+					"class": "org.vafer.jdeb.DebMaker",
+					"method": "setKeyring",
+					"line": 167
+				},
+				"stackTrace": [{
+	"class": "org.vafer.jdeb.maven.DebMojo",
+	"method": "execute",
+	"line": 471
+},{
+	"class": "org.vafer.jdeb.DebMaker",
+	"method": "setKeyring",
+	"line": 167
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "DebMaker.<org.vafer.jdeb.DebMaker: boolean signPackage> - this.<org.vafer.jdeb.DebMaker: boolean signPackage>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "DebMaker.<org.vafer.jdeb.DebMaker: boolean signPackage> = null",
+				"location": {
+					"file": "",
+					"class": "org.vafer.jdeb.DebMaker",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.vafer.jdeb.maven.DebMojo",
+	"method": "execute",
+	"line": 461
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<org.vafer.jdeb.DebMaker: boolean signPackage> = signPackage",
+				"location": {
+					"file": "",
+					"class": "org.vafer.jdeb.DebMaker",
+					"method": "setSignPackage",
+					"line": 163
+				},
+				"stackTrace": [{
+	"class": "org.vafer.jdeb.maven.DebMojo",
+	"method": "execute",
+	"line": 474
+},{
+	"class": "org.vafer.jdeb.DebMaker",
+	"method": "setSignPackage",
+	"line": 163
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "DebMaker.<org.vafer.jdeb.DebMaker: java.lang.String passphrase> - this.<org.vafer.jdeb.DebMaker: java.lang.String passphrase>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "DebMaker.<org.vafer.jdeb.DebMaker: java.lang.String passphrase> = null",
+				"location": {
+					"file": "",
+					"class": "org.vafer.jdeb.DebMaker",
+					"method": "<init>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "org.vafer.jdeb.maven.DebMojo",
+	"method": "execute",
+	"line": 461
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<org.vafer.jdeb.DebMaker: java.lang.String passphrase> = passphrase",
+				"location": {
+					"file": "",
+					"class": "org.vafer.jdeb.DebMaker",
+					"method": "setPassphrase",
+					"line": 175
+				},
+				"stackTrace": [{
+	"class": "org.vafer.jdeb.maven.DebMojo",
+	"method": "execute",
+	"line": 473
+},{
+	"class": "org.vafer.jdeb.DebMaker",
+	"method": "setPassphrase",
+	"line": 175
+}]
+			}
+		]
+	}
+}
+
+]

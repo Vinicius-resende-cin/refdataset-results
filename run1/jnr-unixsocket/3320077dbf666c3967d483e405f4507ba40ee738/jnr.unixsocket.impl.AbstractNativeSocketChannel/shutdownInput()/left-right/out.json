@@ -1,0 +1,60 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "<jnr.constants.platform.Errno: jnr.constants.platform.Errno ENOEXEC> - <jnr.constants.platform.Errno: jnr.constants.platform.Errno ENOEXEC>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "<jnr.constants.platform.Errno: jnr.constants.platform.Errno ENOEXEC> = $stack7",
+				"location": {
+					"file": "",
+					"class": "jnr.constants.platform.Errno",
+					"method": "<clinit>",
+					"line": 12
+				},
+				"stackTrace": [{
+	"class": "jnr.unixsocket.impl.AbstractNativeSocketChannel",
+	"method": "shutdownInput",
+	"line": 94
+},{
+	"class": "jnr.enxio.channels.Native",
+	"method": "getLastError",
+	"line": 163
+},{
+	"class": "jnr.constants.platform.Errno",
+	"method": "<clinit>",
+	"line": 12
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "<jnr.constants.platform.Errno: jnr.constants.platform.Errno ENOEXEC> = $stack7",
+				"location": {
+					"file": "",
+					"class": "jnr.constants.platform.Errno",
+					"method": "<clinit>",
+					"line": 12
+				},
+				"stackTrace": [{
+	"class": "jnr.unixsocket.impl.AbstractNativeSocketChannel",
+	"method": "shutdownInput",
+	"line": 95
+},{
+	"class": "jnr.enxio.channels.Native",
+	"method": "getLastError",
+	"line": 163
+},{
+	"class": "jnr.constants.platform.Errno",
+	"method": "<clinit>",
+	"line": 12
+}]
+			}
+		]
+	}
+}
+
+]

@@ -1,0 +1,126 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "reader - reader",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "reader = null",
+				"location": {
+					"file": "",
+					"class": "org.datasift.streamconsumer.HttpMultiThread",
+					"method": "run",
+					"line": 91
+				},
+				"stackTrace": [{
+	"class": "org.datasift.streamconsumer.HttpMultiThread",
+	"method": "run",
+	"line": 91
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "reader = null",
+				"location": {
+					"file": "",
+					"class": "org.datasift.streamconsumer.HttpMultiThread",
+					"method": "run",
+					"line": 91
+				},
+				"stackTrace": [{
+	"class": "org.datasift.streamconsumer.HttpMultiThread",
+	"method": "run",
+	"line": 91
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "$u5 - $u5",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "$u5 = new java.io.BufferedReader",
+				"location": {
+					"file": "",
+					"class": "org.datasift.streamconsumer.HttpMultiThread",
+					"method": "run",
+					"line": 106
+				},
+				"stackTrace": [{
+	"class": "org.datasift.streamconsumer.HttpMultiThread",
+	"method": "run",
+	"line": 106
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "$u5 = new java.io.BufferedReader",
+				"location": {
+					"file": "",
+					"class": "org.datasift.streamconsumer.HttpMultiThread",
+					"method": "run",
+					"line": 106
+				},
+				"stackTrace": [{
+	"class": "org.datasift.streamconsumer.HttpMultiThread",
+	"method": "run",
+	"line": 106
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "$u4 - $u4",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "$u4 = new java.io.InputStreamReader",
+				"location": {
+					"file": "",
+					"class": "org.datasift.streamconsumer.HttpMultiThread",
+					"method": "run",
+					"line": 106
+				},
+				"stackTrace": [{
+	"class": "org.datasift.streamconsumer.HttpMultiThread",
+	"method": "run",
+	"line": 106
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "$u4 = new java.io.InputStreamReader",
+				"location": {
+					"file": "",
+					"class": "org.datasift.streamconsumer.HttpMultiThread",
+					"method": "run",
+					"line": 106
+				},
+				"stackTrace": [{
+	"class": "org.datasift.streamconsumer.HttpMultiThread",
+	"method": "run",
+	"line": 106
+}]
+			}
+		]
+	}
+}
+
+]

@@ -1,0 +1,455 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack58 = $stack57 + 1,787,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack58 = $stack57 + 1, 787)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack67 = virtualinvoke arg.<java.lang.String: java.lang.String substring(int)>($stack58),787,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack67 = virtualinvoke arg.<java.lang.String: java.lang.String substring(int)>($stack58), 787)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,value = $stack67,787,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, value = $stack67, 787)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated),812,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812)) SINK=>BASE: Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$u1 = new java.util.HashSet,806,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke $u1.<java.util.HashSet: void <init>()>(), 806)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,l11#31 = interfaceinvoke $u1.<java.util.Set: java.util.Iterator iterator()>(),811,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, l11#31 = interfaceinvoke $u1.<java.util.Set: java.util.Iterator iterator()>(), 811)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack34 = interfaceinvoke l11#31.<java.util.Iterator: java.lang.Object next()>(),811,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack34 = interfaceinvoke l11#31.<java.util.Iterator: java.lang.Object next()>(), 811)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,opt_1#32 = (java.lang.String) $stack34,811,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, opt_1#32 = (java.lang.String) $stack34, 811)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated),812,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$u1 = new java.util.HashSet",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 806
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 806
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 811
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 811
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 811
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 812
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack58 = $stack57 + 1",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 787
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 787
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 787
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 787
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 812
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated)",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 812
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack52 = virtualinvoke defaultPrefix.<java.lang.String: int length()>(),782,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack52 = virtualinvoke defaultPrefix.<java.lang.String: int length()>(), 782)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack55 = $stack53 + $stack52,782,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack55 = $stack53 + $stack52, 782)) => Node(<java.lang.String: java.lang.String substring(int,int)>,beginIndex := @parameter0: int,-1,SimpleNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, name = virtualinvoke arg.<java.lang.String: java.lang.String substring(int,int)>($stack55, $stack54), 782)) => Node(<java.lang.String: java.lang.String substring(int,int)>,$stack7 = staticinvoke <java.lang.StringLatin1: java.lang.String newString(byte[],int,int)>($stack8, beginIndex, $stack11),2839,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, name = virtualinvoke arg.<java.lang.String: java.lang.String substring(int,int)>($stack55, $stack54), 782)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,name = virtualinvoke arg.<java.lang.String: java.lang.String substring(int,int)>($stack55, $stack54),782,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, name = virtualinvoke arg.<java.lang.String: java.lang.String substring(int,int)>($stack55, $stack54), 782)) => Node(<java.lang.String: java.lang.String[] split(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack42 = virtualinvoke name.<java.lang.String: java.lang.String[] split(java.lang.String)>('(?!^)'), 807)) => Node(<java.lang.String: java.lang.String[] split(java.lang.String)>,$stack2 = virtualinvoke this.<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>(regex, 0, 0),3447,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack42 = virtualinvoke name.<java.lang.String: java.lang.String[] split(java.lang.String)>('(?!^)'), 807)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack42 = virtualinvoke name.<java.lang.String: java.lang.String[] split(java.lang.String)>('(?!^)'),807,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack42 = virtualinvoke name.<java.lang.String: java.lang.String[] split(java.lang.String)>('(?!^)'), 807)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,opt_2 = $stack42[l13],807,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, opt_2 = $stack42[l13], 807)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,interfaceinvoke $u1.<java.util.Set: boolean add(java.lang.Object)>(opt_2),808,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, interfaceinvoke $u1.<java.util.Set: boolean add(java.lang.Object)>(opt_2), 808)) SINK=>BASE: Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$u1 = new java.util.HashSet,806,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke $u1.<java.util.HashSet: void <init>()>(), 806)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,interfaceinvoke $u1.<java.util.Set: boolean add(java.lang.Object)>(opt_2),808,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, interfaceinvoke $u1.<java.util.Set: boolean add(java.lang.Object)>(opt_2), 808))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$u1 = new java.util.HashSet",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 806
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 806
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 808
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack52 = virtualinvoke defaultPrefix.<java.lang.String: int length()>()",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 782
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 782
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 782
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String substring(int,int)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String substring(int,int)>",
+	"line": 2839
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 782
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String[] split(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String[] split(java.lang.String)>",
+	"line": 3447
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 807
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 807
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 808
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "interfaceinvoke $u1.<java.util.Set: boolean add(java.lang.Object)>(opt_2)",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 808
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,name = virtualinvoke arg.<java.lang.String: java.lang.String substring(int,int)>(0, $stack68),784,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, name = virtualinvoke arg.<java.lang.String: java.lang.String substring(int,int)>(0, $stack68), 784)) => Node(<java.lang.String: java.lang.String[] split(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack42 = virtualinvoke name.<java.lang.String: java.lang.String[] split(java.lang.String)>('(?!^)'), 807)) => Node(<java.lang.String: java.lang.String[] split(java.lang.String)>,$stack2 = virtualinvoke this.<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>(regex, 0, 0),3447,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack42 = virtualinvoke name.<java.lang.String: java.lang.String[] split(java.lang.String)>('(?!^)'), 807)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack42 = virtualinvoke name.<java.lang.String: java.lang.String[] split(java.lang.String)>('(?!^)'),807,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack42 = virtualinvoke name.<java.lang.String: java.lang.String[] split(java.lang.String)>('(?!^)'), 807)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,opt_2 = $stack42[l13],807,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, opt_2 = $stack42[l13], 807)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,interfaceinvoke $u1.<java.util.Set: boolean add(java.lang.Object)>(opt_2),808,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, interfaceinvoke $u1.<java.util.Set: boolean add(java.lang.Object)>(opt_2), 808)) SINK=>BASE: Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$u1 = new java.util.HashSet,806,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke $u1.<java.util.HashSet: void <init>()>(), 806)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,interfaceinvoke $u1.<java.util.Set: boolean add(java.lang.Object)>(opt_2),808,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, interfaceinvoke $u1.<java.util.Set: boolean add(java.lang.Object)>(opt_2), 808))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$u1 = new java.util.HashSet",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 806
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 806
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 808
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "name = virtualinvoke arg.<java.lang.String: java.lang.String substring(int,int)>(0, $stack68)",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 784
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 784
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String[] split(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String[] split(java.lang.String)>",
+	"line": 3447
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 807
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 807
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 808
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "interfaceinvoke $u1.<java.util.Set: boolean add(java.lang.Object)>(opt_2)",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 808
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,value = $stack67,787,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, value = $stack67, 787)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,optValue := @parameter2: java.lang.String,-1,SimpleNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack28 = virtualinvoke $stack27.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('\u0000'),859,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack28 = virtualinvoke $stack27.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('\u0000'), 859)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack29 = virtualinvoke $stack28.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(optValue),859,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack29 = virtualinvoke $stack28.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(optValue), 859)) SINK=>BASE: Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$u1 = new java.util.HashSet,806,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke $u1.<java.util.HashSet: void <init>()>(), 806)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,l11#31 = interfaceinvoke $u1.<java.util.Set: java.util.Iterator iterator()>(),811,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, l11#31 = interfaceinvoke $u1.<java.util.Set: java.util.Iterator iterator()>(), 811)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack34 = interfaceinvoke l11#31.<java.util.Iterator: java.lang.Object next()>(),811,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack34 = interfaceinvoke l11#31.<java.util.Iterator: java.lang.Object next()>(), 811)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,opt_1#32 = (java.lang.String) $stack34,811,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, opt_1#32 = (java.lang.String) $stack34, 811)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,optName := @parameter1: java.lang.String,-1,SimpleNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,name = optName,838,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, name = optName, 838)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack20 = interfaceinvoke supplied.<java.util.Map: java.lang.Object get(java.lang.Object)>(name),849,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack20 = interfaceinvoke supplied.<java.util.Map: java.lang.Object get(java.lang.Object)>(name), 849)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack39 = (java.lang.String) $stack20,849,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack39 = (java.lang.String) $stack20, 849)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack26 = new java.lang.StringBuilder,859,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke $stack26.<java.lang.StringBuilder: void <init>()>(), 859))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$u1 = new java.util.HashSet",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 806
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 806
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 811
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 811
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 811
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": -1
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 838
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 849
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 849
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 859
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "value = $stack67",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 787
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 787
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": -1
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 859
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 859
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack29 = virtualinvoke $stack28.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(optValue)",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 859
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,value = $stack67,787,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, value = $stack67, 787)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,optValue := @parameter2: java.lang.String,-1,SimpleNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(optValue),855,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack32 = virtualinvoke $stack31.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(optValue), 855)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,value = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.String toString()>(),855,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, value = virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.String toString()>(), 855)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,interfaceinvoke supplied.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(name, value),868,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, interfaceinvoke supplied.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(name, value), 868)) SINK=>BASE: Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$u1 = new java.util.HashSet,806,SourceNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke $u1.<java.util.HashSet: void <init>()>(), 806)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,l11#31 = interfaceinvoke $u1.<java.util.Set: java.util.Iterator iterator()>(),811,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, l11#31 = interfaceinvoke $u1.<java.util.Set: java.util.Iterator iterator()>(), 811)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack34 = interfaceinvoke l11#31.<java.util.Iterator: java.lang.Object next()>(),811,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack34 = interfaceinvoke l11#31.<java.util.Iterator: java.lang.Object next()>(), 811)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,opt_1#32 = (java.lang.String) $stack34,811,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, opt_1#32 = (java.lang.String) $stack34, 811)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,optName := @parameter1: java.lang.String,-1,SimpleNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack50 = interfaceinvoke $stack49.<java.util.Map: java.lang.Object get(java.lang.Object)>(optName),844,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack50 = interfaceinvoke $stack49.<java.util.Map: java.lang.Object get(java.lang.Object)>(optName), 844)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,$stack51 = (org.tomitribe.crest.cmds.processors.OptionParam) $stack50,844,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, $stack51 = (org.tomitribe.crest.cmds.processors.OptionParam) $stack50, 844)) => Node(<org.tomitribe.crest.cmds.processors.OptionParam: java.lang.String getName()>,this := @this: org.tomitribe.crest.cmds.processors.OptionParam,-1,SimpleNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, name = virtualinvoke $stack51.<org.tomitribe.crest.cmds.processors.OptionParam: java.lang.String getName()>(), 844)) => Node(<org.tomitribe.crest.cmds.processors.OptionParam: java.lang.String getName()>,$stack1 = this.<org.tomitribe.crest.cmds.processors.OptionParam: java.lang.String name>,111,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, name = virtualinvoke $stack51.<org.tomitribe.crest.cmds.processors.OptionParam: java.lang.String getName()>(), 844)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,name = virtualinvoke $stack51.<org.tomitribe.crest.cmds.processors.OptionParam: java.lang.String getName()>(),844,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, name = virtualinvoke $stack51.<org.tomitribe.crest.cmds.processors.OptionParam: java.lang.String getName()>(), 844)) => Node(<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>,interfaceinvoke supplied.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(name, value),868,SinkNode, path: (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, specialinvoke this.<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>(prefix, opt_1#32, value, defaults, supplied, invalid, repeated), 812) => (<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>, interfaceinvoke supplied.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(name, value), 868))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$u1 = new java.util.HashSet",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 806
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 806
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 811
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 811
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 811
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": -1
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 844
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 844
+},{
+	"class": "org.tomitribe.crest.cmds.processors.OptionParam",
+	"method": "<org.tomitribe.crest.cmds.processors.OptionParam: java.lang.String getName()>",
+	"line": -1
+},{
+	"class": "org.tomitribe.crest.cmds.processors.OptionParam",
+	"method": "<org.tomitribe.crest.cmds.processors.OptionParam: java.lang.String getName()>",
+	"line": 111
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 844
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 868
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "value = $stack67",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 787
+				},
+				"stackTrace": [{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void getCommand(java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 787
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": -1
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 855
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 855
+},{
+	"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+	"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+	"line": 868
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "interfaceinvoke supplied.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(name, value)",
+				"location": {
+					"file": "",
+					"class": "org.tomitribe.crest.cmds.CmdMethod$Arguments",
+					"method": "<org.tomitribe.crest.cmds.CmdMethod$Arguments: void processOption(java.lang.String,java.lang.String,java.lang.String,java.util.Map,java.util.Map,java.util.List,java.util.Set)>",
+					"line": 868
+				}
+			}
+		]
+	}
+}
+
+]

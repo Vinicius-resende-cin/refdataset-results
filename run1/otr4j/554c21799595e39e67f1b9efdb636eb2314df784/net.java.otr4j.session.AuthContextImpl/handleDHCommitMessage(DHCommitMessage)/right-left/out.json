@@ -1,0 +1,404 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()> - <java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session session>",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.AuthContextImpl",
+  "method": "<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>",
+  "line": "804"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "678"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "session = specialinvoke this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>()",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.AuthContextImpl",
+  "method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+  "line": "678"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "678"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "sessionID = interfaceinvoke session.<net.java.otr4j.session.Session: net.java.otr4j.session.SessionID getSessionID()>()",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.AuthContextImpl",
+  "method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+  "line": "679"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "679"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: net.java.otr4j.session.SessionID",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.SessionID",
+  "method": "<net.java.otr4j.session.SessionID: java.lang.String getAccountID()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "680"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack1 = this.<net.java.otr4j.session.SessionID: java.lang.String accountID>",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.SessionID",
+  "method": "<net.java.otr4j.session.SessionID: java.lang.String getAccountID()>",
+  "line": "29"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "680"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack8 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getAccountID()>()",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.AuthContextImpl",
+  "method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+  "line": "680"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "680"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack9 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack8)",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.AuthContextImpl",
+  "method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+  "line": "680"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "680"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack11 = virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' received a D-H commit message from ')",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.AuthContextImpl",
+  "method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+  "line": "682"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "682"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()> - <net.java.otr4j.session.SessionID: java.lang.String getUserID()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session session>",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.AuthContextImpl",
+  "method": "<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>",
+  "line": "804"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "678"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "session = specialinvoke this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>()",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.AuthContextImpl",
+  "method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+  "line": "678"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "678"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "sessionID = interfaceinvoke session.<net.java.otr4j.session.Session: net.java.otr4j.session.SessionID getSessionID()>()",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.AuthContextImpl",
+  "method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+  "line": "679"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "679"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: net.java.otr4j.session.SessionID",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.SessionID",
+  "method": "<net.java.otr4j.session.SessionID: java.lang.String getUserID()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "682"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack1 = this.<net.java.otr4j.session.SessionID: java.lang.String userID>",
+"location": {
+  "file": "",
+  "class": "net.java.otr4j.session.SessionID",
+  "method": "<net.java.otr4j.session.SessionID: java.lang.String getUserID()>",
+  "line": "33"
+},
+"stackTrace": [{
+"class": "net.java.otr4j.session.AuthContextImpl",
+"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+"line": "682"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>,$stack1 = this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session session>,804,SourceNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, session = specialinvoke this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>(), 678)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,session = specialinvoke this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>(),678,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, session = specialinvoke this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>(), 678)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,sessionID = interfaceinvoke session.<net.java.otr4j.session.Session: net.java.otr4j.session.SessionID getSessionID()>(),679,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, sessionID = interfaceinvoke session.<net.java.otr4j.session.Session: net.java.otr4j.session.SessionID getSessionID()>(), 679)) => Node(<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>,this := @this: net.java.otr4j.session.SessionID,-1,SimpleNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack13 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>(), 683)) => Node(<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>,$stack1 = this.<net.java.otr4j.session.SessionID: java.lang.String protocolName>,37,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack13 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>(), 683)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack13 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>(),683,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack13 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>(), 683)) SINK=>BASE: Node(<net.java.otr4j.session.SessionID: java.lang.String getUserID()>,$stack1 = this.<net.java.otr4j.session.SessionID: java.lang.String userID>,33,SourceNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack10 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getUserID()>(), 682)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack10 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getUserID()>(),682,SourceNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack10 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getUserID()>(), 682)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack12 = virtualinvoke $stack11.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack10),682,SourceNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack12 = virtualinvoke $stack11.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack10), 682)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack14 = virtualinvoke $stack12.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' through '),683,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack14 = virtualinvoke $stack12.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' through '), 683)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack13),683,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack13), 683)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('.'),683,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('.'), 683))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<net.java.otr4j.session.SessionID: java.lang.String userID>",
+				"location": {
+					"file": "",
+					"class": "net.java.otr4j.session.SessionID",
+					"method": "<net.java.otr4j.session.SessionID: java.lang.String getUserID()>",
+					"line": 33
+				},
+				"stackTrace": [{
+	"class": "net.java.otr4j.session.SessionID",
+	"method": "<net.java.otr4j.session.SessionID: java.lang.String getUserID()>",
+	"line": 33
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 682
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 682
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 683
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 683
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 683
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session session>",
+				"location": {
+					"file": "",
+					"class": "net.java.otr4j.session.AuthContextImpl",
+					"method": "<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>",
+					"line": 804
+				},
+				"stackTrace": [{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>",
+	"line": 804
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 678
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 679
+},{
+	"class": "net.java.otr4j.session.SessionID",
+	"method": "<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>",
+	"line": -1
+},{
+	"class": "net.java.otr4j.session.SessionID",
+	"method": "<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>",
+	"line": 37
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 683
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack13 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>()",
+				"location": {
+					"file": "",
+					"class": "net.java.otr4j.session.AuthContextImpl",
+					"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+					"line": 683
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>,$stack1 = this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session session>,804,SourceNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, session = specialinvoke this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>(), 678)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,session = specialinvoke this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>(),678,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, session = specialinvoke this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>(), 678)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,sessionID = interfaceinvoke session.<net.java.otr4j.session.Session: net.java.otr4j.session.SessionID getSessionID()>(),679,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, sessionID = interfaceinvoke session.<net.java.otr4j.session.Session: net.java.otr4j.session.SessionID getSessionID()>(), 679)) => Node(<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>,this := @this: net.java.otr4j.session.SessionID,-1,SimpleNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack13 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>(), 683)) => Node(<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>,$stack1 = this.<net.java.otr4j.session.SessionID: java.lang.String protocolName>,37,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack13 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>(), 683)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack13 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>(),683,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack13 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>(), 683)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack13),683,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack13), 683)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('.'),683,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('.'), 683)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.String toString()>(),680,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.String toString()>(), 680)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,virtualinvoke $stack7.<java.util.logging.Logger: void finest(java.lang.String)>($stack17),680,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, virtualinvoke $stack7.<java.util.logging.Logger: void finest(java.lang.String)>($stack17), 680)) SINK=>BASE: Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack10 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getUserID()>(),682,SourceNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack10 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getUserID()>(), 682)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack12 = virtualinvoke $stack11.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack10),682,SourceNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack12 = virtualinvoke $stack11.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack10), 682)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack14 = virtualinvoke $stack12.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' through '),683,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack14 = virtualinvoke $stack12.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' through '), 683)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack13),683,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack15 = virtualinvoke $stack14.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack13), 683)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('.'),683,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('.'), 683)) => Node(<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>,$stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.String toString()>(),680,SinkNode, path: (<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>, $stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.String toString()>(), 680))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack10 = virtualinvoke sessionID.<net.java.otr4j.session.SessionID: java.lang.String getUserID()>()",
+				"location": {
+					"file": "",
+					"class": "net.java.otr4j.session.AuthContextImpl",
+					"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+					"line": 682
+				},
+				"stackTrace": [{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 682
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 682
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 683
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 683
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 683
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 680
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack1 = this.<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session session>",
+				"location": {
+					"file": "",
+					"class": "net.java.otr4j.session.AuthContextImpl",
+					"method": "<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>",
+					"line": 804
+				},
+				"stackTrace": [{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: net.java.otr4j.session.Session getSession()>",
+	"line": 804
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 678
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 679
+},{
+	"class": "net.java.otr4j.session.SessionID",
+	"method": "<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>",
+	"line": -1
+},{
+	"class": "net.java.otr4j.session.SessionID",
+	"method": "<net.java.otr4j.session.SessionID: java.lang.String getProtocolName()>",
+	"line": 37
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 683
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 683
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 683
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 680
+},{
+	"class": "net.java.otr4j.session.AuthContextImpl",
+	"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+	"line": 680
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke $stack7.<java.util.logging.Logger: void finest(java.lang.String)>($stack17)",
+				"location": {
+					"file": "",
+					"class": "net.java.otr4j.session.AuthContextImpl",
+					"method": "<net.java.otr4j.session.AuthContextImpl: void handleDHCommitMessage(net.java.otr4j.io.messages.DHCommitMessage)>",
+					"line": 680
+				}
+			}
+		]
+	}
+}
+
+]

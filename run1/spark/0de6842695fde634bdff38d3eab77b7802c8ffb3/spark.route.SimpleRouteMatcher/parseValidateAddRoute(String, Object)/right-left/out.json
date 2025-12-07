@@ -1,0 +1,263 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.String: java.lang.String substring(int,int)> - <spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String path>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack14 = virtualinvoke route.<java.lang.String: java.lang.String substring(int,int)>($stack13, $stack12)",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher",
+  "method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+  "line": "216"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "216"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String trim()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "215"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack4 = this",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String trim()>",
+  "line": "3781"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "215"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "url = virtualinvoke $stack14.<java.lang.String: java.lang.String trim()>()",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher",
+  "method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+  "line": "216"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "216"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "url := @parameter1: java.lang.String",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher",
+  "method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "230"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "x1 := @parameter1: java.lang.String",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher$RouteEntry",
+  "method": "<spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String access$202(spark.route.SimpleRouteMatcher$RouteEntry,java.lang.String)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "230"},{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "240"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "x0.<spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String path> = x1",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher$RouteEntry",
+  "method": "<spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String access$202(spark.route.SimpleRouteMatcher$RouteEntry,java.lang.String)>",
+  "line": "39"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "230"},{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "240"},{
+"class": "spark.route.SimpleRouteMatcher$RouteEntry",
+"method": "<spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String access$202(spark.route.SimpleRouteMatcher$RouteEntry,java.lang.String)>",
+"line": "39"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.String: java.lang.String substring(int,int)> - <spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String access$202(spark.route.SimpleRouteMatcher$RouteEntry,java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack14 = virtualinvoke route.<java.lang.String: java.lang.String substring(int,int)>($stack13, $stack12)",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher",
+  "method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+  "line": "216"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "216"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: java.lang.String",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String trim()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "215"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$stack4 = this",
+"location": {
+  "file": "",
+  "class": "java.lang.String",
+  "method": "<java.lang.String: java.lang.String trim()>",
+  "line": "3781"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "215"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "url = virtualinvoke $stack14.<java.lang.String: java.lang.String trim()>()",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher",
+  "method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+  "line": "216"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "216"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "url := @parameter1: java.lang.String",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher",
+  "method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "230"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "staticinvoke <spark.route.SimpleRouteMatcher$RouteEntry: java.lang.String access$202(spark.route.SimpleRouteMatcher$RouteEntry,java.lang.String)>($stack6, url)",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher",
+  "method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+  "line": "240"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "230"},{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "240"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.String: java.lang.String substring(int,int)> - <spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack14 = virtualinvoke route.<java.lang.String: java.lang.String substring(int,int)>($stack13, $stack12)",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher",
+  "method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+  "line": "216"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "216"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "url = virtualinvoke $stack14.<java.lang.String: java.lang.String trim()>()",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher",
+  "method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+  "line": "216"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "216"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<spark.route.SimpleRouteMatcher: void addRoute(spark.route.HttpMethod,java.lang.String,java.lang.String,java.lang.Object)>(method, url, acceptType, target)",
+"location": {
+  "file": "",
+  "class": "spark.route.SimpleRouteMatcher",
+  "method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+  "line": "230"
+},
+"stackTrace": [{
+"class": "spark.route.SimpleRouteMatcher",
+"method": "<spark.route.SimpleRouteMatcher: void parseValidateAddRoute(java.lang.String,java.lang.String,java.lang.Object)>",
+"line": "230"}]
+}]
+}
+}
+
+]

@@ -1,0 +1,510 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)> - <java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+  "line": "154"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+"line": "154"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "$u0 = new java.lang.StringBuilder",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+  "line": "130"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+"line": "130"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "$stack32 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack30)",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+  "line": "142"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+"line": "142"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "virtualinvoke $stack32.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack31)",
+"location": {
+  "file": "",
+  "class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+  "method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+  "line": "142"
+},
+"stackTrace": [{
+"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+"line": "142"}]
+}]
+}
+}
+
+,
+
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>,154,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16), 154)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$u0 = new java.lang.StringBuilder,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,sb = $u0,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, sb = $u0, 130)) SINK=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,algorithm_1#4 = (net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile) $stack29,140,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, algorithm_1#4 = (net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile) $stack29, 140)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack35 = interfaceinvoke $stack34.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm_1#4),143,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack35 = interfaceinvoke $stack34.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm_1#4), 143)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,fileHashcodes = (java.util.Map) $stack35,143,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, fileHashcodes = (java.util.Map) $stack35, 143)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack43 = interfaceinvoke fileHashcodes.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm_2),149,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack43 = interfaceinvoke fileHashcodes.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm_2), 149)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack44 = (java.lang.String) $stack43,149,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack44 = (java.lang.String) $stack43, 149)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$u0 = new java.lang.StringBuilder,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(),130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "algorithm_1#4 = (net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile) $stack29",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 140
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 140
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 143
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 143
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 149
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 149
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 154
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 154
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "sb = $u0",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 130
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>,154,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16), 154)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$u0 = new java.lang.StringBuilder,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(','),146,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(','), 146)) SINK=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack30 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>,142,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack32 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack30), 142)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$u0 = new java.lang.StringBuilder,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(','),146,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(','), 146))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack30 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 142
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 146
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 154
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 154
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 146
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(',')",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 146
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>,154,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16), 154)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$u0 = new java.lang.StringBuilder,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack44),149,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack44), 149)) SINK=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,algorithm_1#4 = (net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile) $stack29,140,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, algorithm_1#4 = (net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile) $stack29, 140)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack35 = interfaceinvoke $stack34.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm_1#4),143,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack35 = interfaceinvoke $stack34.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm_1#4), 143)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,fileHashcodes = (java.util.Map) $stack35,143,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, fileHashcodes = (java.util.Map) $stack35, 143)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack43 = interfaceinvoke fileHashcodes.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm_2),149,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack43 = interfaceinvoke fileHashcodes.<java.util.Map: java.lang.Object get(java.lang.Object)>(algorithm_2), 149)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack44 = (java.lang.String) $stack43,149,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack44 = (java.lang.String) $stack43, 149))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "algorithm_1#4 = (net.nicoulaj.maven.plugins.checksum.mojo.ChecksumFile) $stack29",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 140
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 140
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 143
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 143
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 149
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 149
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 154
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 154
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 149
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack44)",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 149
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>,154,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16), 154)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$u0 = new java.lang.StringBuilder,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack22 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.String toString()>(),162,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack22 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.String toString()>(), 162)) SINK=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack30 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>,142,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack32 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack30), 142)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$u0 = new java.lang.StringBuilder,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack22 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.String toString()>(),162,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack22 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.String toString()>(), 162))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack30 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 142
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 162
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 154
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 154
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 162
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack22 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.String toString()>()",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 162
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>,154,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16), 154)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$u0 = new java.lang.StringBuilder,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack9 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('#'),133,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack9 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('#'), 133)) SINK=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack30 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>,142,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack32 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack30), 142)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$u0 = new java.lang.StringBuilder,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack9 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('#'),133,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack9 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('#'), 133)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('File'),133,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('File'), 133))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack30 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 142
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 133
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 133
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 154
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 154
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 133
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack9 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('#')",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 133
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>,154,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack16), 154)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$u0 = new java.lang.StringBuilder,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack47 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(','),136,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack47 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(','), 136)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,virtualinvoke $stack47.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(algorithm_1),136,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, virtualinvoke $stack47.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(algorithm_1), 136)) SINK=>BASE: Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack30 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>,142,SourceNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack32 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack30), 142)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$u0 = new java.lang.StringBuilder,130,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, specialinvoke $u0.<java.lang.StringBuilder: void <init>()>(), 130)) => Node(<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>,$stack47 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(','),136,SinkNode, path: (<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>, $stack47 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(','), 136))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack30 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 142
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 142
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 136
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack16 = <net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: java.lang.String LINE_SEPARATOR>",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 154
+				},
+				"stackTrace": [{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 154
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 130
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 136
+},{
+	"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+	"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+	"line": 136
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke $stack47.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(algorithm_1)",
+				"location": {
+					"file": "",
+					"class": "net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget",
+					"method": "<net.nicoulaj.maven.plugins.checksum.execution.target.CsvSummaryFileTarget: void close(java.lang.String)>",
+					"line": 136
+				}
+			}
+		]
+	}
+}
+
+]

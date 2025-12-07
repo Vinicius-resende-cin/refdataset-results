@@ -1,0 +1,971 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>,76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>, 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,this := @this: com.nuodb.migrator.jdbc.metadata.Identifier,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value>,43,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(),76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(),66,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,$stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),111,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663) => (<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3639)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663) => (<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3639) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821)) SINK=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack37 = virtualinvoke this.<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: char getDelimiter()>(),63,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack37 = virtualinvoke this.<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: char getDelimiter()>(), 63)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>($stack8), 84)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack13 = staticinvoke <com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>(tableName, $stack12), 83) => (<com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>, $stack4 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>($stack3, delimiters), 75)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>,$stack9 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),123,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack13 = staticinvoke <com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>(tableName, $stack12), 83) => (<com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>, $stack4 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>($stack3, delimiters), 75) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>, $stack9 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 123)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>,$stack10 = virtualinvoke $stack9.<java.lang.String: java.lang.String toLowerCase()>(),123,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack13 = staticinvoke <com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>(tableName, $stack12), 83) => (<com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>, $stack4 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>($stack3, delimiters), 75) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>, $stack10 = virtualinvoke $stack9.<java.lang.String: java.lang.String toLowerCase()>(), 123)) => Node(<java.lang.String: char[] toCharArray()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack13 = staticinvoke <com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>(tableName, $stack12), 83) => (<com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>, $stack4 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>($stack3, delimiters), 75) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>, buffer = virtualinvoke $stack10.<java.lang.String: char[] toCharArray()>(), 123)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663) => (<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3639)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663) => (<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3639) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack37 = virtualinvoke this.<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: char getDelimiter()>()",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+					"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+					"line": 63
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 63
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>",
+	"line": 123
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>",
+	"line": 123
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: char[] toCharArray()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isLatin1()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isLatin1()>",
+	"line": 4821
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+					"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+					"line": 76
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": 43
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 66
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": 111
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isLatin1()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: boolean isLatin1()>",
+	"line": 4821
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = this.<java.lang.String: byte coder>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: boolean isLatin1()>",
+					"line": 4821
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>,76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>, 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,this := @this: com.nuodb.migrator.jdbc.metadata.Identifier,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value>,43,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(),76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(),66,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>,$stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),107,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 107)) => Node(<java.lang.String: java.lang.String toLowerCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,$stack4 = staticinvoke <java.lang.StringUTF16: java.lang.String toLowerCase(java.lang.String,byte[],java.util.Locale)>(this, $stack3, locale),3639,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663)) => Node(<java.lang.String: java.lang.String toLowerCase()>,$stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1),3663,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107)) SINK=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value>,43,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(),76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(),66,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>($stack8), 84)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack13 = staticinvoke <com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>(tableName, $stack12), 83) => (<com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>, $stack4 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>($stack3, delimiters), 75)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>,$stack9 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),123,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack13 = staticinvoke <com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>(tableName, $stack12), 83) => (<com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>, $stack4 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>($stack3, delimiters), 75) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>, $stack9 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 123)) => Node(<java.lang.String: java.lang.String toLowerCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,$stack5 = this.<java.lang.String: byte[] value>,3639,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663) => (<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>, $stack5 = this.<java.lang.String: byte[] value>, 3639)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,$stack4 = staticinvoke <java.lang.StringLatin1: java.lang.String toLowerCase(java.lang.String,byte[],java.util.Locale)>(this, $stack5, locale),3639,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663)) => Node(<java.lang.String: java.lang.String toLowerCase()>,$stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1),3663,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value>",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+					"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+					"line": 43
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": 43
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 66
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>",
+	"line": 123
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": 3639
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": 3639
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase()>",
+	"line": 3663
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+					"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+					"line": 76
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": 43
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 66
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>",
+	"line": 107
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": 3639
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase()>",
+	"line": 3663
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1)",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String toLowerCase()>",
+					"line": 3663
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>,76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>, 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,this := @this: com.nuodb.migrator.jdbc.metadata.Identifier,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value>,43,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(),76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(),66,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>,$stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),107,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 107)) => Node(<java.lang.String: java.lang.String toLowerCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,$stack3 = this.<java.lang.String: byte[] value>,3640,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663) => (<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>, $stack3 = this.<java.lang.String: byte[] value>, 3640)) SINK=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack23 = virtualinvoke schema.<com.nuodb.migrator.jdbc.metadata.Schema: java.util.Collection getSequences()>(),75,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack23 = virtualinvoke schema.<com.nuodb.migrator.jdbc.metadata.Schema: java.util.Collection getSequences()>(), 75)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack24 = staticinvoke <com.google.common.collect.Iterables: int indexOf(java.lang.Iterable,com.google.common.base.Predicate)>($stack23, $stack22),75,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack24 = staticinvoke <com.google.common.collect.Iterables: int indexOf(java.lang.Iterable,com.google.common.base.Predicate)>($stack23, $stack22), 75)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>($stack8), 84)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack13 = staticinvoke <com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>(tableName, $stack12), 83) => (<com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>, $stack4 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>($stack3, delimiters), 75)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>,$stack9 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),123,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack13 = staticinvoke <com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>(tableName, $stack12), 83) => (<com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>, $stack4 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>($stack3, delimiters), 75) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>, $stack9 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 123)) => Node(<java.lang.String: java.lang.String toLowerCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,$stack3 = this.<java.lang.String: byte[] value>,3640,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663) => (<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>, $stack3 = this.<java.lang.String: byte[] value>, 3640))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack23 = virtualinvoke schema.<com.nuodb.migrator.jdbc.metadata.Schema: java.util.Collection getSequences()>()",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+					"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+					"line": 75
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 75
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 75
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>",
+	"line": 123
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": 3640
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+					"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+					"line": 76
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": 43
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 66
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>",
+	"line": 107
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": 3640
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack3 = this.<java.lang.String: byte[] value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+					"line": 3640
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>,76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>, 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,this := @this: com.nuodb.migrator.jdbc.metadata.Identifier,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value>,43,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(),76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(),66,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>,$stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),107,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 107)) => Node(<java.lang.String: java.lang.String toLowerCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,$stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(),3639,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663) => (<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3639)) SINK=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.Schema: java.util.Collection getSequences()>,$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Schema: java.util.Collection sequences>,95,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack23 = virtualinvoke schema.<com.nuodb.migrator.jdbc.metadata.Schema: java.util.Collection getSequences()>(), 75)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack23 = virtualinvoke schema.<com.nuodb.migrator.jdbc.metadata.Schema: java.util.Collection getSequences()>(),75,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack23 = virtualinvoke schema.<com.nuodb.migrator.jdbc.metadata.Schema: java.util.Collection getSequences()>(), 75)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack24 = staticinvoke <com.google.common.collect.Iterables: int indexOf(java.lang.Iterable,com.google.common.base.Predicate)>($stack23, $stack22),75,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack24 = staticinvoke <com.google.common.collect.Iterables: int indexOf(java.lang.Iterable,com.google.common.base.Predicate)>($stack23, $stack22), 75)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>($stack8), 84)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack13 = staticinvoke <com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>(tableName, $stack12), 83) => (<com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>, $stack4 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>($stack3, delimiters), 75)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>,$stack9 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),123,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack13 = staticinvoke <com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>(tableName, $stack12), 83) => (<com.nuodb.migrator.utils.StringUtils: boolean isCapitalizedCase(java.lang.CharSequence,char[])>, $stack4 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>($stack3, delimiters), 75) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>, $stack9 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 123)) => Node(<java.lang.String: java.lang.String toLowerCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,$stack5 = this.<java.lang.String: byte[] value>,3639,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663) => (<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>, $stack5 = this.<java.lang.String: byte[] value>, 3639)) => Node(<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>,$stack4 = staticinvoke <java.lang.StringLatin1: java.lang.String toLowerCase(java.lang.String,byte[],java.util.Locale)>(this, $stack5, locale),3639,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>($stack8), 82) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toLowerCase()>(), 107) => (<java.lang.String: java.lang.String toLowerCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>($stack1), 3663))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Schema: java.util.Collection sequences>",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.Schema",
+					"method": "<com.nuodb.migrator.jdbc.metadata.Schema: java.util.Collection getSequences()>",
+					"line": 95
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.Schema",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Schema: java.util.Collection getSequences()>",
+	"line": 95
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 75
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 75
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String capitalizedCase(java.lang.CharSequence,char[])>",
+	"line": 123
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": 3639
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": 3639
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+					"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+					"line": 76
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": 43
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 66
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String lowerCase(java.lang.CharSequence)>",
+	"line": 107
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+	"line": 3639
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>()",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String toLowerCase(java.util.Locale)>",
+					"line": 3639
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>,76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>, 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,this := @this: com.nuodb.migrator.jdbc.metadata.Identifier,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value>,43,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(),76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(),66,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,$stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),111,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,$stack3 = this.<java.lang.String: byte[] value>,3720,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743) => (<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>, $stack3 = this.<java.lang.String: byte[] value>, 3720)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,$stack4 = staticinvoke <java.lang.StringUTF16: java.lang.String toUpperCase(java.lang.String,byte[],java.util.Locale)>(this, $stack3, locale),3719,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743)) => Node(<java.lang.String: java.lang.String toUpperCase()>,$stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1),3743,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111)) SINK=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack37 = virtualinvoke this.<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: char getDelimiter()>(),63,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack37 = virtualinvoke this.<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: char getDelimiter()>(), 63)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,$stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),111,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase()>,$stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1),3743,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack37 = virtualinvoke this.<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: char getDelimiter()>()",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+					"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+					"line": 63
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 63
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": 111
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase()>",
+	"line": 3743
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+					"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+					"line": 76
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": 43
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 66
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": 111
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": 3720
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": 3719
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase()>",
+	"line": 3743
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1)",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String toUpperCase()>",
+					"line": 3743
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>,76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>, 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,this := @this: com.nuodb.migrator.jdbc.metadata.Identifier,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value>,43,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(),76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(),66,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,$stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),111,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,$stack3 = this.<java.lang.String: byte[] value>,3720,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743) => (<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>, $stack3 = this.<java.lang.String: byte[] value>, 3720)) SINK=>BASE: Node(<com.nuodb.migrator.utils.Predicates: com.google.common.base.Predicate equalTo(java.lang.Object)>,$stack1 = staticinvoke <com.google.common.base.Predicates: com.google.common.base.Predicate equalTo(java.lang.Object)>(target),113,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack22 = staticinvoke <com.nuodb.migrator.utils.Predicates: com.google.common.base.Predicate equalTo(java.lang.Object)>(sequence), 75)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack22 = staticinvoke <com.nuodb.migrator.utils.Predicates: com.google.common.base.Predicate equalTo(java.lang.Object)>(sequence),75,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack22 = staticinvoke <com.nuodb.migrator.utils.Predicates: com.google.common.base.Predicate equalTo(java.lang.Object)>(sequence), 75)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack24 = staticinvoke <com.google.common.collect.Iterables: int indexOf(java.lang.Iterable,com.google.common.base.Predicate)>($stack23, $stack22),75,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, $stack24 = staticinvoke <com.google.common.collect.Iterables: int indexOf(java.lang.Iterable,com.google.common.base.Predicate)>($stack23, $stack22), 75)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,$stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),111,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,$stack3 = this.<java.lang.String: byte[] value>,3720,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743) => (<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>, $stack3 = this.<java.lang.String: byte[] value>, 3720))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = staticinvoke <com.google.common.base.Predicates: com.google.common.base.Predicate equalTo(java.lang.Object)>(target)",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.utils.Predicates",
+					"method": "<com.nuodb.migrator.utils.Predicates: com.google.common.base.Predicate equalTo(java.lang.Object)>",
+					"line": 113
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.utils.Predicates",
+	"method": "<com.nuodb.migrator.utils.Predicates: com.google.common.base.Predicate equalTo(java.lang.Object)>",
+	"line": 113
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 75
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 75
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": 111
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": 3720
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+					"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+					"line": 76
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": 43
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 66
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": 111
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": 3720
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack3 = this.<java.lang.String: byte[] value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+					"line": 3720
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>,76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>, 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,this := @this: com.nuodb.migrator.jdbc.metadata.Identifier,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value>,43,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(),76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(),66,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>($stack20),74,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>($stack20), 74)) SINK=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>($stack20),74,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>($stack20), 74))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack8 = new java.lang.StringBuilder",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+					"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+					"line": 56
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 74
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+					"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+					"line": 76
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": 43
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 66
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 74
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>($stack20)",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+					"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+					"line": 74
+				}
+			}
+		]
+	}
+},
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>,76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>, 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,this := @this: com.nuodb.migrator.jdbc.metadata.Identifier,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>,$stack1 = this.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value>,43,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66) => (<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>, $stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(), 76)) => Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack3 = virtualinvoke $stack2.<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>(),76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(),66,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,$stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),111,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,$stack4 = staticinvoke <java.lang.StringLatin1: java.lang.String toUpperCase(java.lang.String,byte[],java.util.Locale)>(this, $stack5, locale),3719,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743)) SINK=>BASE: Node(<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>,$stack3 = null,76,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(),66,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = virtualinvoke sequence.<com.nuodb.migrator.jdbc.metadata.Sequence: java.lang.String getName()>(), 66)) => Node(<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>,$stack8 = new java.lang.StringBuilder,56,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, specialinvoke $stack8.<java.lang.StringBuilder: void <init>()>(), 56)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,source := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86)) => Node(<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>,$stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(),111,SourceNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack1 = interfaceinvoke source.<java.lang.CharSequence: java.lang.String toString()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743)) => Node(<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>,$stack5 = this.<java.lang.String: byte[] value>,3719,SinkNode, path: (<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>, column#3 = staticinvoke <com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>($stack8), 86) => (<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>, $stack2 = virtualinvoke $stack1.<java.lang.String: java.lang.String toUpperCase()>(), 111) => (<java.lang.String: java.lang.String toUpperCase()>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>($stack1), 3743) => (<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>, $stack5 = this.<java.lang.String: byte[] value>, 3719))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack3 = null",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+					"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+					"line": 76
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 66
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": 111
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": 3719
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack2 = this.<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: com.nuodb.migrator.jdbc.metadata.Identifier identifier>",
+				"location": {
+					"file": "",
+					"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+					"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+					"line": 76
+				},
+				"stackTrace": [{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.Identifier",
+	"method": "<com.nuodb.migrator.jdbc.metadata.Identifier: java.lang.String value()>",
+	"line": 43
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.IdentifiableBase",
+	"method": "<com.nuodb.migrator.jdbc.metadata.IdentifiableBase: java.lang.String getName()>",
+	"line": 76
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 66
+},{
+	"class": "com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy",
+	"method": "<com.nuodb.migrator.jdbc.metadata.generator.SequenceQualifyNamingStrategy: java.lang.String getNonPrefixedName(com.nuodb.migrator.jdbc.metadata.Sequence,com.nuodb.migrator.jdbc.metadata.generator.ScriptGeneratorManager)>",
+	"line": 56
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": -1
+},{
+	"class": "com.nuodb.migrator.utils.StringUtils",
+	"method": "<com.nuodb.migrator.utils.StringUtils: java.lang.String upperCase(java.lang.CharSequence)>",
+	"line": 111
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase()>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": -1
+},{
+	"class": "java.lang.String",
+	"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+	"line": 3719
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack4 = staticinvoke <java.lang.StringLatin1: java.lang.String toUpperCase(java.lang.String,byte[],java.util.Locale)>(this, $stack5, locale)",
+				"location": {
+					"file": "",
+					"class": "java.lang.String",
+					"method": "<java.lang.String: java.lang.String toUpperCase(java.util.Locale)>",
+					"line": 3719
+				}
+			}
+		]
+	}
+}
+
+]

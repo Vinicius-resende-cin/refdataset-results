@@ -1,0 +1,76 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<com.google.gson.graph.GraphAdapterBuilder$Factory: java.lang.ThreadLocal graphThreadLocal> - this.<com.google.gson.graph.GraphAdapterBuilder$Factory: java.lang.ThreadLocal graphThreadLocal>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<com.google.gson.graph.GraphAdapterBuilder$Factory: java.lang.ThreadLocal graphThreadLocal> = $stack2",
+				"location": {
+					"file": "",
+					"class": "com.google.gson.graph.GraphAdapterBuilder$Factory",
+					"method": "<init>",
+					"line": 66
+				},
+				"stackTrace": [{
+	"class": "com.shazam.shazamcrest.matcher.DiagnosingCustomisableMatcher",
+	"method": "matches",
+	"line": 66
+},{
+	"class": "com.shazam.shazamcrest.matcher.GsonProvider",
+	"method": "gson",
+	"line": 60
+},{
+	"class": "com.shazam.shazamcrest.matcher.GsonProvider",
+	"method": "registerCircularReferenceTypes",
+	"line": 140
+},{
+	"class": "com.google.gson.graph.GraphAdapterBuilder",
+	"method": "registerOn",
+	"line": 57
+},{
+	"class": "com.google.gson.graph.GraphAdapterBuilder$Factory",
+	"method": "<init>",
+	"line": 66
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<com.google.gson.graph.GraphAdapterBuilder$Factory: java.lang.ThreadLocal graphThreadLocal> = $stack2",
+				"location": {
+					"file": "",
+					"class": "com.google.gson.graph.GraphAdapterBuilder$Factory",
+					"method": "<init>",
+					"line": 66
+				},
+				"stackTrace": [{
+	"class": "com.shazam.shazamcrest.matcher.DiagnosingCustomisableMatcher",
+	"method": "matches",
+	"line": 66
+},{
+	"class": "com.shazam.shazamcrest.matcher.GsonProvider",
+	"method": "gson",
+	"line": 60
+},{
+	"class": "com.shazam.shazamcrest.matcher.GsonProvider",
+	"method": "registerCircularReferenceTypes",
+	"line": 140
+},{
+	"class": "com.google.gson.graph.GraphAdapterBuilder",
+	"method": "registerOn",
+	"line": 57
+},{
+	"class": "com.google.gson.graph.GraphAdapterBuilder$Factory",
+	"method": "<init>",
+	"line": 66
+}]
+			}
+		]
+	}
+}
+
+]

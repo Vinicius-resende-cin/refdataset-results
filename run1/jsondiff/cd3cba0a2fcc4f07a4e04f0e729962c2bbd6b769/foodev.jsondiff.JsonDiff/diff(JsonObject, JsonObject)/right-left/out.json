@@ -1,0 +1,198 @@
+[
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "hasJackson#3_2 - hasJackson#3_2",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "hasJackson#3_2 = 0",
+				"location": {
+					"file": "",
+					"class": "foodev.jsondiff.jsonwrap.JsonWrapperFactory",
+					"method": "<clinit>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "diff",
+	"line": 161
+},{
+	"class": "foodev.jsondiff.jsonwrap.JsonWrapperFactory",
+	"method": "createJsonObject",
+	"line": 18
+},{
+	"class": "foodev.jsondiff.jsonwrap.JsonWrapperFactory",
+	"method": "<clinit>",
+	"line": -1
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "hasJackson#3_2 = 1",
+				"location": {
+					"file": "",
+					"class": "foodev.jsondiff.jsonwrap.JsonWrapperFactory",
+					"method": "<clinit>",
+					"line": -1
+				},
+				"stackTrace": [{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "diff",
+	"line": 163
+},{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "buildPatch",
+	"line": 191
+},{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "addInstruction",
+	"line": 281
+},{
+	"class": "foodev.jsondiff.jsonwrap.JsonWrapperFactory",
+	"method": "createJsonObject",
+	"line": 18
+},{
+	"class": "foodev.jsondiff.jsonwrap.JsonWrapperFactory",
+	"method": "<clinit>",
+	"line": -1
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "newParent#8 - newParent#8",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "newParent#8 = $stack12",
+				"location": {
+					"file": "",
+					"class": "foodev.jsondiff.JsonDiff",
+					"method": "findLeaves",
+					"line": 363
+				},
+				"stackTrace": [{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "diff",
+	"line": 101
+},{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "diff",
+	"line": 128
+},{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "findLeaves",
+	"line": 363
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "newParent#8 = $stack12",
+				"location": {
+					"file": "",
+					"class": "foodev.jsondiff.JsonDiff",
+					"method": "findLeaves",
+					"line": 363
+				},
+				"stackTrace": [{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "diff",
+	"line": 101
+},{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "diff",
+	"line": 128
+},{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "findLeaves",
+	"line": 363
+}]
+			}
+		]
+	}
+},
+{
+	"type": "OAINTER",
+	"label": "OA conflict",
+	"body": {
+		"description": "this.<foodev.jsondiff.jsonwrap.gson.GsonJsonObject: com.google.gson.JsonObject wrapped> - this.<foodev.jsondiff.jsonwrap.gson.GsonJsonObject: com.google.gson.JsonObject wrapped>",
+		"interference": [
+			{
+				"type": "declaration",
+				"branch": "L",
+				"text": "this.<foodev.jsondiff.jsonwrap.gson.GsonJsonObject: com.google.gson.JsonObject wrapped> = wrapped",
+				"location": {
+					"file": "",
+					"class": "foodev.jsondiff.jsonwrap.gson.GsonJsonObject",
+					"method": "<init>",
+					"line": 22
+				},
+				"stackTrace": [{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "diff",
+	"line": 128
+},{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "findLeaves",
+	"line": 348
+},{
+	"class": "foodev.jsondiff.jsonwrap.gson.GsonJsonObject",
+	"method": "entrySet",
+	"line": 53
+},{
+	"class": "foodev.jsondiff.jsonwrap.gson.GsonWrapper",
+	"method": "wrap",
+	"line": 26
+},{
+	"class": "foodev.jsondiff.jsonwrap.gson.GsonJsonObject",
+	"method": "<init>",
+	"line": 22
+}]
+			},
+			{
+				"type": "override",
+				"branch": "R",
+				"text": "this.<foodev.jsondiff.jsonwrap.gson.GsonJsonObject: com.google.gson.JsonObject wrapped> = wrapped",
+				"location": {
+					"file": "",
+					"class": "foodev.jsondiff.jsonwrap.gson.GsonJsonObject",
+					"method": "<init>",
+					"line": 22
+				},
+				"stackTrace": [{
+	"class": "foodev.jsondiff.JsonDiff",
+	"method": "diff",
+	"line": 161
+},{
+	"class": "foodev.jsondiff.jsonwrap.JsonWrapperFactory",
+	"method": "createJsonObject",
+	"line": 18
+},{
+	"class": "foodev.jsondiff.jsonwrap.gson.GsonWrapper",
+	"method": "createJsonObject",
+	"line": 59
+},{
+	"class": "foodev.jsondiff.jsonwrap.gson.GsonWrapper",
+	"method": "wrap",
+	"line": 26
+},{
+	"class": "foodev.jsondiff.jsonwrap.gson.GsonJsonObject",
+	"method": "<init>",
+	"line": 22
+}]
+			}
+		]
+	}
+}
+
+]

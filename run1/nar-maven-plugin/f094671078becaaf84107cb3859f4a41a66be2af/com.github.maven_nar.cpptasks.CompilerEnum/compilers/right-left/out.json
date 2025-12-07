@@ -1,0 +1,56 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<com.github.maven_nar.cpptasks.ProcessorEnumValue: void <init>(java.lang.String,com.github.maven_nar.cpptasks.compiler.Processor)> - <java.lang.Object: void <init>()>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack65 = new com.github.maven_nar.cpptasks.ProcessorEnumValue",
+"location": {
+  "file": "",
+  "class": "com.github.maven_nar.cpptasks.CompilerEnum",
+  "method": "<com.github.maven_nar.cpptasks.CompilerEnum: void <clinit>()>",
+  "line": "255"
+},
+"stackTrace": [{
+"class": "com.github.maven_nar.cpptasks.CompilerEnum",
+"method": "<com.github.maven_nar.cpptasks.CompilerEnum: void <clinit>()>",
+"line": "256"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: com.github.maven_nar.cpptasks.ProcessorEnumValue",
+"location": {
+  "file": "",
+  "class": "com.github.maven_nar.cpptasks.ProcessorEnumValue",
+  "method": "<com.github.maven_nar.cpptasks.ProcessorEnumValue: void <init>(java.lang.String,com.github.maven_nar.cpptasks.compiler.Processor)>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "com.github.maven_nar.cpptasks.CompilerEnum",
+"method": "<com.github.maven_nar.cpptasks.CompilerEnum: void <clinit>()>",
+"line": "219"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+"location": {
+  "file": "",
+  "class": "com.github.maven_nar.cpptasks.ProcessorEnumValue",
+  "method": "<com.github.maven_nar.cpptasks.ProcessorEnumValue: void <init>(java.lang.String,com.github.maven_nar.cpptasks.compiler.Processor)>",
+  "line": "44"
+},
+"stackTrace": [{
+"class": "com.github.maven_nar.cpptasks.CompilerEnum",
+"method": "<com.github.maven_nar.cpptasks.CompilerEnum: void <clinit>()>",
+"line": "219"},{
+"class": "com.github.maven_nar.cpptasks.ProcessorEnumValue",
+"method": "<com.github.maven_nar.cpptasks.ProcessorEnumValue: void <init>(java.lang.String,com.github.maven_nar.cpptasks.compiler.Processor)>",
+"line": "44"}]
+}]
+}
+}
+
+]

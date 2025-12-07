@@ -1,0 +1,651 @@
+[
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.movsim.input.InputData: org.movsim.input.model.VehiclesInput getVehiclesInput()> - <org.slf4j.Logger: void info(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.input.InputData: org.movsim.input.model.VehiclesInput vehiclesInput>",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.InputData",
+  "method": "<org.movsim.input.InputData: org.movsim.input.model.VehiclesInput getVehiclesInput()>",
+  "line": "66"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "218"},{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: org.movsim.input.model.VehiclesInput getVehiclesInput()>",
+"line": "149"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<org.movsim.input.InputData: org.movsim.input.model.VehiclesInput getVehiclesInput()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: org.movsim.input.model.VehiclesInput getVehiclesInput()>",
+  "line": "149"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "218"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "vehiclesInput#3 = virtualinvoke $stack11.<org.movsim.simulator.Simulator: org.movsim.input.model.VehiclesInput getVehiclesInput()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "218"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "218"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.movsim.input.model.VehiclesInput",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.model.VehiclesInput",
+  "method": "<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.input.model.VehiclesInput: java.util.Map vehicleInputMap>",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.model.VehiclesInput",
+  "method": "<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = virtualinvoke vehiclesInput#3.<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack13 = interfaceinvoke $stack12.<java.util.Map: java.util.Set keySet()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "segment#4 = interfaceinvoke $stack13.<java.util.Set: java.util.Iterator iterator()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack15 = interfaceinvoke segment#4.<java.util.Iterator: java.lang.Object next()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "vehicleTypeLabel = (java.lang.String) $stack15",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack23.<org.slf4j.Logger: void info(java.lang.String,java.lang.Object)>('set color for vehicle label={}', vehicleTypeLabel)",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "233"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "233"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.movsim.simulator.Simulator: org.movsim.input.InputData inputData> - <org.slf4j.Logger: void info(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.simulator.Simulator: org.movsim.input.InputData inputData>",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: org.movsim.input.model.VehiclesInput getVehiclesInput()>",
+  "line": "149"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "218"},{
+"class": "org.movsim.simulator.Simulator",
+"method": "<org.movsim.simulator.Simulator: org.movsim.input.model.VehiclesInput getVehiclesInput()>",
+"line": "149"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack2 = virtualinvoke $stack1.<org.movsim.input.InputData: org.movsim.input.model.VehiclesInput getVehiclesInput()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.simulator.Simulator",
+  "method": "<org.movsim.simulator.Simulator: org.movsim.input.model.VehiclesInput getVehiclesInput()>",
+  "line": "149"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "218"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "vehiclesInput#3 = virtualinvoke $stack11.<org.movsim.simulator.Simulator: org.movsim.input.model.VehiclesInput getVehiclesInput()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "218"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "218"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.movsim.input.model.VehiclesInput",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.model.VehiclesInput",
+  "method": "<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.input.model.VehiclesInput: java.util.Map vehicleInputMap>",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.model.VehiclesInput",
+  "method": "<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = virtualinvoke vehiclesInput#3.<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack13 = interfaceinvoke $stack12.<java.util.Map: java.util.Set keySet()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "segment#4 = interfaceinvoke $stack13.<java.util.Set: java.util.Iterator iterator()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack15 = interfaceinvoke segment#4.<java.util.Iterator: java.lang.Object next()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "vehicleTypeLabel = (java.lang.String) $stack15",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack23.<org.slf4j.Logger: void info(java.lang.String,java.lang.Object)>('set color for vehicle label={}', vehicleTypeLabel)",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "233"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "233"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<java.util.Map: java.util.Set keySet()> - <org.slf4j.Logger: void info(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack13 = interfaceinvoke $stack12.<java.util.Map: java.util.Set keySet()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "segment#4 = interfaceinvoke $stack13.<java.util.Set: java.util.Iterator iterator()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack15 = interfaceinvoke segment#4.<java.util.Iterator: java.lang.Object next()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "vehicleTypeLabel = (java.lang.String) $stack15",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack23.<org.slf4j.Logger: void info(java.lang.String,java.lang.Object)>('set color for vehicle label={}', vehicleTypeLabel)",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "233"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "233"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()> - <org.slf4j.Logger: void info(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.input.model.VehiclesInput: java.util.Map vehicleInputMap>",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.model.VehiclesInput",
+  "method": "<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = virtualinvoke vehiclesInput#3.<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack13 = interfaceinvoke $stack12.<java.util.Map: java.util.Set keySet()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "segment#4 = interfaceinvoke $stack13.<java.util.Set: java.util.Iterator iterator()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack15 = interfaceinvoke segment#4.<java.util.Iterator: java.lang.Object next()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "vehicleTypeLabel = (java.lang.String) $stack15",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack23.<org.slf4j.Logger: void info(java.lang.String,java.lang.Object)>('set color for vehicle label={}', vehicleTypeLabel)",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "233"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "233"}]
+}]
+}
+},
+{
+"type": "CONFLICT",
+"label": "SVFA conflict",
+"body": {
+  "description": "<org.movsim.simulator.Simulator: org.movsim.input.model.VehiclesInput getVehiclesInput()> - <org.slf4j.Logger: void info(java.lang.String,java.lang.Object)>",
+  "interference": [{
+"type": "SourceNode",
+"branch":"",
+"text": "vehiclesInput#3 = virtualinvoke $stack11.<org.movsim.simulator.Simulator: org.movsim.input.model.VehiclesInput getVehiclesInput()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "218"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "218"}]
+}, {
+"type": "SimpleNode",
+"branch":"",
+"text": "this := @this: org.movsim.input.model.VehiclesInput",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.model.VehiclesInput",
+  "method": "<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()>",
+  "line": "-1"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack1 = this.<org.movsim.input.model.VehiclesInput: java.util.Map vehicleInputMap>",
+"location": {
+  "file": "",
+  "class": "org.movsim.input.model.VehiclesInput",
+  "method": "<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()>",
+  "line": "67"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack12 = virtualinvoke vehiclesInput#3.<org.movsim.input.model.VehiclesInput: java.util.Map getVehicleInputMap()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack13 = interfaceinvoke $stack12.<java.util.Map: java.util.Set keySet()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "segment#4 = interfaceinvoke $stack13.<java.util.Set: java.util.Iterator iterator()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "$stack15 = interfaceinvoke segment#4.<java.util.Iterator: java.lang.Object next()>()",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SourceNode",
+"branch":"",
+"text": "vehicleTypeLabel = (java.lang.String) $stack15",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "222"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "222"}]
+}, {
+"type": "SinkNode",
+"branch":"",
+"text": "interfaceinvoke $stack23.<org.slf4j.Logger: void info(java.lang.String,java.lang.Object)>('set color for vehicle label={}', vehicleTypeLabel)",
+"location": {
+  "file": "",
+  "class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+  "method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+  "line": "233"
+},
+"stackTrace": [{
+"class": "org.movsim.viewer.graphics.TrafficCanvasScenarios",
+"method": "<org.movsim.viewer.graphics.TrafficCanvasScenarios: void initGraphicSettings()>",
+"line": "233"}]
+}]
+}
+}
+
+]

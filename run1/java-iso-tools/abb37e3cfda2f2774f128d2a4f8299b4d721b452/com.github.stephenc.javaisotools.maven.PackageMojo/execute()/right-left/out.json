@@ -1,0 +1,115 @@
+[
+{
+	"type": "CONFLUENCE",
+	"label": "CF conflict",
+	"body": {
+		"description": "SOURCE=>BASE: Node(<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>,$stack72 = this.<com.github.stephenc.javaisotools.maven.PackageMojo: java.lang.Integer maxJolietFilenameLength>,341,SourceNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack72 = this.<com.github.stephenc.javaisotools.maven.PackageMojo: java.lang.Integer maxJolietFilenameLength>, 341)) => Node(<java.lang.Integer: int intValue()>,this := @this: java.lang.Integer,-1,SimpleNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack37 = virtualinvoke $stack36.<java.lang.Integer: int intValue()>(), 315)) => Node(<java.lang.Integer: int intValue()>,$stack1 = this.<java.lang.Integer: int value>,1156,SinkNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack37 = virtualinvoke $stack36.<java.lang.Integer: int intValue()>(), 315)) SINK=>BASE: Node(<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>,$stack1 = this.<com.github.stephenc.javaisotools.maven.FilePermission: java.lang.String permission>,46,SourceNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack1 = this.<com.github.stephenc.javaisotools.maven.FilePermission: java.lang.String permission>, 46)) => Node(<java.lang.Integer: java.lang.Integer decode(java.lang.String)>,nm := @parameter0: java.lang.String,-1,SimpleNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1), 46)) => Node(<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>,s := @parameter0: java.lang.CharSequence,-1,SimpleNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1), 46) => (<java.lang.Integer: java.lang.Integer decode(java.lang.String)>, result = staticinvoke <java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>(nm, index, $stack13, radix), 1452)) => Node(<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>,$stack16 = interfaceinvoke s.<java.lang.CharSequence: char charAt(int)>(i),741,SinkNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1), 46) => (<java.lang.Integer: java.lang.Integer decode(java.lang.String)>, result = staticinvoke <java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>(nm, index, $stack13, radix), 1452) => (<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>, $stack16 = interfaceinvoke s.<java.lang.CharSequence: char charAt(int)>(i), 741)) => Node(<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>,digit = staticinvoke <java.lang.Character: int digit(char,int)>($stack16, radix),741,SinkNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1), 46) => (<java.lang.Integer: java.lang.Integer decode(java.lang.String)>, result = staticinvoke <java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>(nm, index, $stack13, radix), 1452) => (<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>, digit = staticinvoke <java.lang.Character: int digit(char,int)>($stack16, radix), 741)) => Node(<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>,result = result - digit,752,SinkNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1), 46) => (<java.lang.Integer: java.lang.Integer decode(java.lang.String)>, result = staticinvoke <java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>(nm, index, $stack13, radix), 1452) => (<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>, result = result * radix, 746)) => Node(<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>,$stack15 = neg result,754,SinkNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1), 46) => (<java.lang.Integer: java.lang.Integer decode(java.lang.String)>, result = staticinvoke <java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>(nm, index, $stack13, radix), 1452)) => Node(<java.lang.Integer: java.lang.Integer decode(java.lang.String)>,result = staticinvoke <java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>(nm, index, $stack13, radix),1452,SinkNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1), 46) => (<java.lang.Integer: java.lang.Integer decode(java.lang.String)>, result = staticinvoke <java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>(nm, index, $stack13, radix), 1452)) => Node(<java.lang.Integer: java.lang.Integer decode(java.lang.String)>,$stack15 = neg result,1453,SinkNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1), 46) => (<java.lang.Integer: java.lang.Integer decode(java.lang.String)>, $stack15 = neg result, 1453)) => Node(<java.lang.Integer: java.lang.Integer decode(java.lang.String)>,result = $stack15,1453,SinkNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1), 46) => (<java.lang.Integer: java.lang.Integer decode(java.lang.String)>, result = $stack15, 1453)) => Node(<java.lang.Integer: java.lang.Integer decode(java.lang.String)>,$stack14 = staticinvoke <java.lang.Integer: java.lang.Integer valueOf(int)>(result),1462,SinkNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1), 46)) => Node(<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>,$stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1),46,SourceNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack89 = virtualinvoke fp.<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>(), 332) => (<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>, $stack2 = staticinvoke <java.lang.Integer: java.lang.Integer decode(java.lang.String)>($stack1), 46)) => Node(<java.lang.Integer: int intValue()>,this := @this: java.lang.Integer,-1,SimpleNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack37 = virtualinvoke $stack36.<java.lang.Integer: int intValue()>(), 315)) => Node(<java.lang.Integer: int intValue()>,$stack1 = this.<java.lang.Integer: int value>,1156,SinkNode, path: (<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>, $stack37 = virtualinvoke $stack36.<java.lang.Integer: int intValue()>(), 315))",
+		"interference": [
+			{
+				"type": "source1",
+				"branch": "L",
+				"text": "$stack1 = this.<com.github.stephenc.javaisotools.maven.FilePermission: java.lang.String permission>",
+				"location": {
+					"file": "",
+					"class": "com.github.stephenc.javaisotools.maven.FilePermission",
+					"method": "<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>",
+					"line": 46
+				},
+				"stackTrace": [{
+	"class": "com.github.stephenc.javaisotools.maven.FilePermission",
+	"method": "<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>",
+	"line": 46
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer decode(java.lang.String)>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>",
+	"line": 741
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>",
+	"line": 741
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>",
+	"line": 752
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: int parseInt(java.lang.CharSequence,int,int,int)>",
+	"line": 754
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer decode(java.lang.String)>",
+	"line": 1452
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer decode(java.lang.String)>",
+	"line": 1453
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer decode(java.lang.String)>",
+	"line": 1453
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: java.lang.Integer decode(java.lang.String)>",
+	"line": 1462
+},{
+	"class": "com.github.stephenc.javaisotools.maven.FilePermission",
+	"method": "<com.github.stephenc.javaisotools.maven.FilePermission: int getPermissionAsInt()>",
+	"line": 46
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: int intValue()>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: int intValue()>",
+	"line": 1156
+}]
+			},
+			{
+				"type": "source2",
+				"branch": "R",
+				"text": "$stack72 = this.<com.github.stephenc.javaisotools.maven.PackageMojo: java.lang.Integer maxJolietFilenameLength>",
+				"location": {
+					"file": "",
+					"class": "com.github.stephenc.javaisotools.maven.PackageMojo",
+					"method": "<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>",
+					"line": 341
+				},
+				"stackTrace": [{
+	"class": "com.github.stephenc.javaisotools.maven.PackageMojo",
+	"method": "<com.github.stephenc.javaisotools.maven.PackageMojo: void execute()>",
+	"line": 341
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: int intValue()>",
+	"line": -1
+},{
+	"class": "java.lang.Integer",
+	"method": "<java.lang.Integer: int intValue()>",
+	"line": 1156
+}]
+			},
+			{
+				"type": "confluence",
+				"branch": "B",
+				"text": "$stack1 = this.<java.lang.Integer: int value>",
+				"location": {
+					"file": "",
+					"class": "java.lang.Integer",
+					"method": "<java.lang.Integer: int intValue()>",
+					"line": 1156
+				}
+			}
+		]
+	}
+}
+
+]
