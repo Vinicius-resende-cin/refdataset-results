@@ -1,0 +1,611 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl access$200(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider)>,$stack1 = x0.<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl descriptor>,84,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack151 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl access$200(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider)>($stack143), 330)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,$stack107 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl access$200(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider)>($stack100),383,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack107 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl access$200(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider)>($stack100), 383)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,test = virtualinvoke $stack107.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>(dnFormatted, $stack102, $stack103, $stack106, $stack105),383,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, test = virtualinvoke $stack107.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>(dnFormatted, $stack102, $stack103, $stack106, $stack105), 383)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>,context := @parameter0: javax.naming.directory.DirContext,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, specialinvoke $u3.<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>(context, $stack153), 358)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>,this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context> = context,55,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, specialinvoke $u3.<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>(context, $stack153), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>, this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context> = context, 55)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack12 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>,114,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>, $stack12 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>, 114)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack9 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>,120,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>, $stack9 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>, 120)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack10 = interfaceinvoke $stack9.<javax.naming.directory.DirContext: javax.naming.NamingEnumeration search(java.lang.String,java.lang.String,java.lang.Object[],javax.naming.directory.SearchControls)>($stack8, filter, args, $stack7),120,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args),85,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,$stack10 = interfaceinvoke r.<javax.naming.NamingEnumeration: java.lang.Object next()>(),88,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, $stack10 = interfaceinvoke r.<javax.naming.NamingEnumeration: java.lang.Object next()>(), 88)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,searchResult = (javax.naming.directory.SearchResult) $stack10,88,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, searchResult = (javax.naming.directory.SearchResult) $stack10, 88)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,attrs = virtualinvoke searchResult.<javax.naming.directory.SearchResult: javax.naming.directory.Attributes getAttributes()>(),89,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,user = virtualinvoke $stack122.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (sAMAccountName={0})(objectCategory=user))', $stack121),363,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, user = virtualinvoke $stack122.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (sAMAccountName={0})(objectCategory=user))', $stack121), 363)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,$stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user), 368)) SINK=>BASE: Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>,$stack0 = <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger LOGGER>,84,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack119 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(), 362)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,$stack42 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack42 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(), 368)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,virtualinvoke $stack42.<java.util.logging.Logger: void fine(java.lang.String)>($stack41),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, virtualinvoke $stack42.<java.util.logging.Logger: void fine(java.lang.String)>($stack41), 368))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack0 = <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger LOGGER>",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+            "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>",
+            "line": 84
+          },
+          "stackTrace": [
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>",
+              "line": 84
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = x0.<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl descriptor>",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+            "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl access$200(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider)>",
+            "line": 84
+          },
+          "stackTrace": [
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl access$200(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider)>",
+              "line": 84
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 383
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 383
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>",
+              "line": 55
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 114
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 120
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 120
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 85
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 88
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 88
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 89
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 363
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user)",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+            "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+            "line": 368
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>,$u0 = new java.util.Hashtable,534,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, specialinvoke $u0.<java.util.Hashtable: void <init>()>(), 534)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>,props := @parameter3: java.util.Hashtable,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0), 556)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>,$stack5 = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>(principalName, password, server, props, null),608,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0), 556)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>,context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0),556,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149),330,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>,x3 := @parameter3: javax.naming.directory.DirContext,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack71 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>($stack46, $stack153, dnFormatted, context), 393)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set resolveGroups(java.lang.String,java.lang.String,javax.naming.directory.DirContext)>,context := @parameter2: javax.naming.directory.DirContext,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack71 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>($stack46, $stack153, dnFormatted, context), 393) => (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>, $stack4 = specialinvoke x0.<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set resolveGroups(java.lang.String,java.lang.String,javax.naming.directory.DirContext)>(x1, x2, x3), 84)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>,context := @parameter0: javax.naming.directory.DirContext,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, specialinvoke $u3.<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>(context, $stack153), 358)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>,this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context> = context,55,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, specialinvoke $u3.<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>(context, $stack153), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>, this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context> = context, 55)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack12 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>,114,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>, $stack12 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>, 114)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack9 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>,120,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>, $stack9 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>, 120)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack10 = interfaceinvoke $stack9.<javax.naming.directory.DirContext: javax.naming.NamingEnumeration search(java.lang.String,java.lang.String,java.lang.Object[],javax.naming.directory.SearchControls)>($stack8, filter, args, $stack7),120,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args),85,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,$stack10 = interfaceinvoke r.<javax.naming.NamingEnumeration: java.lang.Object next()>(),88,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, $stack10 = interfaceinvoke r.<javax.naming.NamingEnumeration: java.lang.Object next()>(), 88)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,searchResult = (javax.naming.directory.SearchResult) $stack10,88,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, searchResult = (javax.naming.directory.SearchResult) $stack10, 88)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,attrs = virtualinvoke searchResult.<javax.naming.directory.SearchResult: javax.naming.directory.Attributes getAttributes()>(),89,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,user = virtualinvoke $stack122.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (sAMAccountName={0})(objectCategory=user))', $stack121),363,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, user = virtualinvoke $stack122.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (sAMAccountName={0})(objectCategory=user))', $stack121), 363)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,$stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user), 368)) SINK=>BASE: Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>,$stack0 = <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger LOGGER>,84,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack119 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(), 362)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,$stack42 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack42 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(), 368)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,virtualinvoke $stack42.<java.util.logging.Logger: void fine(java.lang.String)>($stack41),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, virtualinvoke $stack42.<java.util.logging.Logger: void fine(java.lang.String)>($stack41), 368))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack0 = <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger LOGGER>",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+            "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>",
+            "line": 84
+          },
+          "stackTrace": [
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>",
+              "line": 84
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u0 = new java.util.Hashtable",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+            "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+            "line": 534
+          },
+          "stackTrace": [
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+              "line": 534
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>",
+              "line": 608
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+              "line": 556
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 330
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set resolveGroups(java.lang.String,java.lang.String,javax.naming.directory.DirContext)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>",
+              "line": 55
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 114
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 120
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 120
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 85
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 88
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 88
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 89
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 363
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user)",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+            "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+            "line": 368
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,$stack148 = this.<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider this$0>,330,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack148 = this.<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider this$0>, 330)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,$stack149 = $stack148.<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: hudson.plugins.active_directory.TlsConfiguration tlsConfiguration>,330,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack149 = $stack148.<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: hudson.plugins.active_directory.TlsConfiguration tlsConfiguration>, 330)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149),330,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>,x3 := @parameter3: javax.naming.directory.DirContext,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack71 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>($stack46, $stack153, dnFormatted, context), 393)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set resolveGroups(java.lang.String,java.lang.String,javax.naming.directory.DirContext)>,context := @parameter2: javax.naming.directory.DirContext,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack71 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>($stack46, $stack153, dnFormatted, context), 393) => (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>, $stack4 = specialinvoke x0.<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set resolveGroups(java.lang.String,java.lang.String,javax.naming.directory.DirContext)>(x1, x2, x3), 84)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>,context := @parameter0: javax.naming.directory.DirContext,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, specialinvoke $u3.<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>(context, $stack153), 358)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>,this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context> = context,55,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, specialinvoke $u3.<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>(context, $stack153), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>, this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context> = context, 55)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack12 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>,114,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>, $stack12 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>, 114)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack9 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>,120,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>, $stack9 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>, 120)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack10 = interfaceinvoke $stack9.<javax.naming.directory.DirContext: javax.naming.NamingEnumeration search(java.lang.String,java.lang.String,java.lang.Object[],javax.naming.directory.SearchControls)>($stack8, filter, args, $stack7),120,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args),85,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,$stack10 = interfaceinvoke r.<javax.naming.NamingEnumeration: java.lang.Object next()>(),88,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, $stack10 = interfaceinvoke r.<javax.naming.NamingEnumeration: java.lang.Object next()>(), 88)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,searchResult = (javax.naming.directory.SearchResult) $stack10,88,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, searchResult = (javax.naming.directory.SearchResult) $stack10, 88)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,attrs = virtualinvoke searchResult.<javax.naming.directory.SearchResult: javax.naming.directory.Attributes getAttributes()>(),89,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,user = virtualinvoke $stack122.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (sAMAccountName={0})(objectCategory=user))', $stack121),363,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, user = virtualinvoke $stack122.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (sAMAccountName={0})(objectCategory=user))', $stack121), 363)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,$stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user), 368)) SINK=>BASE: Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>,$stack0 = <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger LOGGER>,84,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack119 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(), 362)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,$stack42 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack42 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(), 368)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,virtualinvoke $stack42.<java.util.logging.Logger: void fine(java.lang.String)>($stack41),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, virtualinvoke $stack42.<java.util.logging.Logger: void fine(java.lang.String)>($stack41), 368))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack0 = <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger LOGGER>",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+            "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>",
+            "line": 84
+          },
+          "stackTrace": [
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>",
+              "line": 84
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack148 = this.<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider this$0>",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+            "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+            "line": 330
+          },
+          "stackTrace": [
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 330
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 330
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 330
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set resolveGroups(java.lang.String,java.lang.String,javax.naming.directory.DirContext)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>",
+              "line": 55
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 114
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 120
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 120
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 85
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 88
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 88
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 89
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 363
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user)",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+            "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+            "line": 368
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>,$stack25 = interfaceinvoke $stack36.<java.util.Iterator: java.lang.Object next()>(),554,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, $stack25 = interfaceinvoke $stack36.<java.util.Iterator: java.lang.Object next()>(), 554)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>,ldapServer = (hudson.plugins.active_directory.SocketInfo) $stack25,554,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, ldapServer = (hudson.plugins.active_directory.SocketInfo) $stack25, 554)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>,server := @parameter2: hudson.plugins.active_directory.SocketInfo,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0), 556)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>,server := @parameter2: hudson.plugins.active_directory.SocketInfo,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0), 556) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>, $stack5 = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>(principalName, password, server, props, null), 608)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>,$stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(server),613,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0), 556) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>, $stack5 = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>(principalName, password, server, props, null), 608) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, $stack16 = virtualinvoke $stack15.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(server), 613)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>,$stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>(47),613,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0), 556) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>, $stack5 = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>(principalName, password, server, props, null), 608) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, $stack17 = virtualinvoke $stack16.<java.lang.StringBuilder: java.lang.StringBuilder append(char)>(47), 613)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>,$stack78 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.String toString()>(),613,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0), 556) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>, $stack5 = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>(principalName, password, server, props, null), 608) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, $stack78 = virtualinvoke $stack17.<java.lang.StringBuilder: java.lang.String toString()>(), 613)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>,$stack33 = staticinvoke <com.sun.jndi.ldap.LdapCtxFactory: javax.naming.directory.DirContext getLdapCtxInstance(java.lang.Object,java.util.Hashtable)>($stack78, props),623,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0), 556) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>, $stack5 = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>(principalName, password, server, props, null), 608) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, $stack33 = staticinvoke <com.sun.jndi.ldap.LdapCtxFactory: javax.naming.directory.DirContext getLdapCtxInstance(java.lang.Object,java.util.Hashtable)>($stack78, props), 623)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>,$stack96 = (javax.naming.ldap.LdapContext) $stack33,623,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0), 556) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>, $stack5 = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>(principalName, password, server, props, null), 608)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>,$stack5 = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>(principalName, password, server, props, null),608,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330) => (<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>, context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0), 556)) => Node(<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>,context = specialinvoke this.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>(principalName, password, ldapServer, $u0),556,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149),330,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, context = virtualinvoke $stack151.<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>($stack145, $stack146, $stack147, $stack150, $stack149), 330)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>,x3 := @parameter3: javax.naming.directory.DirContext,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack71 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>($stack46, $stack153, dnFormatted, context), 393)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set resolveGroups(java.lang.String,java.lang.String,javax.naming.directory.DirContext)>,context := @parameter2: javax.naming.directory.DirContext,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack71 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>($stack46, $stack153, dnFormatted, context), 393) => (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>, $stack4 = specialinvoke x0.<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set resolveGroups(java.lang.String,java.lang.String,javax.naming.directory.DirContext)>(x1, x2, x3), 84)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>,context := @parameter0: javax.naming.directory.DirContext,-1,SimpleNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, specialinvoke $u3.<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>(context, $stack153), 358)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>,this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context> = context,55,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, specialinvoke $u3.<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>(context, $stack153), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>, this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context> = context, 55)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack12 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>,114,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>, $stack12 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>, 114)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack9 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>,120,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>, $stack9 = this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.DirContext context>, 120)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>,$stack10 = interfaceinvoke $stack9.<javax.naming.directory.DirContext: javax.naming.NamingEnumeration search(java.lang.String,java.lang.String,java.lang.Object[],javax.naming.directory.SearchControls)>($stack8, filter, args, $stack7),120,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args),85,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, r = virtualinvoke this.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>(filter, args), 85)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,$stack10 = interfaceinvoke r.<javax.naming.NamingEnumeration: java.lang.Object next()>(),88,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, $stack10 = interfaceinvoke r.<javax.naming.NamingEnumeration: java.lang.Object next()>(), 88)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,searchResult = (javax.naming.directory.SearchResult) $stack10,88,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358) => (<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>, searchResult = (javax.naming.directory.SearchResult) $stack10, 88)) => Node(<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>,attrs = virtualinvoke searchResult.<javax.naming.directory.SearchResult: javax.naming.directory.Attributes getAttributes()>(),89,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack160 = virtualinvoke $stack34.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (userPrincipalName={0})(objectCategory=user))', $stack33), 358)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,user = virtualinvoke $stack122.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (sAMAccountName={0})(objectCategory=user))', $stack121),363,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, user = virtualinvoke $stack122.<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>('(& (sAMAccountName={0})(objectCategory=user))', $stack121), 363)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,$stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user), 368)) SINK=>BASE: Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>,$stack0 = <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger LOGGER>,84,SourceNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack119 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(), 362)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,$stack42 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, $stack42 = staticinvoke <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>(), 368)) => Node(<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>,virtualinvoke $stack42.<java.util.logging.Logger: void fine(java.lang.String)>($stack41),368,SinkNode, path: (<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>, virtualinvoke $stack42.<java.util.logging.Logger: void fine(java.lang.String)>($stack41), 368))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack0 = <hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger LOGGER>",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+            "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>",
+            "line": 84
+          },
+          "stackTrace": [
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.logging.Logger access$300()>",
+              "line": 84
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack25 = interfaceinvoke $stack36.<java.util.Iterator: java.lang.Object next()>()",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+            "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+            "line": 554
+          },
+          "stackTrace": [
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+              "line": 554
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+              "line": 554
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+              "line": 613
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+              "line": 613
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+              "line": 613
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+              "line": 623
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+              "line": 623
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.ldap.LdapContext bind(java.lang.String,java.lang.String,hudson.plugins.active_directory.SocketInfo,java.util.Hashtable)>",
+              "line": 608
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl",
+              "method": "<hudson.plugins.active_directory.ActiveDirectorySecurityRealm$DescriptorImpl: javax.naming.directory.DirContext bind(java.lang.String,java.lang.String,java.util.List,java.util.Hashtable,hudson.plugins.active_directory.TlsConfiguration)>",
+              "line": 556
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 330
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set access$500(hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider,java.lang.String,java.lang.String,javax.naming.directory.DirContext)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider: java.util.Set resolveGroups(java.lang.String,java.lang.String,javax.naming.directory.DirContext)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: void <init>(javax.naming.directory.DirContext,java.lang.String)>",
+              "line": 55
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 114
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 120
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.NamingEnumeration search(java.lang.String,java.lang.Object[])>",
+              "line": 120
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 85
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 88
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 88
+            },
+            {
+              "class": "hudson.plugins.active_directory.LDAPSearchBuilder",
+              "method": "<hudson.plugins.active_directory.LDAPSearchBuilder: javax.naming.directory.Attributes searchOne(java.lang.String,java.lang.Object[])>",
+              "line": 89
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 363
+            },
+            {
+              "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+              "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+              "line": 368
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack40 = virtualinvoke $stack39.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>(user)",
+          "location": {
+            "file": "",
+            "class": "hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1",
+            "method": "<hudson.plugins.active_directory.ActiveDirectoryUnixAuthenticationProvider$1: org.acegisecurity.userdetails.UserDetails call()>",
+            "line": 368
+          }
+        }
+      ]
+    }
+  }
+]

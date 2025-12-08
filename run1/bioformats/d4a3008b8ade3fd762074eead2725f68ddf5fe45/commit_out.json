@@ -1,0 +1,1094 @@
+[
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "<java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER> - <java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "<java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER> = $stack1",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<clinit>",
+            "line": 2064
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 617
+            },
+            {
+              "class": "loci.formats.SubResolutionFormatReader",
+              "method": "getCoreMetadataList",
+              "line": 155
+            },
+            {
+              "class": "loci.formats.FormatTools",
+              "method": "<clinit>",
+              "line": 94
+            },
+            {
+              "class": "org.slf4j.LoggerFactory",
+              "method": "getLogger",
+              "line": 392
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<clinit>",
+              "line": 2064
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "<java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER> = $stack1",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<clinit>",
+            "line": 2064
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1119
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "getIFD",
+              "line": 495
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "getIFDValue",
+              "line": 580
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<init>",
+              "line": 488
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<clinit>",
+              "line": 2064
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> - <java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+          "location": {
+            "file": "",
+            "class": "java.lang.Class",
+            "method": "<clinit>",
+            "line": 3701
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 720
+            },
+            {
+              "class": "java.lang.Integer",
+              "method": "<clinit>",
+              "line": 95
+            },
+            {
+              "class": "java.lang.Class",
+              "method": "<clinit>",
+              "line": 3701
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+          "location": {
+            "file": "",
+            "class": "java.lang.Class",
+            "method": "<clinit>",
+            "line": 3701
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1113
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "<init>",
+              "line": 115
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "checkHeader",
+              "line": 222
+            },
+            {
+              "class": "java.lang.Boolean",
+              "method": "<clinit>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.Class",
+              "method": "<clinit>",
+              "line": 3701
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "Throwable.<java.lang.Throwable: java.util.List suppressedExceptions> - this.<java.lang.Throwable: java.util.List suppressedExceptions>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "Throwable.<java.lang.Throwable: java.util.List suppressedExceptions> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.Throwable",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 617
+            },
+            {
+              "class": "loci.formats.SubResolutionFormatReader",
+              "method": "getCoreMetadataList",
+              "line": 155
+            },
+            {
+              "class": "loci.formats.FormatTools",
+              "method": "assertId",
+              "line": 978
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<init>",
+              "line": 55
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack8",
+          "location": {
+            "file": "",
+            "class": "java.lang.Throwable",
+            "method": "addSuppressed",
+            "line": 1104
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1113
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "addSuppressed",
+              "line": 1104
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "<java.lang.Integer: byte[] DigitTens> - <java.lang.Integer: byte[] DigitTens>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "<java.lang.Integer: byte[] DigitTens> = $stack2",
+          "location": {
+            "file": "",
+            "class": "java.lang.Integer",
+            "method": "<clinit>",
+            "line": 417
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 720
+            },
+            {
+              "class": "java.lang.Integer",
+              "method": "<clinit>",
+              "line": 417
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "<java.lang.Integer: byte[] DigitTens> = $stack2",
+          "location": {
+            "file": "",
+            "class": "java.lang.Integer",
+            "method": "<clinit>",
+            "line": 417
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1119
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "getIFD",
+              "line": 445
+            },
+            {
+              "class": "java.lang.Integer",
+              "method": "<clinit>",
+              "line": 417
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "Throwable.<java.lang.Throwable: java.lang.Throwable cause> - this.<java.lang.Throwable: java.lang.Throwable cause>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "Throwable.<java.lang.Throwable: java.lang.Throwable cause> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.Throwable",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 617
+            },
+            {
+              "class": "loci.formats.SubResolutionFormatReader",
+              "method": "getCoreMetadataList",
+              "line": 155
+            },
+            {
+              "class": "loci.formats.FormatTools",
+              "method": "assertId",
+              "line": 978
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<init>",
+              "line": 55
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "this.<java.lang.Throwable: java.lang.Throwable cause> = cause",
+          "location": {
+            "file": "",
+            "class": "java.lang.Throwable",
+            "method": "initCause",
+            "line": 467
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1117
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "getIFDOffsets",
+              "line": 366
+            },
+            {
+              "class": "loci.common.RandomAccessInputStream",
+              "method": "readLong",
+              "line": 640
+            },
+            {
+              "class": "loci.common.NIOFileHandle",
+              "method": "readLong",
+              "line": 439
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "initCause",
+              "line": 467
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "URL.<java.net.URL: java.lang.String query> - URL.<java.net.URL: java.lang.String query>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "URL.<java.net.URL: java.lang.String query> = null",
+          "location": {
+            "file": "",
+            "class": "java.net.URL",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 617
+            },
+            {
+              "class": "loci.formats.SubResolutionFormatReader",
+              "method": "getCoreMetadataList",
+              "line": 155
+            },
+            {
+              "class": "loci.formats.FormatTools",
+              "method": "<clinit>",
+              "line": 278
+            },
+            {
+              "class": "loci.formats.FormatTools",
+              "method": "loadManifest",
+              "line": 265
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "URL.<java.net.URL: java.lang.String query> = null",
+          "location": {
+            "file": "",
+            "class": "java.net.URL",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1113
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "<init>",
+              "line": 116
+            },
+            {
+              "class": "loci.common.RandomAccessInputStream",
+              "method": "seek",
+              "line": 203
+            },
+            {
+              "class": "loci.common.StreamHandle",
+              "method": "seek",
+              "line": 189
+            },
+            {
+              "class": "loci.common.URLHandle",
+              "method": "resetStream",
+              "line": 95
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "<java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER> - <java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "<java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER> = $stack1",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<clinit>",
+            "line": 2064
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 617
+            },
+            {
+              "class": "loci.formats.SubResolutionFormatReader",
+              "method": "getCoreMetadataList",
+              "line": 155
+            },
+            {
+              "class": "loci.formats.FormatTools",
+              "method": "<clinit>",
+              "line": 94
+            },
+            {
+              "class": "org.slf4j.LoggerFactory",
+              "method": "getLogger",
+              "line": 392
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<clinit>",
+              "line": 2064
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "<java.lang.String: java.util.Comparator CASE_INSENSITIVE_ORDER> = $stack1",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<clinit>",
+            "line": 2064
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1119
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "getIFD",
+              "line": 495
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "getIFDValue",
+              "line": 580
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<init>",
+              "line": 488
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<clinit>",
+              "line": 2064
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> - <java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+          "location": {
+            "file": "",
+            "class": "java.lang.Class",
+            "method": "<clinit>",
+            "line": 3701
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 720
+            },
+            {
+              "class": "java.lang.Integer",
+              "method": "<clinit>",
+              "line": 95
+            },
+            {
+              "class": "java.lang.Class",
+              "method": "<clinit>",
+              "line": 3701
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "<java.lang.Class: java.lang.Class[] EMPTY_CLASS_ARRAY> = $stack0",
+          "location": {
+            "file": "",
+            "class": "java.lang.Class",
+            "method": "<clinit>",
+            "line": 3701
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1113
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "<init>",
+              "line": 115
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "checkHeader",
+              "line": 222
+            },
+            {
+              "class": "java.lang.Boolean",
+              "method": "<clinit>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.Class",
+              "method": "<clinit>",
+              "line": 3701
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "Throwable.<java.lang.Throwable: java.util.List suppressedExceptions> - this.<java.lang.Throwable: java.util.List suppressedExceptions>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "Throwable.<java.lang.Throwable: java.util.List suppressedExceptions> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.Throwable",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 617
+            },
+            {
+              "class": "loci.formats.SubResolutionFormatReader",
+              "method": "getCoreMetadataList",
+              "line": 155
+            },
+            {
+              "class": "loci.formats.FormatTools",
+              "method": "assertId",
+              "line": 978
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<init>",
+              "line": 55
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "this.<java.lang.Throwable: java.util.List suppressedExceptions> = $stack8",
+          "location": {
+            "file": "",
+            "class": "java.lang.Throwable",
+            "method": "addSuppressed",
+            "line": 1104
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1113
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "addSuppressed",
+              "line": 1104
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "<java.lang.Integer: byte[] DigitTens> - <java.lang.Integer: byte[] DigitTens>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "<java.lang.Integer: byte[] DigitTens> = $stack2",
+          "location": {
+            "file": "",
+            "class": "java.lang.Integer",
+            "method": "<clinit>",
+            "line": 417
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 720
+            },
+            {
+              "class": "java.lang.Integer",
+              "method": "<clinit>",
+              "line": 417
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "<java.lang.Integer: byte[] DigitTens> = $stack2",
+          "location": {
+            "file": "",
+            "class": "java.lang.Integer",
+            "method": "<clinit>",
+            "line": 417
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1119
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "getIFD",
+              "line": 445
+            },
+            {
+              "class": "java.lang.Integer",
+              "method": "<clinit>",
+              "line": 417
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "Throwable.<java.lang.Throwable: java.lang.Throwable cause> - this.<java.lang.Throwable: java.lang.Throwable cause>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "Throwable.<java.lang.Throwable: java.lang.Throwable cause> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.Throwable",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 617
+            },
+            {
+              "class": "loci.formats.SubResolutionFormatReader",
+              "method": "getCoreMetadataList",
+              "line": 155
+            },
+            {
+              "class": "loci.formats.FormatTools",
+              "method": "assertId",
+              "line": 978
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<init>",
+              "line": 55
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "this.<java.lang.Throwable: java.lang.Throwable cause> = cause",
+          "location": {
+            "file": "",
+            "class": "java.lang.Throwable",
+            "method": "initCause",
+            "line": 467
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1117
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "getIFDOffsets",
+              "line": 366
+            },
+            {
+              "class": "loci.common.RandomAccessInputStream",
+              "method": "readLong",
+              "line": 640
+            },
+            {
+              "class": "loci.common.NIOFileHandle",
+              "method": "readLong",
+              "line": 439
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "initCause",
+              "line": 467
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "URL.<java.net.URL: java.lang.String query> - URL.<java.net.URL: java.lang.String query>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "URL.<java.net.URL: java.lang.String query> = null",
+          "location": {
+            "file": "",
+            "class": "java.net.URL",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 617
+            },
+            {
+              "class": "loci.formats.SubResolutionFormatReader",
+              "method": "getCoreMetadataList",
+              "line": 155
+            },
+            {
+              "class": "loci.formats.FormatTools",
+              "method": "<clinit>",
+              "line": 278
+            },
+            {
+              "class": "loci.formats.FormatTools",
+              "method": "loadManifest",
+              "line": 265
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "URL.<java.net.URL: java.lang.String query> = null",
+          "location": {
+            "file": "",
+            "class": "java.net.URL",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "initFile",
+              "line": 1113
+            },
+            {
+              "class": "loci.formats.tiff.TiffParser",
+              "method": "<init>",
+              "line": 116
+            },
+            {
+              "class": "loci.common.RandomAccessInputStream",
+              "method": "seek",
+              "line": 203
+            },
+            {
+              "class": "loci.common.StreamHandle",
+              "method": "seek",
+              "line": 189
+            },
+            {
+              "class": "loci.common.URLHandle",
+              "method": "resetStream",
+              "line": 95
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>,$stack973 = virtualinvoke $u12.<java.util.ArrayList: java.lang.Object get(int)>(maxC),746,SourceNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack973 = virtualinvoke $u12.<java.util.ArrayList: java.lang.Object get(int)>(maxC), 746)) => Node(<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>,$stack974 = (java.lang.Integer) $stack973,746,SourceNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack974 = (java.lang.Integer) $stack973, 746)) => Node(<java.lang.Integer: int intValue()>,this := @this: java.lang.Integer,-1,SimpleNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, se = virtualinvoke $stack1133.<java.lang.Integer: int intValue()>(), 569)) => Node(<java.lang.Integer: int intValue()>,$stack1 = this.<java.lang.Integer: int value>,1156,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, se = virtualinvoke $stack1133.<java.lang.Integer: int intValue()>(), 569)) SINK=>BASE: Node(<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>,$stack55 = (java.lang.Integer) value,257,SourceNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, specialinvoke this.<loci.formats.in.OMETiffReader: void addSubResolutions()>(), 775) => (<loci.formats.in.OMETiffReader: void addSubResolutions()>, $stack48 = virtualinvoke subifd#39.<loci.formats.tiff.IFD: long getImageWidth()>(), 1431) => (<loci.formats.tiff.IFD: long getImageWidth()>, width = virtualinvoke this.<loci.formats.tiff.IFD: long getIFDLongValue(int,long)>(256, 0L), 537) => (<loci.formats.tiff.IFD: long getIFDLongValue(int,long)>, $stack7 = virtualinvoke this.<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>(tag, class 'Ljava/lang/Number;'), 306) => (<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>, $stack55 = (java.lang.Integer) value, 257)) => Node(<java.lang.Integer: int intValue()>,this := @this: java.lang.Integer,-1,SimpleNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, se = virtualinvoke $stack1133.<java.lang.Integer: int intValue()>(), 569)) => Node(<java.lang.Integer: int intValue()>,$stack1 = this.<java.lang.Integer: int value>,1156,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, se = virtualinvoke $stack1133.<java.lang.Integer: int intValue()>(), 569))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack55 = (java.lang.Integer) value",
+          "location": {
+            "file": "",
+            "class": "loci.formats.tiff.IFD",
+            "method": "<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>",
+            "line": 257
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.tiff.IFD",
+              "method": "<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>",
+              "line": 257
+            },
+            {
+              "class": "java.lang.Integer",
+              "method": "<java.lang.Integer: int intValue()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Integer",
+              "method": "<java.lang.Integer: int intValue()>",
+              "line": 1156
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack973 = virtualinvoke $u12.<java.util.ArrayList: java.lang.Object get(int)>(maxC)",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.OMETiffReader",
+            "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+              "line": 746
+            },
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.Integer",
+              "method": "<java.lang.Integer: int intValue()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Integer",
+              "method": "<java.lang.Integer: int intValue()>",
+              "line": 1156
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack1 = this.<java.lang.Integer: int value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.Integer",
+            "method": "<java.lang.Integer: int intValue()>",
+            "line": 1156
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>,$stack899 = interfaceinvoke $u9.<loci.formats.IFormatReader: java.util.List getCoreMetadataList()>(),617,SourceNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack899 = interfaceinvoke $u9.<loci.formats.IFormatReader: java.util.List getCoreMetadataList()>(), 617)) => Node(<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>,$stack613 = $stack612.<loci.formats.in.OMETiffReader$OMETiffPlane: loci.formats.IFormatReader reader>,1062,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack613 = $stack612.<loci.formats.in.OMETiffReader$OMETiffPlane: loci.formats.IFormatReader reader>, 1062)) SINK=>BASE: Node(<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>,$stack35 = new java.lang.StringBuilder,268,SourceNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, specialinvoke this.<loci.formats.in.OMETiffReader: void addSubResolutions()>(), 775) => (<loci.formats.in.OMETiffReader: void addSubResolutions()>, $stack48 = virtualinvoke subifd#39.<loci.formats.tiff.IFD: long getImageWidth()>(), 1431) => (<loci.formats.tiff.IFD: long getImageWidth()>, width = virtualinvoke this.<loci.formats.tiff.IFD: long getIFDLongValue(int,long)>(256, 0L), 537) => (<loci.formats.tiff.IFD: long getIFDLongValue(int,long)>, $stack7 = virtualinvoke this.<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>(tag, class 'Ljava/lang/Number;'), 306) => (<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>, specialinvoke $stack35.<java.lang.StringBuilder: void <init>()>(), 268)) => Node(<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>,$stack36 = virtualinvoke $stack35.<java.lang.StringBuilder: java.lang.String toString()>(),275,SourceNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, specialinvoke this.<loci.formats.in.OMETiffReader: void addSubResolutions()>(), 775) => (<loci.formats.in.OMETiffReader: void addSubResolutions()>, $stack48 = virtualinvoke subifd#39.<loci.formats.tiff.IFD: long getImageWidth()>(), 1431) => (<loci.formats.tiff.IFD: long getImageWidth()>, width = virtualinvoke this.<loci.formats.tiff.IFD: long getIFDLongValue(int,long)>(256, 0L), 537) => (<loci.formats.tiff.IFD: long getIFDLongValue(int,long)>, $stack7 = virtualinvoke this.<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>(tag, class 'Ljava/lang/Number;'), 306)) => Node(<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>,$stack5 = virtualinvoke this.<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>(tag, class 'Ljava/lang/Number;'),330,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack816 = virtualinvoke firstIFD.<loci.formats.tiff.IFD: int getSamplesPerPixel()>(), 880) => (<loci.formats.tiff.IFD: int getSamplesPerPixel()>, $stack2 = virtualinvoke this.<loci.formats.tiff.IFD: loci.formats.tiff.TiffCompression getCompression()>(), 655) => (<loci.formats.tiff.IFD: loci.formats.tiff.TiffCompression getCompression()>, $stack3 = virtualinvoke this.<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>(259, $stack2), 681) => (<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>, $stack5 = virtualinvoke this.<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>(tag, class 'Ljava/lang/Number;'), 330)) => Node(<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>,number = (java.lang.Number) $stack5,330,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack816 = virtualinvoke firstIFD.<loci.formats.tiff.IFD: int getSamplesPerPixel()>(), 880) => (<loci.formats.tiff.IFD: int getSamplesPerPixel()>, $stack2 = virtualinvoke this.<loci.formats.tiff.IFD: loci.formats.tiff.TiffCompression getCompression()>(), 655) => (<loci.formats.tiff.IFD: loci.formats.tiff.TiffCompression getCompression()>, $stack3 = virtualinvoke this.<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>(259, $stack2), 681) => (<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>, number = (java.lang.Number) $stack5, 330)) => Node(<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>,value = virtualinvoke number.<java.lang.Number: int intValue()>(),331,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack816 = virtualinvoke firstIFD.<loci.formats.tiff.IFD: int getSamplesPerPixel()>(), 880) => (<loci.formats.tiff.IFD: int getSamplesPerPixel()>, $stack2 = virtualinvoke this.<loci.formats.tiff.IFD: loci.formats.tiff.TiffCompression getCompression()>(), 655) => (<loci.formats.tiff.IFD: loci.formats.tiff.TiffCompression getCompression()>, $stack3 = virtualinvoke this.<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>(259, $stack2), 681)) => Node(<loci.formats.tiff.IFD: int getSamplesPerPixel()>,$stack3 = virtualinvoke this.<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>(277, 1),658,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack816 = virtualinvoke firstIFD.<loci.formats.tiff.IFD: int getSamplesPerPixel()>(), 880)) => Node(<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>,$stack816 = virtualinvoke firstIFD.<loci.formats.tiff.IFD: int getSamplesPerPixel()>(),880,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack816 = virtualinvoke firstIFD.<loci.formats.tiff.IFD: int getSamplesPerPixel()>(), 880)) => Node(<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>,sizeZ = $stack816,887,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, sizeZ = $stack816, 887)) => Node(<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>,sizeT = $stack805 / sizeZ,900,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, sizeT = $stack805 / sizeZ, 900)) => Node(<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>,$stack224 = sizeT * $stack785,908,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack224 = sizeT * $stack785, 908)) => Node(<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>,$stack792 = $stack224 * $stack788,908,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack792 = $stack224 * $stack788, 908)) => Node(<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>,$stack794 = newarray (loci.formats.in.OMETiffReader$OMETiffPlane)[$stack792],910,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack794 = newarray (loci.formats.in.OMETiffReader$OMETiffPlane)[$stack792], 910)) => Node(<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>,$stack612 = $stack794[ifd#339],1062,SinkNode, path: (<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>, $stack612 = $stack794[ifd#339], 1062))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack35 = new java.lang.StringBuilder",
+          "location": {
+            "file": "",
+            "class": "loci.formats.tiff.IFD",
+            "method": "<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>",
+            "line": 268
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.tiff.IFD",
+              "method": "<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>",
+              "line": 268
+            },
+            {
+              "class": "loci.formats.tiff.IFD",
+              "method": "<loci.formats.tiff.IFD: java.lang.Object getIFDValue(int,java.lang.Class)>",
+              "line": 275
+            },
+            {
+              "class": "loci.formats.tiff.IFD",
+              "method": "<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>",
+              "line": 330
+            },
+            {
+              "class": "loci.formats.tiff.IFD",
+              "method": "<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>",
+              "line": 330
+            },
+            {
+              "class": "loci.formats.tiff.IFD",
+              "method": "<loci.formats.tiff.IFD: int getIFDIntValue(int,int)>",
+              "line": 331
+            },
+            {
+              "class": "loci.formats.tiff.IFD",
+              "method": "<loci.formats.tiff.IFD: int getSamplesPerPixel()>",
+              "line": 658
+            },
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+              "line": 880
+            },
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+              "line": 887
+            },
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+              "line": 900
+            },
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+              "line": 908
+            },
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+              "line": 908
+            },
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+              "line": 910
+            },
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+              "line": 1062
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack899 = interfaceinvoke $u9.<loci.formats.IFormatReader: java.util.List getCoreMetadataList()>()",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.OMETiffReader",
+            "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+            "line": 617
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+              "line": 617
+            },
+            {
+              "class": "loci.formats.in.OMETiffReader",
+              "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+              "line": 1062
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack613 = $stack612.<loci.formats.in.OMETiffReader$OMETiffPlane: loci.formats.IFormatReader reader>",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.OMETiffReader",
+            "method": "<loci.formats.in.OMETiffReader: void initFile(java.lang.String)>",
+            "line": 1062
+          }
+        }
+      ]
+    }
+  }
+]

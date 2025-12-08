@@ -1,0 +1,410 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<jenkins.plugins.coverity.CoverityPublisher: java.util.List getCimStreams()> - <jenkins.plugins.coverity.CoverityBuildAction: java.lang.String projectId>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack3 = new java.util.ArrayList",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityPublisher",
+            "method": "<jenkins.plugins.coverity.CoverityPublisher: java.util.List getCimStreams()>",
+            "line": "241"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "136"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack109 = virtualinvoke publisher.<jenkins.plugins.coverity.CoverityPublisher: java.util.List getCimStreams()>()",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+            "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+            "line": "283"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "283"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack110 = interfaceinvoke $stack109.<java.util.List: java.lang.Object get(int)>(result_3)",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+            "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+            "line": "283"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "283"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "cimStream = (jenkins.plugins.coverity.CIMStream) $stack110",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+            "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+            "line": "283"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "283"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: jenkins.plugins.coverity.CIMStream",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CIMStream",
+            "method": "<jenkins.plugins.coverity.CIMStream: java.lang.String getProject()>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "330"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack1 = this.<jenkins.plugins.coverity.CIMStream: java.lang.String project>",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CIMStream",
+            "method": "<jenkins.plugins.coverity.CIMStream: java.lang.String getProject()>",
+            "line": "62"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "330"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack135 = virtualinvoke cimStream.<jenkins.plugins.coverity.CIMStream: java.lang.String getProject()>()",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+            "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+            "line": "330"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "330"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "projectId := @parameter1: java.lang.String",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityBuildAction",
+            "method": "<jenkins.plugins.coverity.CoverityBuildAction: void <init>(hudson.model.AbstractBuild,java.lang.String,java.lang.String,java.lang.String,java.util.List)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "330"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this.<jenkins.plugins.coverity.CoverityBuildAction: java.lang.String projectId> = projectId",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityBuildAction",
+            "method": "<jenkins.plugins.coverity.CoverityBuildAction: void <init>(hudson.model.AbstractBuild,java.lang.String,java.lang.String,java.lang.String,java.util.List)>",
+            "line": "38"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "330"
+            },
+            {
+              "class": "jenkins.plugins.coverity.CoverityBuildAction",
+              "method": "<jenkins.plugins.coverity.CoverityBuildAction: void <init>(hudson.model.AbstractBuild,java.lang.String,java.lang.String,java.lang.String,java.util.List)>",
+              "line": "38"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack4 = this.<jenkins.plugins.coverity.CoverityBuildAction: java.lang.String projectId>",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityBuildAction",
+            "method": "<jenkins.plugins.coverity.CoverityBuildAction: java.lang.String getId()>",
+            "line": "107"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "335"
+            },
+            {
+              "class": "jenkins.plugins.coverity.CoverityBuildAction",
+              "method": "<jenkins.plugins.coverity.CoverityBuildAction: java.lang.String getUrlName()>",
+              "line": "90"
+            },
+            {
+              "class": "jenkins.plugins.coverity.CoverityBuildAction",
+              "method": "<jenkins.plugins.coverity.CoverityBuildAction: java.lang.String getId()>",
+              "line": "107"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<jenkins.plugins.coverity.CoverityPublisher: java.util.List getCimStreams()> - <jenkins.plugins.coverity.CoverityBuildAction: java.lang.String projectId>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack2 = this.<jenkins.plugins.coverity.CoverityPublisher: java.util.List cimStreams>",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityPublisher",
+            "method": "<jenkins.plugins.coverity.CoverityPublisher: java.util.List getCimStreams()>",
+            "line": "243"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "136"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack109 = virtualinvoke publisher.<jenkins.plugins.coverity.CoverityPublisher: java.util.List getCimStreams()>()",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+            "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+            "line": "283"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "283"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack110 = interfaceinvoke $stack109.<java.util.List: java.lang.Object get(int)>(result_3)",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+            "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+            "line": "283"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "283"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "cimStream = (jenkins.plugins.coverity.CIMStream) $stack110",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+            "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+            "line": "283"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "283"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: jenkins.plugins.coverity.CIMStream",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CIMStream",
+            "method": "<jenkins.plugins.coverity.CIMStream: java.lang.String getProject()>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "330"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack1 = this.<jenkins.plugins.coverity.CIMStream: java.lang.String project>",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CIMStream",
+            "method": "<jenkins.plugins.coverity.CIMStream: java.lang.String getProject()>",
+            "line": "62"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "330"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack135 = virtualinvoke cimStream.<jenkins.plugins.coverity.CIMStream: java.lang.String getProject()>()",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+            "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+            "line": "330"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "330"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "projectId := @parameter1: java.lang.String",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityBuildAction",
+            "method": "<jenkins.plugins.coverity.CoverityBuildAction: void <init>(hudson.model.AbstractBuild,java.lang.String,java.lang.String,java.lang.String,java.util.List)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "330"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this.<jenkins.plugins.coverity.CoverityBuildAction: java.lang.String projectId> = projectId",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityBuildAction",
+            "method": "<jenkins.plugins.coverity.CoverityBuildAction: void <init>(hudson.model.AbstractBuild,java.lang.String,java.lang.String,java.lang.String,java.util.List)>",
+            "line": "38"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "330"
+            },
+            {
+              "class": "jenkins.plugins.coverity.CoverityBuildAction",
+              "method": "<jenkins.plugins.coverity.CoverityBuildAction: void <init>(hudson.model.AbstractBuild,java.lang.String,java.lang.String,java.lang.String,java.util.List)>",
+              "line": "38"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack4 = this.<jenkins.plugins.coverity.CoverityBuildAction: java.lang.String projectId>",
+          "location": {
+            "file": "",
+            "class": "jenkins.plugins.coverity.CoverityBuildAction",
+            "method": "<jenkins.plugins.coverity.CoverityBuildAction: java.lang.String getId()>",
+            "line": "107"
+          },
+          "stackTrace": [
+            {
+              "class": "jenkins.plugins.coverity.CoverityTool.CoverityToolHandler",
+              "method": "<jenkins.plugins.coverity.CoverityTool.CoverityToolHandler: boolean perform(hudson.model.AbstractBuild,hudson.Launcher,hudson.model.BuildListener,jenkins.plugins.coverity.CoverityPublisher)>",
+              "line": "335"
+            },
+            {
+              "class": "jenkins.plugins.coverity.CoverityBuildAction",
+              "method": "<jenkins.plugins.coverity.CoverityBuildAction: java.lang.String getUrlName()>",
+              "line": "90"
+            },
+            {
+              "class": "jenkins.plugins.coverity.CoverityBuildAction",
+              "method": "<jenkins.plugins.coverity.CoverityBuildAction: java.lang.String getId()>",
+              "line": "107"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

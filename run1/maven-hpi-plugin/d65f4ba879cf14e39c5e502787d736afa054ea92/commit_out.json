@@ -1,0 +1,1376 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,ta = this.<java.lang.String: byte[] value>,2288,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, ta = this.<java.lang.String: byte[] value>, 2288)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,ta = this.<java.lang.String: byte[] value>,2288,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, ta = this.<java.lang.String: byte[] value>, 2288))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": 2288
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": 2288
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "ta = this.<java.lang.String: byte[] value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+            "line": 2288
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,ta = this.<java.lang.String: byte[] value>,2288,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, ta = this.<java.lang.String: byte[] value>, 2288)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,a := @parameter0: byte[],-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack15 = a[aFromIndex],389,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack15 = a[aFromIndex], 389)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,ta = this.<java.lang.String: byte[] value>,2288,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, ta = this.<java.lang.String: byte[] value>, 2288)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,a := @parameter0: byte[],-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack15 = a[aFromIndex],389,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack15 = a[aFromIndex], 389))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": 2288
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 389
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": 2288
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 389
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack15 = a[aFromIndex]",
+          "location": {
+            "file": "",
+            "class": "jdk.internal.util.ArraysSupport",
+            "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+            "line": 389
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) => Node(<java.lang.String: int length()>,$stack3 = lengthof $stack1,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack3 = lengthof $stack1, 1519)) => Node(<java.lang.String: int length()>,$stack4 = $stack3 >> $i0,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack3 = virtualinvoke this.<java.lang.String: int length()>(),2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack3 = virtualinvoke this.<java.lang.String: int length()>(),2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack4 = $stack3 - $stack2,2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack4 = $stack3 - $stack2, 2342)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4),2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack3 = virtualinvoke this.<java.lang.String: int length()>()",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+            "line": 2342
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,ta = this.<java.lang.String: byte[] value>,2288,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, ta = this.<java.lang.String: byte[] value>, 2288)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,a := @parameter0: byte[],-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack11 = a[$stack8],402,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack11 = a[$stack8], 402)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack3 = virtualinvoke this.<java.lang.String: int length()>(),2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack4 = $stack3 - $stack2,2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack4 = $stack3 - $stack2, 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,toffset := @parameter1: int,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,aFromIndex := @parameter1: int,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,aOffset = $stack16 + aFromIndex,391,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, aOffset = $stack16 + aFromIndex, 391)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack20 = (long) aOffset,393,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack20 = (long) aOffset, 393)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,i = staticinvoke <jdk.internal.util.ArraysSupport: int vectorizedMismatch(java.lang.Object,long,java.lang.Object,long,int,int)>(a, $stack20, b, $stack19, length, $stack18),393,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack21 = i ^ $i2,399,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack21 = i ^ $i2, 399)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,i = length - $stack21,399,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack9 = bFromIndex + i,402,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack9 = bFromIndex + i, 402))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 391
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 393
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 393
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 399
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 399
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 402
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": 2288
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 402
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack11 = a[$stack8]",
+          "location": {
+            "file": "",
+            "class": "jdk.internal.util.ArraysSupport",
+            "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+            "line": 402
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,interfaceinvoke $u0.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>($stack59, version),561,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, interfaceinvoke $u0.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>($stack59, version), 561)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,interfaceinvoke $u0.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>($stack59, version),561,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, interfaceinvoke $u0.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>($stack59, version), 561))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 561
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 561
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "interfaceinvoke $u0.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>($stack59, version)",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 561
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) => Node(<java.lang.String: int length()>,$stack3 = lengthof $stack1,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack3 = lengthof $stack1, 1519))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack1 = this.<java.lang.String: byte[] value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: int length()>",
+            "line": 1519
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: byte coder()>",
+            "line": 4813
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,ta = this.<java.lang.String: byte[] value>,2288,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, ta = this.<java.lang.String: byte[] value>, 2288)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,ta = this.<java.lang.String: byte[] value>,2288,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, ta = this.<java.lang.String: byte[] value>, 2288))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": 2288
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": 2288
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "ta = this.<java.lang.String: byte[] value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+            "line": 2288
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,ta = this.<java.lang.String: byte[] value>,2288,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, ta = this.<java.lang.String: byte[] value>, 2288)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,a := @parameter0: byte[],-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack15 = a[aFromIndex],389,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack15 = a[aFromIndex], 389)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,ta = this.<java.lang.String: byte[] value>,2288,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, ta = this.<java.lang.String: byte[] value>, 2288)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,a := @parameter0: byte[],-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack15 = a[aFromIndex],389,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack15 = a[aFromIndex], 389))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": 2288
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 389
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": 2288
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 389
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack15 = a[aFromIndex]",
+          "location": {
+            "file": "",
+            "class": "jdk.internal.util.ArraysSupport",
+            "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+            "line": 389
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) => Node(<java.lang.String: int length()>,$stack3 = lengthof $stack1,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack3 = lengthof $stack1, 1519)) => Node(<java.lang.String: int length()>,$stack4 = $stack3 >> $i0,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack3 = virtualinvoke this.<java.lang.String: int length()>(),2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack3 = virtualinvoke this.<java.lang.String: int length()>(),2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack4 = $stack3 - $stack2,2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack4 = $stack3 - $stack2, 2342)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4),2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack3 = virtualinvoke this.<java.lang.String: int length()>()",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+            "line": 2342
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,ta = this.<java.lang.String: byte[] value>,2288,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, ta = this.<java.lang.String: byte[] value>, 2288)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,a := @parameter0: byte[],-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack11 = a[$stack8],402,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack11 = a[$stack8], 402)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack3 = virtualinvoke this.<java.lang.String: int length()>(),2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,$stack4 = $stack3 - $stack2,2342,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack4 = $stack3 - $stack2, 2342)) => Node(<java.lang.String: boolean startsWith(java.lang.String,int)>,toffset := @parameter1: int,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,aFromIndex := @parameter1: int,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,aOffset = $stack16 + aFromIndex,391,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, aOffset = $stack16 + aFromIndex, 391)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack20 = (long) aOffset,393,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack20 = (long) aOffset, 393)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,i = staticinvoke <jdk.internal.util.ArraysSupport: int vectorizedMismatch(java.lang.Object,long,java.lang.Object,long,int,int)>(a, $stack20, b, $stack19, length, $stack18),393,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack21 = i ^ $i2,399,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack21 = i ^ $i2, 399)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,i = length - $stack21,399,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297)) => Node(<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>,$stack9 = bFromIndex + i,402,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack5 = virtualinvoke this.<java.lang.String: boolean startsWith(java.lang.String,int)>(suffix, $stack4), 2342) => (<java.lang.String: boolean startsWith(java.lang.String,int)>, $stack19 = staticinvoke <jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>(ta, toffset, pa, 0, pc), 2297) => (<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>, $stack9 = bFromIndex + i, 402))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": 2342
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 391
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 393
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 393
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 399
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 399
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 402
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean startsWith(java.lang.String,int)>",
+              "line": 2288
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "jdk.internal.util.ArraysSupport",
+              "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+              "line": 402
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack11 = a[$stack8]",
+          "location": {
+            "file": "",
+            "class": "jdk.internal.util.ArraysSupport",
+            "method": "<jdk.internal.util.ArraysSupport: int mismatch(byte[],int,byte[],int,int)>",
+            "line": 402
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,interfaceinvoke $u0.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>($stack59, version),561,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, interfaceinvoke $u0.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>($stack59, version), 561)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,interfaceinvoke $u0.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>($stack59, version),561,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, interfaceinvoke $u0.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>($stack59, version), 561))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 561
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 561
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "interfaceinvoke $u0.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>($stack59, version)",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 561
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) => Node(<java.lang.String: int length()>,$stack3 = lengthof $stack1,1519,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack3 = lengthof $stack1, 1519))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack1 = this.<java.lang.String: byte[] value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: int length()>",
+            "line": 1519
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) SINK=>BASE: Node(<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>,version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''),553,SourceNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', ''), 553)) => Node(<java.lang.String: boolean endsWith(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>, $stack41 = virtualinvoke version.<java.lang.String: boolean endsWith(java.lang.String)>('-SNAPSHOT'), 554) => (<java.lang.String: boolean endsWith(java.lang.String)>, $stack3 = virtualinvoke this.<java.lang.String: int length()>(), 2342) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "version = virtualinvoke version.<java.lang.String: java.lang.String replaceFirst(java.lang.String,java.lang.String)>(' [(].+[)]$', '')",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+            "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+            "line": 553
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.maven.plugins.hpi.TestDependencyMojo",
+              "method": "<org.jenkinsci.maven.plugins.hpi.TestDependencyMojo: java.util.Map scanWar(java.io.File)>",
+              "line": 553
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean endsWith(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: byte coder()>",
+            "line": 4813
+          }
+        }
+      ]
+    }
+  }
+]

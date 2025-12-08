@@ -1,0 +1,436 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>,$stack15 = 'ping',140,SourceNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, $stack16 = virtualinvoke $stack15.<java.lang.String: boolean equals(java.lang.Object)>(o), 140)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) SINK=>BASE: Node(<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>,$stack1 = this.<no.ks.eventstore2.eventstore.Subscription: java.lang.String fromJournalId>,34,SourceNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, $stack107 = virtualinvoke removed#7.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(), 144)) => Node(<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>,$stack15 = virtualinvoke subscription.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(),202,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack15 = virtualinvoke subscription.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(), 202)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = this,3781,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>,$stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(),202,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack5 = aString.<java.lang.String: byte[] value>,1863,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack5 = aString.<java.lang.String: byte[] value>, 1863))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack1 = this.<no.ks.eventstore2.eventstore.Subscription: java.lang.String fromJournalId>",
+          "location": {
+            "file": "",
+            "class": "no.ks.eventstore2.eventstore.Subscription",
+            "method": "<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>",
+            "line": 34
+          },
+          "stackTrace": [
+            {
+              "class": "no.ks.eventstore2.eventstore.Subscription",
+              "method": "<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>",
+              "line": 34
+            },
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>",
+              "line": 202
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>",
+              "line": 202
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack15 = 'ping'",
+          "location": {
+            "file": "",
+            "class": "no.ks.eventstore2.eventstore.EventStore",
+            "method": "<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>",
+            "line": 140
+          },
+          "stackTrace": [
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>",
+              "line": 140
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack6 = this.<java.lang.String: byte[] value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+            "line": 1863
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>,$stack15 = 'ping',140,SourceNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, $stack16 = virtualinvoke $stack15.<java.lang.String: boolean equals(java.lang.Object)>(o), 140)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861)) SINK=>BASE: Node(<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>,$stack1 = this.<no.ks.eventstore2.eventstore.Subscription: java.lang.String fromJournalId>,34,SourceNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, $stack107 = virtualinvoke removed#7.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(), 144)) => Node(<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>,$stack15 = virtualinvoke subscription.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(),202,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack15 = virtualinvoke subscription.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(), 202)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = this,3781,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>,$stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(),202,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack9 = aString.<java.lang.String: byte coder>,1861,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack9 = aString.<java.lang.String: byte coder>, 1861))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack1 = this.<no.ks.eventstore2.eventstore.Subscription: java.lang.String fromJournalId>",
+          "location": {
+            "file": "",
+            "class": "no.ks.eventstore2.eventstore.Subscription",
+            "method": "<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>",
+            "line": 34
+          },
+          "stackTrace": [
+            {
+              "class": "no.ks.eventstore2.eventstore.Subscription",
+              "method": "<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>",
+              "line": 34
+            },
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>",
+              "line": 202
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>",
+              "line": 202
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack15 = 'ping'",
+          "location": {
+            "file": "",
+            "class": "no.ks.eventstore2.eventstore.EventStore",
+            "method": "<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>",
+            "line": 140
+          },
+          "stackTrace": [
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>",
+              "line": 140
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack10 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+            "line": 1861
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>,$stack1 = this.<no.ks.eventstore2.eventstore.Subscription: java.lang.String fromJournalId>,34,SourceNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, $stack107 = virtualinvoke removed#7.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(), 144)) => Node(<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>,$stack15 = virtualinvoke subscription.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(),202,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack15 = virtualinvoke subscription.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(), 202)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = $stack6,3781,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>,$stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(),202,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack9 = aString.<java.lang.String: byte coder>,1861,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack9 = aString.<java.lang.String: byte coder>, 1861)) SINK=>BASE: Node(<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>,$stack15 = 'ping',140,SourceNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, $stack16 = virtualinvoke $stack15.<java.lang.String: boolean equals(java.lang.Object)>(o), 140)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack15 = 'ping'",
+          "location": {
+            "file": "",
+            "class": "no.ks.eventstore2.eventstore.EventStore",
+            "method": "<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>",
+            "line": 140
+          },
+          "stackTrace": [
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>",
+              "line": 140
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<no.ks.eventstore2.eventstore.Subscription: java.lang.String fromJournalId>",
+          "location": {
+            "file": "",
+            "class": "no.ks.eventstore2.eventstore.Subscription",
+            "method": "<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>",
+            "line": 34
+          },
+          "stackTrace": [
+            {
+              "class": "no.ks.eventstore2.eventstore.Subscription",
+              "method": "<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>",
+              "line": 34
+            },
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>",
+              "line": 202
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>",
+              "line": 202
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack9 = aString.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+            "line": 1861
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>,$stack1 = this.<no.ks.eventstore2.eventstore.Subscription: java.lang.String fromJournalId>,34,SourceNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, $stack107 = virtualinvoke removed#7.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(), 144)) => Node(<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>,$stack15 = virtualinvoke subscription.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(),202,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack15 = virtualinvoke subscription.<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>(), 202)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = $stack6,3781,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>,$stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(),202,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack16 = virtualinvoke $stack15.<java.lang.String: java.lang.String trim()>(), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack5 = aString.<java.lang.String: byte[] value>,1863,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack5 = aString.<java.lang.String: byte[] value>, 1863)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5),1863,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5), 1863)) SINK=>BASE: Node(<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>,$stack15 = 'ping',140,SourceNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, $stack16 = virtualinvoke $stack15.<java.lang.String: boolean equals(java.lang.Object)>(o), 140)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5),1863,SinkNode, path: (<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>, specialinvoke this.<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>($stack116, removed#7), 145) => (<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>, $stack18 = virtualinvoke $stack17.<java.lang.String: boolean equals(java.lang.Object)>($stack16), 202) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5), 1863))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack15 = 'ping'",
+          "location": {
+            "file": "",
+            "class": "no.ks.eventstore2.eventstore.EventStore",
+            "method": "<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>",
+            "line": 140
+          },
+          "stackTrace": [
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void onReceive(java.lang.Object)>",
+              "line": 140
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<no.ks.eventstore2.eventstore.Subscription: java.lang.String fromJournalId>",
+          "location": {
+            "file": "",
+            "class": "no.ks.eventstore2.eventstore.Subscription",
+            "method": "<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>",
+            "line": 34
+          },
+          "stackTrace": [
+            {
+              "class": "no.ks.eventstore2.eventstore.Subscription",
+              "method": "<no.ks.eventstore2.eventstore.Subscription: java.lang.String getFromJournalId()>",
+              "line": 34
+            },
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>",
+              "line": 202
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "no.ks.eventstore2.eventstore.EventStore",
+              "method": "<no.ks.eventstore2.eventstore.EventStore: void tryToFillSubscription(akka.actor.ActorRef,no.ks.eventstore2.eventstore.Subscription)>",
+              "line": 202
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack7 = staticinvoke <java.lang.StringLatin1: boolean equals(byte[],byte[])>($stack6, $stack5)",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+            "line": 1863
+          }
+        }
+      ]
+    }
+  }
+]

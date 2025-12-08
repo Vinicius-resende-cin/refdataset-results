@@ -1,0 +1,1431 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,ret = $stack6,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, ret = $stack6, 3780)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>()",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+            "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+            "line": 82
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "ret = $stack6",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: java.lang.String trim()>",
+            "line": 3780
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = $stack6,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = this,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>()",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+            "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+            "line": 82
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack6 = this.<java.lang.String: byte[] value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+            "line": 1863
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = $stack6,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack6 = virtualinvoke $stack5.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack6 = virtualinvoke $stack5.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,anObject := @parameter0: java.lang.Object,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,aString = (java.lang.String) anObject,1861,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, aString = (java.lang.String) anObject, 1861)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack9 = aString.<java.lang.String: byte coder>,1861,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack9 = aString.<java.lang.String: byte coder>, 1861)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = this,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack9 = aString.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+            "line": 1861
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3779)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3779) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3779)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3779) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>()",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+            "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+            "line": 82
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean isLatin1()>",
+            "line": 4821
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack5 = this.<java.lang.String: byte[] value>,3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack5 = this.<java.lang.String: byte[] value>, 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringLatin1: java.lang.String trim(byte[])>($stack5),3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringLatin1: java.lang.String trim(byte[])>($stack5), 3779))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3)",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: java.lang.String trim()>",
+            "line": 3779
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = $stack6,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = $stack6,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack4 = $stack6",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: java.lang.String trim()>",
+            "line": 3781
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = this,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack6 = this.<java.lang.String: byte[] value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+            "line": 1863
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,ret = $stack6,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, ret = $stack6, 3780)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>()",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+            "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+            "line": 82
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "ret = $stack6",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: java.lang.String trim()>",
+            "line": 3780
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3779)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3779) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3779)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack2 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 3779) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>()",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+            "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+            "line": 82
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean isLatin1()>",
+            "line": 4821
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = $stack6,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = this,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>()",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+            "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+            "line": 82
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>()",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+            "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+            "line": 82
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack10 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+            "line": 1861
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack3 = this.<java.lang.String: byte[] value>,3780,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack3 = this.<java.lang.String: byte[] value>, 3780)) => Node(<java.lang.String: java.lang.String trim()>,$stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3),3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack6 = staticinvoke <java.lang.StringUTF16: java.lang.String trim(byte[])>($stack3), 3779)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = $stack6,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = this,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack6 = this.<java.lang.String: byte[] value>,1863,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack6 = this.<java.lang.String: byte[] value>, 1863))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>()",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+            "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+            "line": 82
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>()",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+            "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+            "line": 82
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3780
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1863
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack6 = this.<java.lang.String: byte[] value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+            "line": 1863
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack5 = this.<java.lang.String: byte[] value>,3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack5 = this.<java.lang.String: byte[] value>, 3779)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack5 = this.<java.lang.String: byte[] value>,3779,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82) => (<java.lang.String: java.lang.String trim()>, $stack5 = this.<java.lang.String: byte[] value>, 3779))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3779
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack5 = this.<java.lang.String: byte[] value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: java.lang.String trim()>",
+            "line": 3779
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = this,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82)) => Node(<java.lang.String: boolean equals(java.lang.Object)>,$stack10 = this.<java.lang.String: byte coder>,1861,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack8 = virtualinvoke $stack7.<java.lang.String: boolean equals(java.lang.Object)>($stack6), 82) => (<java.lang.String: boolean equals(java.lang.Object)>, $stack10 = this.<java.lang.String: byte coder>, 1861))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>()",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+            "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+            "line": 82
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+              "line": 1861
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack10 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean equals(java.lang.Object)>",
+            "line": 1861
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack5 = virtualinvoke newView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = this,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) SINK=>BASE: Node(<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>,$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>,178,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>,$stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(),82,SourceNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack4 = virtualinvoke oldView.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,this := @this: java.lang.String,-1,SimpleNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82)) => Node(<java.lang.String: java.lang.String trim()>,$stack4 = this,3781,SinkNode, path: (<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>, $stack7 = virtualinvoke $stack4.<java.lang.String: java.lang.String trim()>(), 82))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String query>",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgView",
+            "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+            "line": 178
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgView",
+              "method": "<cz.startnet.utils.pgdiff.schema.PgView: java.lang.String getQuery()>",
+              "line": 178
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.PgDiffViews",
+              "method": "<cz.startnet.utils.pgdiff.PgDiffViews: boolean isViewModified(cz.startnet.utils.pgdiff.schema.PgView,cz.startnet.utils.pgdiff.schema.PgView)>",
+              "line": 82
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: java.lang.String trim()>",
+              "line": 3781
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack4 = this",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: java.lang.String trim()>",
+            "line": 3781
+          }
+        }
+      ]
+    }
+  }
+]

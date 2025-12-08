@@ -1,0 +1,650 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack13 = new java.lang.NullPointerException,744,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),69,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) SINK=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),69,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": 69
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack13 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 744
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 744
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": 69
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s)",
+          "location": {
+            "file": "",
+            "class": "java.lang.NullPointerException",
+            "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+            "line": 69
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack13 = new java.lang.NullPointerException,744,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) SINK=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": 63
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack13 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 744
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 744
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": 63
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message)",
+          "location": {
+            "file": "",
+            "class": "java.lang.RuntimeException",
+            "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+            "line": 63
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) SINK=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": 63
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": 63
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message)",
+          "location": {
+            "file": "",
+            "class": "java.lang.RuntimeException",
+            "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+            "line": 63
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),69,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) SINK=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),69,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": 69
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": 69
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s)",
+          "location": {
+            "file": "",
+            "class": "java.lang.NullPointerException",
+            "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+            "line": 69
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack13 = new java.lang.NullPointerException,744,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),69,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) SINK=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),69,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": 69
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack13 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 744
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 744
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": 69
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s)",
+          "location": {
+            "file": "",
+            "class": "java.lang.NullPointerException",
+            "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+            "line": 69
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) SINK=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": 63
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": 63
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message)",
+          "location": {
+            "file": "",
+            "class": "java.lang.RuntimeException",
+            "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+            "line": 63
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack13 = new java.lang.NullPointerException,744,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63)) SINK=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message),63,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69) => (<java.lang.RuntimeException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message), 63))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": 63
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack13 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 744
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 744
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+              "line": 63
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.Exception: void <init>(java.lang.String)>(message)",
+          "location": {
+            "file": "",
+            "class": "java.lang.RuntimeException",
+            "method": "<java.lang.RuntimeException: void <init>(java.lang.String)>",
+            "line": 63
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),69,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69)) SINK=>BASE: Node(<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>,$stack12 = new java.lang.NullPointerException,746,SourceNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack12.<java.lang.NullPointerException: void <init>(java.lang.String)>('value must not be null'), 746)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,this := @this: java.lang.NullPointerException,-1,SimpleNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744)) => Node(<java.lang.NullPointerException: void <init>(java.lang.String)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s),69,SinkNode, path: (<org.eclipse.californium.core.network.config.NetworkConfigDefaults: void setDefaults(org.eclipse.californium.core.network.config.NetworkConfig)>, virtualinvoke config.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>('MAX_ACTIVE_PEERS', 150000), 178) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig setInt(java.lang.String,int)>, $stack4 = virtualinvoke this.<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>(key, $stack3), 775) => (<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>, specialinvoke $stack13.<java.lang.NullPointerException: void <init>(java.lang.String)>('key must not be null'), 744) => (<java.lang.NullPointerException: void <init>(java.lang.String)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s), 69))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": 69
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack12 = new java.lang.NullPointerException",
+          "location": {
+            "file": "",
+            "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+            "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+            "line": 746
+          },
+          "stackTrace": [
+            {
+              "class": "org.eclipse.californium.core.network.config.NetworkConfig",
+              "method": "<org.eclipse.californium.core.network.config.NetworkConfig: org.eclipse.californium.core.network.config.NetworkConfig set(java.lang.String,java.lang.Object)>",
+              "line": 746
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.NullPointerException",
+              "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+              "line": 69
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String)>(s)",
+          "location": {
+            "file": "",
+            "class": "java.lang.NullPointerException",
+            "method": "<java.lang.NullPointerException: void <init>(java.lang.String)>",
+            "line": 69
+          }
+        }
+      ]
+    }
+  }
+]

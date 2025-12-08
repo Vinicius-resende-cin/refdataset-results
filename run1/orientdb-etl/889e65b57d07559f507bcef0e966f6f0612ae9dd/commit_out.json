@@ -1,0 +1,765 @@
+[
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u3 - $u3",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "configure",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "configure",
+              "line": 290
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "configure",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "configure",
+              "line": 290
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "factory#10 - factory#10",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "factory#10 = $u3",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "configure",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "configure",
+              "line": 290
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "factory#10 = $u3",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "configure",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "configure",
+              "line": 290
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack45 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: boolean exists()>(),291,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack45 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: boolean exists()>(), 291)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,if $stack45 == 0 goto $stack42 = this.<com.orientechnologies.orient.etl.loader.OOrientDBLoader: boolean tx>,291,SinkNode, path: ) SINK=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack45 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: boolean exists()>(),291,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack45 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: boolean exists()>(), 291))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 291
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 291
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 291
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "if $stack45 == 0 goto $stack42 = this.<com.orientechnologies.orient.etl.loader.OOrientDBLoader: boolean tx>",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 291
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>(),296,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>(), 296)) SINK=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraphNoTx getNoTx()>(),296,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraphNoTx getNoTx()>(), 296)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,graphDatabase#16 = $stack43,296,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, graphDatabase#16 = $stack43, 296))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 296
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 296
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 296
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>()",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 296
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void drop()>(),293,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void drop()>(), 293)) SINK=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void drop()>(),293,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void drop()>(), 293))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 293
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 293
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void drop()>()",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 293
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>(),296,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>(), 296)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$r0 = (com.tinkerpop.blueprints.impls.orient.OrientBaseGraph) $stack43,-1,SimpleNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $r0 = (com.tinkerpop.blueprints.impls.orient.OrientBaseGraph) $stack43, -1)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,virtualinvoke $r0.<com.tinkerpop.blueprints.impls.orient.OrientBaseGraph: void shutdown()>(),297,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, virtualinvoke $r0.<com.tinkerpop.blueprints.impls.orient.OrientBaseGraph: void shutdown()>(), 297)) SINK=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraphNoTx getNoTx()>(),296,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraphNoTx getNoTx()>(), 296)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$r0 = (com.tinkerpop.blueprints.impls.orient.OrientBaseGraph) $stack43,-1,SimpleNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $r0 = (com.tinkerpop.blueprints.impls.orient.OrientBaseGraph) $stack43, -1)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,virtualinvoke $r0.<com.tinkerpop.blueprints.impls.orient.OrientBaseGraph: void shutdown()>(),297,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, virtualinvoke $r0.<com.tinkerpop.blueprints.impls.orient.OrientBaseGraph: void shutdown()>(), 297))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 296
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": -1
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 297
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 296
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": -1
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 297
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke $r0.<com.tinkerpop.blueprints.impls.orient.OrientBaseGraph: void shutdown()>()",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 297
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u3 - $u3",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "configure",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "configure",
+              "line": 290
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "configure",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "configure",
+              "line": 290
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "factory#10 - factory#10",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "factory#10 = $u3",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "configure",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "configure",
+              "line": 290
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "factory#10 = $u3",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "configure",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "configure",
+              "line": 290
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack45 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: boolean exists()>(),291,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack45 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: boolean exists()>(), 291)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,if $stack45 == 0 goto $stack42 = this.<com.orientechnologies.orient.etl.loader.OOrientDBLoader: boolean tx>,291,SinkNode, path: ) SINK=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack45 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: boolean exists()>(),291,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack45 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: boolean exists()>(), 291))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 291
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 291
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 291
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "if $stack45 == 0 goto $stack42 = this.<com.orientechnologies.orient.etl.loader.OOrientDBLoader: boolean tx>",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 291
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void drop()>(),293,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void drop()>(), 293)) SINK=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void drop()>(),293,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void drop()>(), 293))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 293
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 293
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void drop()>()",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 293
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>(),296,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>(), 296)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$r0 = (com.tinkerpop.blueprints.impls.orient.OrientBaseGraph) $stack43,-1,SimpleNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $r0 = (com.tinkerpop.blueprints.impls.orient.OrientBaseGraph) $stack43, -1)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,virtualinvoke $r0.<com.tinkerpop.blueprints.impls.orient.OrientBaseGraph: void shutdown()>(),297,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, virtualinvoke $r0.<com.tinkerpop.blueprints.impls.orient.OrientBaseGraph: void shutdown()>(), 297)) SINK=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraphNoTx getNoTx()>(),296,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraphNoTx getNoTx()>(), 296)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$r0 = (com.tinkerpop.blueprints.impls.orient.OrientBaseGraph) $stack43,-1,SimpleNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $r0 = (com.tinkerpop.blueprints.impls.orient.OrientBaseGraph) $stack43, -1)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,virtualinvoke $r0.<com.tinkerpop.blueprints.impls.orient.OrientBaseGraph: void shutdown()>(),297,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, virtualinvoke $r0.<com.tinkerpop.blueprints.impls.orient.OrientBaseGraph: void shutdown()>(), 297))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 296
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": -1
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 297
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 296
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": -1
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 297
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke $r0.<com.tinkerpop.blueprints.impls.orient.OrientBaseGraph: void shutdown()>()",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 297
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>(),296,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>(), 296)) SINK=>BASE: Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory,290,SourceNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, specialinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: void <init>(java.lang.String,java.lang.String,java.lang.String)>($stack40, $stack39, $stack38), 290)) => Node(<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>,$stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>(),296,SinkNode, path: (<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>, $stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>(), 296))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 296
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u3 = new com.tinkerpop.blueprints.impls.orient.OrientGraphFactory",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 290
+          },
+          "stackTrace": [
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 290
+            },
+            {
+              "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+              "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+              "line": 296
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack43 = virtualinvoke $u3.<com.tinkerpop.blueprints.impls.orient.OrientGraphFactory: com.tinkerpop.blueprints.impls.orient.OrientGraph getTx()>()",
+          "location": {
+            "file": "",
+            "class": "com.orientechnologies.orient.etl.loader.OOrientDBLoader",
+            "method": "<com.orientechnologies.orient.etl.loader.OOrientDBLoader: void configure(com.orientechnologies.orient.etl.OETLProcessor,com.orientechnologies.orient.core.record.impl.ODocument,com.orientechnologies.orient.core.command.OCommandContext)>",
+            "line": 296
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.unigram.docvalidator.util.DVResource: org.unigram.docvalidator.util.CharacterTable getCharacterTable()>,$stack1 = this.<org.unigram.docvalidator.util.DVResource: org.unigram.docvalidator.util.CharacterTable characterTable>,63,SourceNode, path: (<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>, $stack5 = virtualinvoke resource.<org.unigram.docvalidator.util.DVResource: org.unigram.docvalidator.util.CharacterTable getCharacterTable()>(), 50)) => Node(<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>,characterTable = virtualinvoke resource.<org.unigram.docvalidator.util.DVResource: org.unigram.docvalidator.util.CharacterTable getCharacterTable()>(),55,SinkNode, path: (<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>, characterTable = virtualinvoke resource.<org.unigram.docvalidator.util.DVResource: org.unigram.docvalidator.util.CharacterTable getCharacterTable()>(), 55)) => Node(<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>,$stack6 = virtualinvoke characterTable.<org.unigram.docvalidator.util.CharacterTable: boolean isContainCharacter(java.lang.String)>('FULL_STOP'),58,SinkNode, path: (<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>, $stack6 = virtualinvoke characterTable.<org.unigram.docvalidator.util.CharacterTable: boolean isContainCharacter(java.lang.String)>('FULL_STOP'), 58)) SINK=>BASE: Node(<org.unigram.docvalidator.util.CharacterTable: boolean isContainCharacter(java.lang.String)>,$stack4 = 0,83,SourceNode, path: (<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>, $stack6 = virtualinvoke characterTable.<org.unigram.docvalidator.util.CharacterTable: boolean isContainCharacter(java.lang.String)>('FULL_STOP'), 58)) => Node(<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>,$stack6 = virtualinvoke characterTable.<org.unigram.docvalidator.util.CharacterTable: boolean isContainCharacter(java.lang.String)>('FULL_STOP'),58,SinkNode, path: (<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>, $stack6 = virtualinvoke characterTable.<org.unigram.docvalidator.util.CharacterTable: boolean isContainCharacter(java.lang.String)>('FULL_STOP'), 58))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = 0",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.util.CharacterTable",
+            "method": "<org.unigram.docvalidator.util.CharacterTable: boolean isContainCharacter(java.lang.String)>",
+            "line": 83
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.util.CharacterTable",
+              "method": "<org.unigram.docvalidator.util.CharacterTable: boolean isContainCharacter(java.lang.String)>",
+              "line": 83
+            },
+            {
+              "class": "org.unigram.docvalidator.parser.BasicDocumentParser",
+              "method": "<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>",
+              "line": 58
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack1 = this.<org.unigram.docvalidator.util.DVResource: org.unigram.docvalidator.util.CharacterTable characterTable>",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.util.DVResource",
+            "method": "<org.unigram.docvalidator.util.DVResource: org.unigram.docvalidator.util.CharacterTable getCharacterTable()>",
+            "line": 63
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.util.DVResource",
+              "method": "<org.unigram.docvalidator.util.DVResource: org.unigram.docvalidator.util.CharacterTable getCharacterTable()>",
+              "line": 63
+            },
+            {
+              "class": "org.unigram.docvalidator.parser.BasicDocumentParser",
+              "method": "<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>",
+              "line": 55
+            },
+            {
+              "class": "org.unigram.docvalidator.parser.BasicDocumentParser",
+              "method": "<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>",
+              "line": 58
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack6 = virtualinvoke characterTable.<org.unigram.docvalidator.util.CharacterTable: boolean isContainCharacter(java.lang.String)>('FULL_STOP')",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.parser.BasicDocumentParser",
+            "method": "<org.unigram.docvalidator.parser.BasicDocumentParser: boolean initialize(org.unigram.docvalidator.util.DVResource)>",
+            "line": 58
+          }
+        }
+      ]
+    }
+  }
+]

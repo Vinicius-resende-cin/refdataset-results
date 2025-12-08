@@ -1,0 +1,334 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)> - <java.lang.String: int indexOf(java.lang.String)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack8 = virtualinvoke $stack7.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>('./')",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.RefUtils",
+            "method": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>",
+            "line": "71"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "52"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>",
+              "line": "71"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack9 = virtualinvoke $stack8.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(refString)",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.RefUtils",
+            "method": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>",
+            "line": "71"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "52"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>",
+              "line": "71"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack10 = virtualinvoke $stack9.<java.lang.StringBuilder: java.lang.String toString()>()",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.RefUtils",
+            "method": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>",
+            "line": "71"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "52"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "ref#3 = staticinvoke <io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>(ref)",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.RefUtils",
+            "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+            "line": "52"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "52"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: java.lang.String",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: int indexOf(java.lang.String)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "52"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>",
+              "line": "66"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": "2981"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack5 = this.<java.lang.String: byte[] value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: int indexOf(java.lang.String)>",
+            "line": "2600"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "52"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>",
+              "line": "66"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": "2981"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int indexOf(java.lang.String)>",
+              "line": "2600"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack6 = staticinvoke <java.lang.StringUTF16: int indexOfLatin1(byte[],byte[])>($stack5, $stack4)",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: int indexOf(java.lang.String)>",
+            "line": "2600"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "52"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>",
+              "line": "66"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": "2981"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack9 = virtualinvoke ref#3.<java.lang.String: int indexOf(java.lang.String)>('#/')",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.RefUtils",
+            "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+            "line": "57"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "57"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)> - <java.lang.String: int indexOf(java.lang.String)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "ref#3 = staticinvoke <io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>(ref)",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.RefUtils",
+            "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+            "line": "52"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "52"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: java.lang.String",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: int indexOf(java.lang.String)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "52"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>",
+              "line": "66"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": "2981"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack5 = this.<java.lang.String: byte[] value>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: int indexOf(java.lang.String)>",
+            "line": "2600"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "52"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>",
+              "line": "66"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": "2981"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int indexOf(java.lang.String)>",
+              "line": "2600"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack6 = staticinvoke <java.lang.StringUTF16: int indexOfLatin1(byte[],byte[])>($stack5, $stack4)",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: int indexOf(java.lang.String)>",
+            "line": "2600"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "52"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: java.lang.String mungedRef(java.lang.String)>",
+              "line": "66"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": "2981"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack9 = virtualinvoke ref#3.<java.lang.String: int indexOf(java.lang.String)>('#/')",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.RefUtils",
+            "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+            "line": "57"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.RefUtils",
+              "method": "<io.swagger.v3.parser.util.RefUtils: io.swagger.v3.parser.models.RefFormat computeRefFormat(java.lang.String)>",
+              "line": "57"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<javax.'annotation'.processing.ProcessingEnvironment: javax.'annotation'.processing.Filer getFiler()> - <java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack29 = interfaceinvoke $stack26.<javax.'annotation'.processing.ProcessingEnvironment: javax.'annotation'.processing.Filer getFiler()>()",
+          "location": {
+            "file": "",
+            "class": "org.ez18n.apt.processor.CSVReportProcessor",
+            "method": "<org.ez18n.apt.processor.CSVReportProcessor: boolean process(java.util.Set,javax.'annotation'.processing.RoundEnvironment)>",
+            "line": "98"
+          },
+          "stackTrace": [
+            {
+              "class": "org.ez18n.apt.processor.CSVReportProcessor",
+              "method": "<org.ez18n.apt.processor.CSVReportProcessor: boolean process(java.util.Set,javax.'annotation'.processing.RoundEnvironment)>",
+              "line": "98"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "file#18 = interfaceinvoke $stack29.<javax.'annotation'.processing.Filer: javax.tools.FileObject createResource(javax.tools.JavaFileManager$Location,java.lang.CharSequence,java.lang.CharSequence,javax.lang.model.element.Element[])>($stack28, '', 'i18n_report.csv', $stack27)",
+          "location": {
+            "file": "",
+            "class": "org.ez18n.apt.processor.CSVReportProcessor",
+            "method": "<org.ez18n.apt.processor.CSVReportProcessor: boolean process(java.util.Set,javax.'annotation'.processing.RoundEnvironment)>",
+            "line": "98"
+          },
+          "stackTrace": [
+            {
+              "class": "org.ez18n.apt.processor.CSVReportProcessor",
+              "method": "<org.ez18n.apt.processor.CSVReportProcessor: boolean process(java.util.Set,javax.'annotation'.processing.RoundEnvironment)>",
+              "line": "98"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack35 = interfaceinvoke file#18.<javax.tools.FileObject: java.net.URI toUri()>()",
+          "location": {
+            "file": "",
+            "class": "org.ez18n.apt.processor.CSVReportProcessor",
+            "method": "<org.ez18n.apt.processor.CSVReportProcessor: boolean process(java.util.Set,javax.'annotation'.processing.RoundEnvironment)>",
+            "line": "116"
+          },
+          "stackTrace": [
+            {
+              "class": "org.ez18n.apt.processor.CSVReportProcessor",
+              "method": "<org.ez18n.apt.processor.CSVReportProcessor: boolean process(java.util.Set,javax.'annotation'.processing.RoundEnvironment)>",
+              "line": "116"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack37 = virtualinvoke $stack36.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>($stack35)",
+          "location": {
+            "file": "",
+            "class": "org.ez18n.apt.processor.CSVReportProcessor",
+            "method": "<org.ez18n.apt.processor.CSVReportProcessor: boolean process(java.util.Set,javax.'annotation'.processing.RoundEnvironment)>",
+            "line": "116"
+          },
+          "stackTrace": [
+            {
+              "class": "org.ez18n.apt.processor.CSVReportProcessor",
+              "method": "<org.ez18n.apt.processor.CSVReportProcessor: boolean process(java.util.Set,javax.'annotation'.processing.RoundEnvironment)>",
+              "line": "116"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

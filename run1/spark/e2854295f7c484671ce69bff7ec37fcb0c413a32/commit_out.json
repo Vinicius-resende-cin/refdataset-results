@@ -1,0 +1,196 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<spark.Service$1: void <init>(spark.Service,java.lang.Class,spark.ExceptionHandler)> - <spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack4 = new spark.Service$1",
+          "location": {
+            "file": "",
+            "class": "spark.Service",
+            "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+            "line": "547"
+          },
+          "stackTrace": [
+            {
+              "class": "spark.Service",
+              "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+              "line": "547"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "virtualinvoke $stack5.<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>(exceptionClass, $stack4)",
+          "location": {
+            "file": "",
+            "class": "spark.Service",
+            "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+            "line": "554"
+          },
+          "stackTrace": [
+            {
+              "class": "spark.Service",
+              "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+              "line": "554"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<spark.Service$1: void <init>(spark.Service,java.lang.Class,spark.ExceptionHandler)> - <java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack4 = new spark.Service$1",
+          "location": {
+            "file": "",
+            "class": "spark.Service",
+            "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+            "line": "547"
+          },
+          "stackTrace": [
+            {
+              "class": "spark.Service",
+              "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+              "line": "547"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "handler := @parameter1: spark.ExceptionHandlerImpl",
+          "location": {
+            "file": "",
+            "class": "spark.ExceptionMapper",
+            "method": "<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "spark.Service",
+              "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+              "line": "554"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(exceptionClass, handler)",
+          "location": {
+            "file": "",
+            "class": "spark.ExceptionMapper",
+            "method": "<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>",
+            "line": "60"
+          },
+          "stackTrace": [
+            {
+              "class": "spark.Service",
+              "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+              "line": "554"
+            },
+            {
+              "class": "spark.ExceptionMapper",
+              "method": "<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>",
+              "line": "60"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>,$stack5 = this.<spark.Service: spark.ExceptionMapper exceptionMapper>,554,SourceNode, path: (<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>, $stack5 = this.<spark.Service: spark.ExceptionMapper exceptionMapper>, 554)) => Node(<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>,this := @this: spark.ExceptionMapper,-1,SimpleNode, path: (<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>, virtualinvoke $stack5.<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>(exceptionClass, $stack4), 554)) => Node(<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>,$stack3 = this.<spark.ExceptionMapper: java.util.Map exceptionMap>,60,SourceNode, path: (<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>, virtualinvoke $stack5.<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>(exceptionClass, $stack4), 554) => (<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>, $stack3 = this.<spark.ExceptionMapper: java.util.Map exceptionMap>, 60)) => Node(<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>,interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(exceptionClass, handler),60,SinkNode, path: (<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>, virtualinvoke $stack5.<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>(exceptionClass, $stack4), 554) => (<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>, interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(exceptionClass, handler), 60)) SINK=>BASE: Node(<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>,$stack4 = new spark.Service$1,547,SourceNode, path: (<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>, specialinvoke $stack4.<spark.Service$1: void <init>(spark.Service,java.lang.Class,spark.ExceptionHandler)>(this, exceptionClass, handler), 547)) => Node(<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>,handler := @parameter1: spark.ExceptionHandlerImpl,-1,SimpleNode, path: (<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>, virtualinvoke $stack5.<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>(exceptionClass, $stack4), 554)) => Node(<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>,interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(exceptionClass, handler),60,SinkNode, path: (<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>, virtualinvoke $stack5.<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>(exceptionClass, $stack4), 554) => (<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>, interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(exceptionClass, handler), 60))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = new spark.Service$1",
+          "location": {
+            "file": "",
+            "class": "spark.Service",
+            "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+            "line": 547
+          },
+          "stackTrace": [
+            {
+              "class": "spark.Service",
+              "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+              "line": 547
+            },
+            {
+              "class": "spark.ExceptionMapper",
+              "method": "<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>",
+              "line": -1
+            },
+            {
+              "class": "spark.ExceptionMapper",
+              "method": "<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>",
+              "line": 60
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack5 = this.<spark.Service: spark.ExceptionMapper exceptionMapper>",
+          "location": {
+            "file": "",
+            "class": "spark.Service",
+            "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+            "line": 554
+          },
+          "stackTrace": [
+            {
+              "class": "spark.Service",
+              "method": "<spark.Service: void exception(java.lang.Class,spark.ExceptionHandler)>",
+              "line": 554
+            },
+            {
+              "class": "spark.ExceptionMapper",
+              "method": "<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>",
+              "line": -1
+            },
+            {
+              "class": "spark.ExceptionMapper",
+              "method": "<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>",
+              "line": 60
+            },
+            {
+              "class": "spark.ExceptionMapper",
+              "method": "<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>",
+              "line": 60
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "interfaceinvoke $stack3.<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>(exceptionClass, handler)",
+          "location": {
+            "file": "",
+            "class": "spark.ExceptionMapper",
+            "method": "<spark.ExceptionMapper: void map(java.lang.Class,spark.ExceptionHandlerImpl)>",
+            "line": 60
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<org.slf4j.Logger: void debug(java.lang.String,java.lang.Throwable)> - <org.slf4j.Logger: void debug(java.lang.String,java.lang.Throwable)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack103 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeTripLibrary",
+            "method": "<org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeTripLibrary: org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.BlockDescriptor getTripDescriptorAsBlockDescriptor(org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.MonitoredResult,com.google.transit.realtime.GtfsRealtime$TripDescriptor,long)>",
+            "line": "556"
+          },
+          "stackTrace": [
+            {
+              "class": "org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeTripLibrary",
+              "method": "<org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeTripLibrary: org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.BlockDescriptor getTripDescriptorAsBlockDescriptor(org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.MonitoredResult,com.google.transit.realtime.GtfsRealtime$TripDescriptor,long)>",
+              "line": "507"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "interfaceinvoke $stack105.<org.slf4j.Logger: void debug(java.lang.String,java.lang.Throwable)>($stack109, $stack103)",
+          "location": {
+            "file": "",
+            "class": "org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeTripLibrary",
+            "method": "<org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeTripLibrary: org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.BlockDescriptor getTripDescriptorAsBlockDescriptor(org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.MonitoredResult,com.google.transit.realtime.GtfsRealtime$TripDescriptor,long)>",
+            "line": "507"
+          },
+          "stackTrace": [
+            {
+              "class": "org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeTripLibrary",
+              "method": "<org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeTripLibrary: org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.BlockDescriptor getTripDescriptorAsBlockDescriptor(org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.MonitoredResult,com.google.transit.realtime.GtfsRealtime$TripDescriptor,long)>",
+              "line": "507"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

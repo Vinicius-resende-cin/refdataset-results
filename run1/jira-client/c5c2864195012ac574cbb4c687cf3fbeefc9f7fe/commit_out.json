@@ -1,0 +1,187 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<java.io.BufferedReader: java.lang.String readLine()> - <net.rcarz.jiraclient.RestException: void <init>(java.lang.String,int,java.lang.String,org.apache.http.Header[])>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack29 = virtualinvoke $u3.<java.io.BufferedReader: java.lang.String readLine()>()",
+          "location": {
+            "file": "",
+            "class": "net.rcarz.jiraclient.RestClient",
+            "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+            "line": "157"
+          },
+          "stackTrace": [
+            {
+              "class": "net.rcarz.jiraclient.RestClient",
+              "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+              "line": "157"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$u0 = new java.lang.StringBuilder",
+          "location": {
+            "file": "",
+            "class": "net.rcarz.jiraclient.RestClient",
+            "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+            "line": "132"
+          },
+          "stackTrace": [
+            {
+              "class": "net.rcarz.jiraclient.RestClient",
+              "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+              "line": "132"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack22 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.String toString()>()",
+          "location": {
+            "file": "",
+            "class": "net.rcarz.jiraclient.RestClient",
+            "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+            "line": "171"
+          },
+          "stackTrace": [
+            {
+              "class": "net.rcarz.jiraclient.RestClient",
+              "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+              "line": "171"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke $u4.<net.rcarz.jiraclient.RestException: void <init>(java.lang.String,int,java.lang.String,org.apache.http.Header[])>($stack24, $stack23, $stack22, $stack21)",
+          "location": {
+            "file": "",
+            "class": "net.rcarz.jiraclient.RestClient",
+            "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+            "line": "171"
+          },
+          "stackTrace": [
+            {
+              "class": "net.rcarz.jiraclient.RestClient",
+              "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+              "line": "171"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<java.io.BufferedReader: java.lang.String readLine()> - <net.rcarz.jiraclient.RestException: java.lang.String result>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack29 = virtualinvoke $u3.<java.io.BufferedReader: java.lang.String readLine()>()",
+          "location": {
+            "file": "",
+            "class": "net.rcarz.jiraclient.RestClient",
+            "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+            "line": "157"
+          },
+          "stackTrace": [
+            {
+              "class": "net.rcarz.jiraclient.RestClient",
+              "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+              "line": "157"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$u0 = new java.lang.StringBuilder",
+          "location": {
+            "file": "",
+            "class": "net.rcarz.jiraclient.RestClient",
+            "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+            "line": "132"
+          },
+          "stackTrace": [
+            {
+              "class": "net.rcarz.jiraclient.RestClient",
+              "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+              "line": "132"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack22 = virtualinvoke $u0.<java.lang.StringBuilder: java.lang.String toString()>()",
+          "location": {
+            "file": "",
+            "class": "net.rcarz.jiraclient.RestClient",
+            "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+            "line": "171"
+          },
+          "stackTrace": [
+            {
+              "class": "net.rcarz.jiraclient.RestClient",
+              "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+              "line": "171"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "result := @parameter2: java.lang.String",
+          "location": {
+            "file": "",
+            "class": "net.rcarz.jiraclient.RestException",
+            "method": "<net.rcarz.jiraclient.RestException: void <init>(java.lang.String,int,java.lang.String,org.apache.http.Header[])>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "net.rcarz.jiraclient.RestClient",
+              "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+              "line": "171"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<net.rcarz.jiraclient.RestException: java.lang.String result> = result",
+          "location": {
+            "file": "",
+            "class": "net.rcarz.jiraclient.RestException",
+            "method": "<net.rcarz.jiraclient.RestException: void <init>(java.lang.String,int,java.lang.String,org.apache.http.Header[])>",
+            "line": "37"
+          },
+          "stackTrace": [
+            {
+              "class": "net.rcarz.jiraclient.RestClient",
+              "method": "<net.rcarz.jiraclient.RestClient: net.sf.json.JSON request(org.apache.http.client.methods.HttpRequestBase)>",
+              "line": "171"
+            },
+            {
+              "class": "net.rcarz.jiraclient.RestException",
+              "method": "<net.rcarz.jiraclient.RestException: void <init>(java.lang.String,int,java.lang.String,org.apache.http.Header[])>",
+              "line": "37"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

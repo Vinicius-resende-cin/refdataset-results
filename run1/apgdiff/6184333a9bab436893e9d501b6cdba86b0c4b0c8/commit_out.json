@@ -1,0 +1,392 @@
+[
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "l0.<cz.startnet.utils.pgdiff.schema.PgPolicy: java.lang.String tableName> - l0.<cz.startnet.utils.pgdiff.schema.PgPolicy: java.lang.String tableName>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "l0.<cz.startnet.utils.pgdiff.schema.PgPolicy: java.lang.String tableName> = l1",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgPolicy",
+            "method": "setTableName",
+            "line": 39
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 284
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreatePolicyParser",
+              "method": "parse",
+              "line": 85
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgPolicy",
+              "method": "setTableName",
+              "line": 39
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "l0.<cz.startnet.utils.pgdiff.schema.PgPolicy: java.lang.String tableName> = l1",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgPolicy",
+            "method": "setTableName",
+            "line": 39
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 284
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreatePolicyParser",
+              "method": "parse",
+              "line": 85
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgPolicy",
+              "method": "setTableName",
+              "line": 39
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "l0.<cz.startnet.utils.pgdiff.schema.PgTrigger: java.lang.String relationName> - l0.<cz.startnet.utils.pgdiff.schema.PgTrigger: java.lang.String relationName>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "l0.<cz.startnet.utils.pgdiff.schema.PgTrigger: java.lang.String relationName> = l1",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgTrigger",
+            "method": "setRelationName",
+            "line": 387
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 263
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreateTriggerParser",
+              "method": "parseDisable",
+              "line": 152
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgTrigger",
+              "method": "setRelationName",
+              "line": 387
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "l0.<cz.startnet.utils.pgdiff.schema.PgTrigger: java.lang.String relationName> = l1",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgTrigger",
+            "method": "setRelationName",
+            "line": 387
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 263
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreateTriggerParser",
+              "method": "parseDisable",
+              "line": 152
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgTrigger",
+              "method": "setRelationName",
+              "line": 387
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "PgRelation.<cz.startnet.utils.pgdiff.schema.PgRelation: java.lang.String clusterIndexName> - PgRelation.<cz.startnet.utils.pgdiff.schema.PgRelation: java.lang.String clusterIndexName>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "PgRelation.<cz.startnet.utils.pgdiff.schema.PgRelation: java.lang.String clusterIndexName> = null",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgRelation",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 286
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreateRuleParser",
+              "method": "parse",
+              "line": 37
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgRule",
+              "method": "<init>",
+              "line": 35
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "PgRelation.<cz.startnet.utils.pgdiff.schema.PgRelation: java.lang.String clusterIndexName> = null",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgRelation",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 286
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreateRuleParser",
+              "method": "parse",
+              "line": 37
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgRule",
+              "method": "<init>",
+              "line": 35
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "l0.<cz.startnet.utils.pgdiff.schema.PgPolicy: java.lang.String tableName> - l0.<cz.startnet.utils.pgdiff.schema.PgPolicy: java.lang.String tableName>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "l0.<cz.startnet.utils.pgdiff.schema.PgPolicy: java.lang.String tableName> = l1",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgPolicy",
+            "method": "setTableName",
+            "line": 39
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 284
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreatePolicyParser",
+              "method": "parse",
+              "line": 85
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgPolicy",
+              "method": "setTableName",
+              "line": 39
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "l0.<cz.startnet.utils.pgdiff.schema.PgPolicy: java.lang.String tableName> = l1",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgPolicy",
+            "method": "setTableName",
+            "line": 39
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 284
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreatePolicyParser",
+              "method": "parse",
+              "line": 85
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgPolicy",
+              "method": "setTableName",
+              "line": 39
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "l0.<cz.startnet.utils.pgdiff.schema.PgTrigger: java.lang.String relationName> - l0.<cz.startnet.utils.pgdiff.schema.PgTrigger: java.lang.String relationName>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "l0.<cz.startnet.utils.pgdiff.schema.PgTrigger: java.lang.String relationName> = l1",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgTrigger",
+            "method": "setRelationName",
+            "line": 387
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 263
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreateTriggerParser",
+              "method": "parseDisable",
+              "line": 152
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgTrigger",
+              "method": "setRelationName",
+              "line": 387
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "l0.<cz.startnet.utils.pgdiff.schema.PgTrigger: java.lang.String relationName> = l1",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgTrigger",
+            "method": "setRelationName",
+            "line": 387
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 263
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreateTriggerParser",
+              "method": "parseDisable",
+              "line": 152
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgTrigger",
+              "method": "setRelationName",
+              "line": 387
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "PgRelation.<cz.startnet.utils.pgdiff.schema.PgRelation: java.lang.String clusterIndexName> - PgRelation.<cz.startnet.utils.pgdiff.schema.PgRelation: java.lang.String clusterIndexName>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "PgRelation.<cz.startnet.utils.pgdiff.schema.PgRelation: java.lang.String clusterIndexName> = null",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgRelation",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 286
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreateRuleParser",
+              "method": "parse",
+              "line": 37
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgRule",
+              "method": "<init>",
+              "line": 35
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "PgRelation.<cz.startnet.utils.pgdiff.schema.PgRelation: java.lang.String clusterIndexName> = null",
+          "location": {
+            "file": "",
+            "class": "cz.startnet.utils.pgdiff.schema.PgRelation",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "cz.startnet.utils.pgdiff.loader.PgDumpLoader",
+              "method": "loadDatabaseSchema",
+              "line": 286
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.parsers.CreateRuleParser",
+              "method": "parse",
+              "line": 37
+            },
+            {
+              "class": "cz.startnet.utils.pgdiff.schema.PgRule",
+              "method": "<init>",
+              "line": 35
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

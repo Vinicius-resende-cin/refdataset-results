@@ -1,0 +1,298 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<io.swagger.v3.parser.util.OpenAPIDeserializer$Location: void <init>(java.lang.String,java.lang.String)> - <java.lang.Object: void <init>()>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack3 = new io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+            "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+            "line": "3075"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: io.swagger.v3.oas.models.media.Schema getSchema(com.fasterxml.jackson.databind.node.ObjectNode,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "2195"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+              "line": "3075"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+            "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$Location: void <init>(java.lang.String,java.lang.String)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: io.swagger.v3.oas.models.media.Schema getSchema(com.fasterxml.jackson.databind.node.ObjectNode,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "2064"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: com.fasterxml.jackson.databind.node.ArrayNode getArray(java.lang.String,com.fasterxml.jackson.databind.node.ObjectNode,boolean,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "1327"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void missing(java.lang.String,java.lang.String)>",
+              "line": "3071"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+            "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$Location: void <init>(java.lang.String,java.lang.String)>",
+            "line": "3163"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: io.swagger.v3.oas.models.media.Schema getSchema(com.fasterxml.jackson.databind.node.ObjectNode,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "2064"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: com.fasterxml.jackson.databind.node.ArrayNode getArray(java.lang.String,com.fasterxml.jackson.databind.node.ObjectNode,boolean,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "1327"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void missing(java.lang.String,java.lang.String)>",
+              "line": "3071"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$Location: void <init>(java.lang.String,java.lang.String)>",
+              "line": "3163"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<io.swagger.v3.parser.util.OpenAPIDeserializer$Location: void <init>(java.lang.String,java.lang.String)> - <java.util.List: boolean add(java.lang.Object)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack3 = new io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+            "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+            "line": "3075"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: io.swagger.v3.oas.models.media.Schema getSchema(com.fasterxml.jackson.databind.node.ObjectNode,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "2195"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+              "line": "3075"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "interfaceinvoke $stack4.<java.util.List: boolean add(java.lang.Object)>($stack3)",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+            "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+            "line": "3075"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: io.swagger.v3.oas.models.media.Schema getSchema(com.fasterxml.jackson.databind.node.ObjectNode,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "2195"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+              "line": "3075"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<io.swagger.v3.parser.util.OpenAPIDeserializer$Location: void <init>(java.lang.String,java.lang.String)> - <java.lang.Object: void <init>()>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack3 = new io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+            "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+            "line": "3075"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: io.swagger.v3.oas.models.media.Schema getSchema(com.fasterxml.jackson.databind.node.ObjectNode,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "2195"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+              "line": "3075"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+            "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$Location: void <init>(java.lang.String,java.lang.String)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: io.swagger.v3.oas.models.media.Schema getSchema(com.fasterxml.jackson.databind.node.ObjectNode,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "2064"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: com.fasterxml.jackson.databind.node.ArrayNode getArray(java.lang.String,com.fasterxml.jackson.databind.node.ObjectNode,boolean,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "1327"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void missing(java.lang.String,java.lang.String)>",
+              "line": "3071"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+            "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$Location: void <init>(java.lang.String,java.lang.String)>",
+            "line": "3163"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: io.swagger.v3.oas.models.media.Schema getSchema(com.fasterxml.jackson.databind.node.ObjectNode,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "2064"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: com.fasterxml.jackson.databind.node.ArrayNode getArray(java.lang.String,com.fasterxml.jackson.databind.node.ObjectNode,boolean,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "1327"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void missing(java.lang.String,java.lang.String)>",
+              "line": "3071"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$Location: void <init>(java.lang.String,java.lang.String)>",
+              "line": "3163"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<io.swagger.v3.parser.util.OpenAPIDeserializer$Location: void <init>(java.lang.String,java.lang.String)> - <java.util.List: boolean add(java.lang.Object)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack3 = new io.swagger.v3.parser.util.OpenAPIDeserializer$Location",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+            "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+            "line": "3075"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: io.swagger.v3.oas.models.media.Schema getSchema(com.fasterxml.jackson.databind.node.ObjectNode,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "2195"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+              "line": "3075"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "interfaceinvoke $stack4.<java.util.List: boolean add(java.lang.Object)>($stack3)",
+          "location": {
+            "file": "",
+            "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+            "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+            "line": "3075"
+          },
+          "stackTrace": [
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer: io.swagger.v3.oas.models.media.Schema getSchema(com.fasterxml.jackson.databind.node.ObjectNode,java.lang.String,io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult)>",
+              "line": "2195"
+            },
+            {
+              "class": "io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult",
+              "method": "<io.swagger.v3.parser.util.OpenAPIDeserializer$ParseResult: void warning(java.lang.String,java.lang.String)>",
+              "line": "3075"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

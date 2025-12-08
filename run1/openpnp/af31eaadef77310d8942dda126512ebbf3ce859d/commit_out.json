@@ -1,0 +1,112 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<java.util.Set: boolean add(java.lang.Object)> - <java.util.Set: boolean add(java.lang.Object)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack1 = <org.openpnp.vision.pipeline.ui.CvPipelineEditor: java.util.Set stageClasses>",
+          "location": {
+            "file": "",
+            "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+            "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void registerStageClass(java.lang.Class)>",
+            "line": "204"
+          },
+          "stackTrace": [
+            {
+              "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+              "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void <clinit>()>",
+              "line": "90"
+            },
+            {
+              "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+              "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void registerStageClass(java.lang.Class)>",
+              "line": "204"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "interfaceinvoke $stack1.<java.util.Set: boolean add(java.lang.Object)>(cls)",
+          "location": {
+            "file": "",
+            "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+            "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void registerStageClass(java.lang.Class)>",
+            "line": "204"
+          },
+          "stackTrace": [
+            {
+              "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+              "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void <clinit>()>",
+              "line": "90"
+            },
+            {
+              "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+              "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void registerStageClass(java.lang.Class)>",
+              "line": "204"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<java.util.Set: boolean add(java.lang.Object)> - <java.util.Set: boolean add(java.lang.Object)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack1 = <org.openpnp.vision.pipeline.ui.CvPipelineEditor: java.util.Set stageClasses>",
+          "location": {
+            "file": "",
+            "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+            "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void registerStageClass(java.lang.Class)>",
+            "line": "204"
+          },
+          "stackTrace": [
+            {
+              "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+              "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void <clinit>()>",
+              "line": "90"
+            },
+            {
+              "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+              "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void registerStageClass(java.lang.Class)>",
+              "line": "204"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "interfaceinvoke $stack1.<java.util.Set: boolean add(java.lang.Object)>(cls)",
+          "location": {
+            "file": "",
+            "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+            "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void registerStageClass(java.lang.Class)>",
+            "line": "204"
+          },
+          "stackTrace": [
+            {
+              "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+              "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void <clinit>()>",
+              "line": "90"
+            },
+            {
+              "class": "org.openpnp.vision.pipeline.ui.CvPipelineEditor",
+              "method": "<org.openpnp.vision.pipeline.ui.CvPipelineEditor: void registerStageClass(java.lang.Class)>",
+              "line": "204"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,472 @@
+[
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "this.<loci.formats.in.GelReader: loci.formats.tiff.IFDList ifds> - this.<loci.formats.in.GelReader: loci.formats.tiff.IFDList ifds>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "this.<loci.formats.in.GelReader: loci.formats.tiff.IFDList ifds> = $stack13",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.GelReader",
+            "method": "initMetadata",
+            "line": 142
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.GelReader",
+              "method": "initMetadata",
+              "line": 142
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "this.<loci.formats.in.GelReader: loci.formats.tiff.IFDList ifds> = $stack13",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.GelReader",
+            "method": "initMetadata",
+            "line": 142
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.GelReader",
+              "method": "initMetadata",
+              "line": 142
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "this.<loci.formats.in.GelReader: loci.formats.tiff.IFDList ifds> - this.<loci.formats.in.GelReader: loci.formats.tiff.IFDList ifds>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "this.<loci.formats.in.GelReader: loci.formats.tiff.IFDList ifds> = $stack13",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.GelReader",
+            "method": "initMetadata",
+            "line": 142
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.GelReader",
+              "method": "initMetadata",
+              "line": 142
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "this.<loci.formats.in.GelReader: loci.formats.tiff.IFDList ifds> = $stack13",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.GelReader",
+            "method": "initMetadata",
+            "line": 142
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.GelReader",
+              "method": "initMetadata",
+              "line": 142
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> - ArrayList.<java.util.ArrayList: java.lang.Object[] elementData>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.ArrayList",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            },
+            {
+              "class": "loci.formats.tiff.IFDList",
+              "method": "<init>",
+              "line": 42
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.ArrayList",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            },
+            {
+              "class": "loci.formats.tiff.IFDList",
+              "method": "<init>",
+              "line": 42
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u3 - $u3",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u3 = new loci.formats.tiff.IFDList",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 456
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u3 = new loci.formats.tiff.IFDList",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 456
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "allIFDs - allIFDs",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "allIFDs = $u3",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 456
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "allIFDs = $u3",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 456
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "ifd - ifd",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "ifd = (loci.formats.tiff.IFD) $stack334",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 457
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 457
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "ifd = (loci.formats.tiff.IFD) $stack334",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 457
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 457
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> - ArrayList.<java.util.ArrayList: java.lang.Object[] elementData>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.ArrayList",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            },
+            {
+              "class": "loci.formats.tiff.IFDList",
+              "method": "<init>",
+              "line": 42
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "ArrayList.<java.util.ArrayList: java.lang.Object[] elementData> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.ArrayList",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            },
+            {
+              "class": "loci.formats.tiff.IFDList",
+              "method": "<init>",
+              "line": 42
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u3 - $u3",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u3 = new loci.formats.tiff.IFDList",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 456
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u3 = new loci.formats.tiff.IFDList",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 456
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "allIFDs - allIFDs",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "allIFDs = $u3",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 456
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "allIFDs = $u3",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 456
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 456
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "ifd - ifd",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "ifd = (loci.formats.tiff.IFD) $stack334",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 457
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 457
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "ifd = (loci.formats.tiff.IFD) $stack334",
+          "location": {
+            "file": "",
+            "class": "loci.formats.in.MinimalTiffReader",
+            "method": "initFile",
+            "line": 457
+          },
+          "stackTrace": [
+            {
+              "class": "loci.formats.in.MinimalTiffReader",
+              "method": "initFile",
+              "line": 457
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

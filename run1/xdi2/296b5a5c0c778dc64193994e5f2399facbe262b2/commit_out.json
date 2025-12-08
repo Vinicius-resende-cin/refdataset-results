@@ -1,0 +1,182 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: xdi2.core.Graph getSignatureGraph()> - <xdi2.core.ContextNode: xdi2.core.ContextNode getDeepContextNode(xdi2.core.xri3.XDI3Segment)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack1 = this.<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: xdi2.core.Graph signatureGraph>",
+          "location": {
+            "file": "",
+            "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+            "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: xdi2.core.Graph getSignatureGraph()>",
+            "line": "106"
+          },
+          "stackTrace": [
+            {
+              "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+              "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+              "line": "67"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = virtualinvoke this.<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: xdi2.core.Graph getSignatureGraph()>()",
+          "location": {
+            "file": "",
+            "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+            "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+            "line": "67"
+          },
+          "stackTrace": [
+            {
+              "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+              "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+              "line": "67"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack12 = staticinvoke <xdi2.core.features.nodetypes.XdiLocalRoot: xdi2.core.features.nodetypes.XdiLocalRoot findLocalRoot(xdi2.core.Graph)>($stack11)",
+          "location": {
+            "file": "",
+            "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+            "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+            "line": "67"
+          },
+          "stackTrace": [
+            {
+              "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+              "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+              "line": "67"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "senderPeerRoot = virtualinvoke $stack12.<xdi2.core.features.nodetypes.XdiLocalRoot: xdi2.core.features.nodetypes.XdiPeerRoot findPeerRoot(xdi2.core.xri3.XDI3Segment,boolean)>(senderXri, 0)",
+          "location": {
+            "file": "",
+            "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+            "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+            "line": "67"
+          },
+          "stackTrace": [
+            {
+              "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+              "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+              "line": "67"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack16 = virtualinvoke senderPeerRoot.<xdi2.core.features.nodetypes.XdiPeerRoot: xdi2.core.ContextNode getContextNode()>()",
+          "location": {
+            "file": "",
+            "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+            "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+            "line": "73"
+          },
+          "stackTrace": [
+            {
+              "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+              "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+              "line": "73"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack17 = interfaceinvoke $stack16.<xdi2.core.ContextNode: xdi2.core.ContextNode getDeepContextNode(xdi2.core.xri3.XDI3Segment)>($stack15)",
+          "location": {
+            "file": "",
+            "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+            "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+            "line": "73"
+          },
+          "stackTrace": [
+            {
+              "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+              "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+              "line": "73"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<xdi2.core.features.nodetypes.XdiLocalRoot: xdi2.core.features.nodetypes.XdiPeerRoot findPeerRoot(xdi2.core.xri3.XDI3Segment,boolean)> - <xdi2.core.ContextNode: xdi2.core.ContextNode getDeepContextNode(xdi2.core.xri3.XDI3Segment)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "senderPeerRoot = virtualinvoke $stack12.<xdi2.core.features.nodetypes.XdiLocalRoot: xdi2.core.features.nodetypes.XdiPeerRoot findPeerRoot(xdi2.core.xri3.XDI3Segment,boolean)>(senderXri, 0)",
+          "location": {
+            "file": "",
+            "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+            "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+            "line": "67"
+          },
+          "stackTrace": [
+            {
+              "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+              "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+              "line": "67"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack16 = virtualinvoke senderPeerRoot.<xdi2.core.features.nodetypes.XdiPeerRoot: xdi2.core.ContextNode getContextNode()>()",
+          "location": {
+            "file": "",
+            "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+            "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+            "line": "73"
+          },
+          "stackTrace": [
+            {
+              "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+              "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+              "line": "73"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack17 = interfaceinvoke $stack16.<xdi2.core.ContextNode: xdi2.core.ContextNode getDeepContextNode(xdi2.core.xri3.XDI3Segment)>($stack15)",
+          "location": {
+            "file": "",
+            "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+            "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+            "line": "73"
+          },
+          "stackTrace": [
+            {
+              "class": "xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator",
+              "method": "<xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator: java.security.PublicKey getPublicKey(xdi2.messaging.Message)>",
+              "line": "73"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,483 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<org.apache.commons.cli.CommandLine: boolean hasOption(java.lang.String)> - <org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator build()>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "commandLine = null",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": "70"
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": "85"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "configFileName = virtualinvoke commandLine.<org.apache.commons.cli.CommandLine: java.lang.String getOptionValue(java.lang.String)>('c')",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": "100"
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": "100"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack66 = virtualinvoke $u2.<org.unigram.docvalidator.ConfigurationLoader: org.unigram.docvalidator.util.DVResource loadConfiguration(java.lang.String)>(configFileName)",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": "107"
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": "107"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack49 = virtualinvoke $u3.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResource(org.unigram.docvalidator.util.DVResource)>($stack66)",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": "123"
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": "123"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack50 = virtualinvoke $stack49.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResultDistributor(org.unigram.docvalidator.util.ResultDistributor)>($r1)",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": "124"
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": "124"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack54 = virtualinvoke $stack50.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator build()>()",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": "124"
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": "124"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<org.apache.commons.cli.CommandLine: boolean hasOption(java.lang.String)> - <org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResource(org.unigram.docvalidator.util.DVResource)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "commandLine = null",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": "70"
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": "85"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "configFileName = virtualinvoke commandLine.<org.apache.commons.cli.CommandLine: java.lang.String getOptionValue(java.lang.String)>('c')",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": "100"
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": "100"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack66 = virtualinvoke $u2.<org.unigram.docvalidator.ConfigurationLoader: org.unigram.docvalidator.util.DVResource loadConfiguration(java.lang.String)>(configFileName)",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": "107"
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": "107"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack49 = virtualinvoke $u3.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResource(org.unigram.docvalidator.util.DVResource)>($stack66)",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": "123"
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": "123"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,commandLine = null,70,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack39 = virtualinvoke commandLine.<org.apache.commons.cli.CommandLine: boolean hasOption(java.lang.String)>('h'), 85)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,configFileName = virtualinvoke commandLine.<org.apache.commons.cli.CommandLine: java.lang.String getOptionValue(java.lang.String)>('c'),100,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, configFileName = virtualinvoke commandLine.<org.apache.commons.cli.CommandLine: java.lang.String getOptionValue(java.lang.String)>('c'), 100)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack66 = virtualinvoke $u2.<org.unigram.docvalidator.ConfigurationLoader: org.unigram.docvalidator.util.DVResource loadConfiguration(java.lang.String)>(configFileName),107,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack66 = virtualinvoke $u2.<org.unigram.docvalidator.ConfigurationLoader: org.unigram.docvalidator.util.DVResource loadConfiguration(java.lang.String)>(configFileName), 107)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack49 = virtualinvoke $u3.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResource(org.unigram.docvalidator.util.DVResource)>($stack66),123,SimpleNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack49 = virtualinvoke $u3.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResource(org.unigram.docvalidator.util.DVResource)>($stack66), 123)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack50 = virtualinvoke $stack49.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResultDistributor(org.unigram.docvalidator.util.ResultDistributor)>($r1),124,SimpleNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack50 = virtualinvoke $stack49.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResultDistributor(org.unigram.docvalidator.util.ResultDistributor)>($r1), 124)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack54 = virtualinvoke $stack50.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator build()>(),124,SimpleNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack54 = virtualinvoke $stack50.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator build()>(), 124)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62),126,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62), 126)) SINK=>BASE: Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack49 = virtualinvoke $u3.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResource(org.unigram.docvalidator.util.DVResource)>($stack66),123,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack49 = virtualinvoke $u3.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResource(org.unigram.docvalidator.util.DVResource)>($stack66), 123)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack50 = virtualinvoke $stack49.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResultDistributor(org.unigram.docvalidator.util.ResultDistributor)>($r1),124,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack50 = virtualinvoke $stack49.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResultDistributor(org.unigram.docvalidator.util.ResultDistributor)>($r1), 124)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack54 = virtualinvoke $stack50.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator build()>(),124,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack54 = virtualinvoke $stack50.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator build()>(), 124)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62),126,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62), 126))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack49 = virtualinvoke $u3.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResource(org.unigram.docvalidator.util.DVResource)>($stack66)",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": 123
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 123
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 124
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 124
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 126
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "commandLine = null",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": 70
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 70
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 100
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 107
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 123
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 124
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 124
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 126
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62)",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": 126
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$u3 = new org.unigram.docvalidator.validator.DocumentValidator$Builder,121,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, specialinvoke $u3.<org.unigram.docvalidator.validator.DocumentValidator$Builder: void <init>()>(), 121)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack49 = virtualinvoke $u3.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResource(org.unigram.docvalidator.util.DVResource)>($stack66),123,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack49 = virtualinvoke $u3.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResource(org.unigram.docvalidator.util.DVResource)>($stack66), 123)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack50 = virtualinvoke $stack49.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResultDistributor(org.unigram.docvalidator.util.ResultDistributor)>($r1),124,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack50 = virtualinvoke $stack49.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResultDistributor(org.unigram.docvalidator.util.ResultDistributor)>($r1), 124)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack54 = virtualinvoke $stack50.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator build()>(),124,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack54 = virtualinvoke $stack50.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator build()>(), 124)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62),126,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62), 126)) SINK=>BASE: Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,commandLine = null,70,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack39 = virtualinvoke commandLine.<org.apache.commons.cli.CommandLine: boolean hasOption(java.lang.String)>('h'), 85)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,inputFileNames = virtualinvoke commandLine.<org.apache.commons.cli.CommandLine: java.lang.String[] getOptionValues(java.lang.String)>('i'),97,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, inputFileNames = virtualinvoke commandLine.<org.apache.commons.cli.CommandLine: java.lang.String[] getOptionValues(java.lang.String)>('i'), 97)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack62 = staticinvoke <org.unigram.docvalidator.DocumentGenerator: org.unigram.docvalidator.store.Document generate(java.lang.String[],org.unigram.docvalidator.util.DVResource,java.lang.String)>(inputFileNames, $stack66, e),114,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack62 = staticinvoke <org.unigram.docvalidator.DocumentGenerator: org.unigram.docvalidator.store.Document generate(java.lang.String[],org.unigram.docvalidator.util.DVResource,java.lang.String)>(inputFileNames, $stack66, e), 114)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62),126,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62), 126))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "commandLine = null",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": 70
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 70
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 97
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 114
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 126
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u3 = new org.unigram.docvalidator.validator.DocumentValidator$Builder",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": 121
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 121
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 123
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 124
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 124
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 126
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62)",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": 126
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$u4 = new org.unigram.docvalidator.util.DefaultResultDistributor,122,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, specialinvoke $u4.<org.unigram.docvalidator.util.DefaultResultDistributor: void <init>(java.io.PrintStream)>($stack48), 122)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$r1 = (org.unigram.docvalidator.util.ResultDistributor) $u4,-1,SimpleNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $r1 = (org.unigram.docvalidator.util.ResultDistributor) $u4, -1)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack50 = virtualinvoke $stack49.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResultDistributor(org.unigram.docvalidator.util.ResultDistributor)>($r1),124,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack50 = virtualinvoke $stack49.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator$Builder setResultDistributor(org.unigram.docvalidator.util.ResultDistributor)>($r1), 124)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack54 = virtualinvoke $stack50.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator build()>(),124,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack54 = virtualinvoke $stack50.<org.unigram.docvalidator.validator.DocumentValidator$Builder: org.unigram.docvalidator.validator.DocumentValidator build()>(), 124)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62),126,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62), 126)) SINK=>BASE: Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,commandLine = null,70,SourceNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack39 = virtualinvoke commandLine.<org.apache.commons.cli.CommandLine: boolean hasOption(java.lang.String)>('h'), 85)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,inputFileNames = virtualinvoke commandLine.<org.apache.commons.cli.CommandLine: java.lang.String[] getOptionValues(java.lang.String)>('i'),97,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, inputFileNames = virtualinvoke commandLine.<org.apache.commons.cli.CommandLine: java.lang.String[] getOptionValues(java.lang.String)>('i'), 97)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,$stack62 = staticinvoke <org.unigram.docvalidator.DocumentGenerator: org.unigram.docvalidator.store.Document generate(java.lang.String[],org.unigram.docvalidator.util.DVResource,java.lang.String)>(inputFileNames, $stack66, e),114,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, $stack62 = staticinvoke <org.unigram.docvalidator.DocumentGenerator: org.unigram.docvalidator.store.Document generate(java.lang.String[],org.unigram.docvalidator.util.DVResource,java.lang.String)>(inputFileNames, $stack66, e), 114)) => Node(<org.unigram.docvalidator.Main: void main(java.lang.String[])>,virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62),126,SinkNode, path: (<org.unigram.docvalidator.Main: void main(java.lang.String[])>, virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62), 126))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "commandLine = null",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": 70
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 70
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 97
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 114
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 126
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u4 = new org.unigram.docvalidator.util.DefaultResultDistributor",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": 122
+          },
+          "stackTrace": [
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 122
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": -1
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 124
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 124
+            },
+            {
+              "class": "org.unigram.docvalidator.Main",
+              "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+              "line": 126
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke $stack54.<org.unigram.docvalidator.validator.DocumentValidator: java.util.List check(org.unigram.docvalidator.store.Document)>($stack62)",
+          "location": {
+            "file": "",
+            "class": "org.unigram.docvalidator.Main",
+            "method": "<org.unigram.docvalidator.Main: void main(java.lang.String[])>",
+            "line": 126
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,797 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(),66,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, $stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(), 66)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e),14,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14)) SINK=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack16 := @caughtexception,58,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, e = $stack16, 58)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,e := @parameter1: java.lang.Throwable,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e),14,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack16 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 58
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 58
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 14
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>()",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 66
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 66
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 14
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e)",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.exception.SCIMDataValidationException",
+            "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+            "line": 14
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(),66,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, $stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(), 66)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause),81,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81)) SINK=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack16 := @caughtexception,58,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, e = $stack16, 58)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,e := @parameter1: java.lang.Throwable,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,e := @parameter1: java.lang.Throwable,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,cause := @parameter1: java.lang.Throwable,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause),81,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack16 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 58
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 58
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 81
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>()",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 66
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 66
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 81
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause)",
+          "location": {
+            "file": "",
+            "class": "java.lang.RuntimeException",
+            "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+            "line": 81
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(),66,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, $stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(), 66)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e),35,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35)) SINK=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack16 := @caughtexception,58,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, e = $stack16, 58)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,e := @parameter1: java.lang.Throwable,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,e := @parameter1: java.lang.Throwable,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e),35,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack16 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 58
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 58
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 35
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>()",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 66
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 66
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 35
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e)",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.exception.SCIMException",
+            "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+            "line": 35
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(),66,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, $stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(), 66)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35)) => Node(<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81)) => Node(<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String,java.lang.Throwable)>(message, cause),85,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81) => (<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 85)) SINK=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack16 := @caughtexception,58,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, e = $stack16, 58)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,e := @parameter1: java.lang.Throwable,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,e := @parameter1: java.lang.Throwable,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,cause := @parameter1: java.lang.Throwable,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35)) => Node(<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>,cause := @parameter1: java.lang.Throwable,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81)) => Node(<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String,java.lang.Throwable)>(message, cause),85,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81) => (<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 85))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack16 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 58
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 58
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 85
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>()",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 66
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 66
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 85
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String,java.lang.Throwable)>(message, cause)",
+          "location": {
+            "file": "",
+            "class": "java.lang.Exception",
+            "method": "<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>",
+            "line": 85
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "unknown - <org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack16 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": "58"
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": "58"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "e := @parameter1: java.lang.Throwable",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.exception.SCIMDataValidationException",
+            "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": "66"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e)",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.exception.SCIMDataValidationException",
+            "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+            "line": "14"
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": "66"
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": "14"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "unknown - <org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack16 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": "58"
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": "58"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16)",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": "66"
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": "66"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "unknown - <java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack16 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": "58"
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": "58"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "e := @parameter1: java.lang.Throwable",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.exception.SCIMDataValidationException",
+            "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": "66"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "e := @parameter1: java.lang.Throwable",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.exception.SCIMException",
+            "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": "66"
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": "14"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e)",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.exception.SCIMException",
+            "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+            "line": "35"
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": "66"
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": "14"
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": "35"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack16 := @caughtexception,58,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, e = $stack16, 58)) => Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$r0 = (java.net.URISyntaxException) $stack16,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, $r0 = (java.net.URISyntaxException) $stack16, -1)) => Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(),66,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, $stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(), 66)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause),81,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81)) SINK=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$u4 = new org.osiam.resources.exception.SCIMDataValidationException,66,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,this := @this: org.osiam.resources.exception.SCIMDataValidationException,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,this := @this: org.osiam.resources.exception.SCIMException,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause),81,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u4 = new org.osiam.resources.exception.SCIMDataValidationException",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 66
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 66
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 81
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack16 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 58
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 58
+            },
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 66
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 81
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause)",
+          "location": {
+            "file": "",
+            "class": "java.lang.RuntimeException",
+            "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+            "line": 81
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack16 := @caughtexception,58,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, e = $stack16, 58)) => Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$r0 = (java.net.URISyntaxException) $stack16,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, $r0 = (java.net.URISyntaxException) $stack16, -1)) => Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(),66,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, $stack18 = virtualinvoke $r0.<java.net.URISyntaxException: java.lang.String getMessage()>(), 66)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35)) => Node(<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>,message := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81)) => Node(<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String,java.lang.Throwable)>(message, cause),85,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81) => (<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 85)) SINK=>BASE: Node(<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>,$u4 = new org.osiam.resources.exception.SCIMDataValidationException,66,SourceNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>,this := @this: org.osiam.resources.exception.SCIMDataValidationException,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66)) => Node(<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>,this := @this: org.osiam.resources.exception.SCIMException,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14)) => Node(<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>,this := @this: java.lang.RuntimeException,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35)) => Node(<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>,this := @this: java.lang.Exception,-1,SimpleNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81)) => Node(<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>,specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String,java.lang.Throwable)>(message, cause),85,SinkNode, path: (<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>, specialinvoke $u4.<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>($stack18, $stack16), 66) => (<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 14) => (<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>(message, e), 35) => (<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 81) => (<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>, specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String,java.lang.Throwable)>(message, cause), 85))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u4 = new org.osiam.resources.exception.SCIMDataValidationException",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 66
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 66
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 85
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack16 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "org.osiam.resources.data.DataURI",
+            "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+            "line": 58
+          },
+          "stackTrace": [
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 58
+            },
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.data.DataURI",
+              "method": "<org.osiam.resources.data.DataURI: void <init>(java.lang.String)>",
+              "line": 66
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMDataValidationException",
+              "method": "<org.osiam.resources.exception.SCIMDataValidationException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "org.osiam.resources.exception.SCIMException",
+              "method": "<org.osiam.resources.exception.SCIMException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.RuntimeException",
+              "method": "<java.lang.RuntimeException: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Exception",
+              "method": "<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>",
+              "line": 85
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<java.lang.Throwable: void <init>(java.lang.String,java.lang.Throwable)>(message, cause)",
+          "location": {
+            "file": "",
+            "class": "java.lang.Exception",
+            "method": "<java.lang.Exception: void <init>(java.lang.String,java.lang.Throwable)>",
+            "line": 85
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,367 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<java.util.TreeSet: void <init>(java.util.Collection)> - <org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCoverImpl: void <init>(java.util.Set,double)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack23 = new java.util.TreeSet",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "197"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "197"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack28 = virtualinvoke $stack23.<java.util.TreeSet: java.lang.Object pollFirst()>()",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "205"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "205"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "e#11 = (org.jgrapht.alg.vertexcover.util.RatioVertex) $stack28",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "205"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "205"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack35 = e#11.<org.jgrapht.alg.vertexcover.util.RatioVertex: java.lang.Object v>",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "229"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "229"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack36 = interfaceinvoke vertexWeightMap.<java.util.Map: java.lang.Object get(java.lang.Object)>($stack35)",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "229"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "229"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack37 = (java.lang.Double) $stack36",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "229"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "229"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack38 = virtualinvoke $stack37.<java.lang.Double: double doubleValue()>()",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "229"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "229"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "weight = weight + $stack38",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "229"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "229"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke $stack27.<org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCoverImpl: void <init>(java.util.Set,double)>($stack14, weight)",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "234"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "234"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<java.util.TreeSet: void <init>(java.util.Collection)> - <org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCoverImpl: double weight>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack23 = new java.util.TreeSet",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "197"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "197"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack28 = virtualinvoke $stack23.<java.util.TreeSet: java.lang.Object pollFirst()>()",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "205"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "205"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "e#11 = (org.jgrapht.alg.vertexcover.util.RatioVertex) $stack28",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "205"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "205"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack35 = e#11.<org.jgrapht.alg.vertexcover.util.RatioVertex: java.lang.Object v>",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "229"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "229"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack36 = interfaceinvoke vertexWeightMap.<java.util.Map: java.lang.Object get(java.lang.Object)>($stack35)",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "229"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "229"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack37 = (java.lang.Double) $stack36",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "229"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "229"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack38 = virtualinvoke $stack37.<java.lang.Double: double doubleValue()>()",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "229"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "229"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "weight = weight + $stack38",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+            "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+            "line": "229"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "229"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "weight := @parameter1: double",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCoverImpl",
+            "method": "<org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCoverImpl: void <init>(java.util.Set,double)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "234"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCoverImpl: double weight> = weight",
+          "location": {
+            "file": "",
+            "class": "org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCoverImpl",
+            "method": "<org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCoverImpl: void <init>(java.util.Set,double)>",
+            "line": "104"
+          },
+          "stackTrace": [
+            {
+              "class": "org.jgrapht.alg.vertexcover.GreedyVCImpl",
+              "method": "<org.jgrapht.alg.vertexcover.GreedyVCImpl: org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCover getVertexCover(org.jgrapht.Graph,java.util.Map)>",
+              "line": "234"
+            },
+            {
+              "class": "org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCoverImpl",
+              "method": "<org.jgrapht.alg.interfaces.MinimumVertexCoverAlgorithm$VertexCoverImpl: void <init>(java.util.Set,double)>",
+              "line": "104"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

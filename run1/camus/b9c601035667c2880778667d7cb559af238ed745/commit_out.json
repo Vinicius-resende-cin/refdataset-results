@@ -1,0 +1,592 @@
+[
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "this.<org.apache.log4j.Hierarchy: boolean emittedNoAppenderWarning> - this.<org.apache.log4j.Hierarchy: boolean emittedNoAppenderWarning>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "this.<org.apache.log4j.Hierarchy: boolean emittedNoAppenderWarning> = 1",
+          "location": {
+            "file": "",
+            "class": "org.apache.log4j.Hierarchy",
+            "method": "emitNoAppenderWarning",
+            "line": 141
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 70
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "error",
+              "line": 322
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "forcedLog",
+              "line": 391
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "callAppenders",
+              "line": 215
+            },
+            {
+              "class": "org.apache.log4j.Hierarchy",
+              "method": "emitNoAppenderWarning",
+              "line": 141
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "this.<org.apache.log4j.Hierarchy: boolean emittedNoAppenderWarning> = 1",
+          "location": {
+            "file": "",
+            "class": "org.apache.log4j.Hierarchy",
+            "method": "emitNoAppenderWarning",
+            "line": 141
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 103
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "error",
+              "line": 305
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "forcedLog",
+              "line": 391
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "callAppenders",
+              "line": 215
+            },
+            {
+              "class": "org.apache.log4j.Hierarchy",
+              "method": "emitNoAppenderWarning",
+              "line": 141
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "StringBuffer.<java.lang.StringBuffer: java.lang.String toStringCache> - StringBuffer.<java.lang.StringBuffer: java.lang.String toStringCache>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "StringBuffer.<java.lang.StringBuffer: java.lang.String toStringCache> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.StringBuffer",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 70
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "error",
+              "line": 322
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "forcedLog",
+              "line": 391
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "callAppenders",
+              "line": 215
+            },
+            {
+              "class": "org.apache.log4j.Hierarchy",
+              "method": "emitNoAppenderWarning",
+              "line": 137
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "StringBuffer.<java.lang.StringBuffer: java.lang.String toStringCache> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.StringBuffer",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 101
+            },
+            {
+              "class": "org.joda.time.DateTime",
+              "method": "<init>",
+              "line": 168
+            },
+            {
+              "class": "org.joda.time.base.BaseDateTime",
+              "method": "<init>",
+              "line": 169
+            },
+            {
+              "class": "org.joda.time.convert.ConverterManager",
+              "method": "getInstantConverter",
+              "line": 165
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "String.<java.lang.String: int hash> - String.<java.lang.String: int hash>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "String.<java.lang.String: int hash> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 71
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "String.<java.lang.String: int hash> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 101
+            },
+            {
+              "class": "org.joda.time.DateTime",
+              "method": "<init>",
+              "line": 168
+            },
+            {
+              "class": "org.joda.time.base.BaseDateTime",
+              "method": "<init>",
+              "line": 169
+            },
+            {
+              "class": "org.joda.time.convert.ConverterManager",
+              "method": "getInstantConverter",
+              "line": 165
+            },
+            {
+              "class": "java.lang.StringBuffer",
+              "method": "toString",
+              "line": 739
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "String.<java.lang.String: int hash> - String.<java.lang.String: int hash>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "String.<java.lang.String: int hash> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 68
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "String.<java.lang.String: int hash> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 101
+            },
+            {
+              "class": "org.joda.time.DateTime",
+              "method": "<init>",
+              "line": 168
+            },
+            {
+              "class": "org.joda.time.base.BaseDateTime",
+              "method": "<init>",
+              "line": 169
+            },
+            {
+              "class": "org.joda.time.convert.ConverterManager",
+              "method": "getInstantConverter",
+              "line": 165
+            },
+            {
+              "class": "java.lang.StringBuffer",
+              "method": "toString",
+              "line": 739
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "this.<org.apache.log4j.Hierarchy: boolean emittedNoAppenderWarning> - this.<org.apache.log4j.Hierarchy: boolean emittedNoAppenderWarning>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "this.<org.apache.log4j.Hierarchy: boolean emittedNoAppenderWarning> = 1",
+          "location": {
+            "file": "",
+            "class": "org.apache.log4j.Hierarchy",
+            "method": "emitNoAppenderWarning",
+            "line": 141
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 70
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "error",
+              "line": 322
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "forcedLog",
+              "line": 391
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "callAppenders",
+              "line": 215
+            },
+            {
+              "class": "org.apache.log4j.Hierarchy",
+              "method": "emitNoAppenderWarning",
+              "line": 141
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "this.<org.apache.log4j.Hierarchy: boolean emittedNoAppenderWarning> = 1",
+          "location": {
+            "file": "",
+            "class": "org.apache.log4j.Hierarchy",
+            "method": "emitNoAppenderWarning",
+            "line": 141
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 103
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "error",
+              "line": 305
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "forcedLog",
+              "line": 391
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "callAppenders",
+              "line": 215
+            },
+            {
+              "class": "org.apache.log4j.Hierarchy",
+              "method": "emitNoAppenderWarning",
+              "line": 141
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "StringBuffer.<java.lang.StringBuffer: java.lang.String toStringCache> - StringBuffer.<java.lang.StringBuffer: java.lang.String toStringCache>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "StringBuffer.<java.lang.StringBuffer: java.lang.String toStringCache> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.StringBuffer",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 70
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "error",
+              "line": 322
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "forcedLog",
+              "line": 391
+            },
+            {
+              "class": "org.apache.log4j.Category",
+              "method": "callAppenders",
+              "line": 215
+            },
+            {
+              "class": "org.apache.log4j.Hierarchy",
+              "method": "emitNoAppenderWarning",
+              "line": 137
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "StringBuffer.<java.lang.StringBuffer: java.lang.String toStringCache> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.StringBuffer",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 101
+            },
+            {
+              "class": "org.joda.time.DateTime",
+              "method": "<init>",
+              "line": 168
+            },
+            {
+              "class": "org.joda.time.base.BaseDateTime",
+              "method": "<init>",
+              "line": 169
+            },
+            {
+              "class": "org.joda.time.convert.ConverterManager",
+              "method": "getInstantConverter",
+              "line": 165
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "String.<java.lang.String: int hash> - String.<java.lang.String: int hash>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "String.<java.lang.String: int hash> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 71
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "String.<java.lang.String: int hash> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 101
+            },
+            {
+              "class": "org.joda.time.DateTime",
+              "method": "<init>",
+              "line": 168
+            },
+            {
+              "class": "org.joda.time.base.BaseDateTime",
+              "method": "<init>",
+              "line": 169
+            },
+            {
+              "class": "org.joda.time.convert.ConverterManager",
+              "method": "getInstantConverter",
+              "line": 165
+            },
+            {
+              "class": "java.lang.StringBuffer",
+              "method": "toString",
+              "line": 739
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "String.<java.lang.String: int hash> - String.<java.lang.String: int hash>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "String.<java.lang.String: int hash> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 68
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "String.<java.lang.String: int hash> = null",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "com.linkedin.camus.etl.kafka.coders.JsonStringMessageDecoder",
+              "method": "decode",
+              "line": 101
+            },
+            {
+              "class": "org.joda.time.DateTime",
+              "method": "<init>",
+              "line": 168
+            },
+            {
+              "class": "org.joda.time.base.BaseDateTime",
+              "method": "<init>",
+              "line": 169
+            },
+            {
+              "class": "org.joda.time.convert.ConverterManager",
+              "method": "getInstantConverter",
+              "line": 165
+            },
+            {
+              "class": "java.lang.StringBuffer",
+              "method": "toString",
+              "line": 739
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.jcabi.http.request.DefaultResponse: byte[] content> - unknown",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack5 = ajc$this.<com.jcabi.http.request.DefaultResponse: byte[] content>",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": "144"
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body()>",
+              "line": "-1"
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": "144"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "bytes := @parameter0: byte[]",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body()>",
+              "line": "-1"
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": "144"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "bytes := @parameter1: byte[]",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body()>",
+              "line": "-1"
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": "144"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": "1425"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "dp = staticinvoke <java.lang.String: int decodeUTF8_UTF16(byte[],int,int,byte[],int,boolean)>(bytes, offset, sl, b1#12, dp, 1)",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+            "line": "580"
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body()>",
+              "line": "-1"
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": "144"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": "1425"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": "580"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack96 = dp << 1",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+            "line": "582"
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body()>",
+              "line": "-1"
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": "144"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": "1425"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": "582"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "dst = staticinvoke <java.util.Arrays: byte[] copyOf(byte[],int)>(b1#12, $stack96)",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+            "line": "582"
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body()>",
+              "line": "-1"
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": "144"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": "1425"
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": "582"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack3 = new java.lang.String",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": "144"
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body()>",
+              "line": "-1"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack11 = virtualinvoke $stack3.<java.lang.String: int length()>()",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": "149"
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body()>",
+              "line": "-1"
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": "149"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack12 = $stack11 - $stack10",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": "149"
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body()>",
+              "line": "-1"
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": "149"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack4 = <com.jcabi.http.request.DefaultResponse: java.nio.charset.Charset CHARSET>,144,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,charset := @parameter1: java.nio.charset.Charset,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset),1425,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset), 1425)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack5 = (java.nio.charset.Charset) $stack3,1425,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack5 = (java.nio.charset.Charset) $stack3, 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,charset := @parameter0: java.nio.charset.Charset,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(),626,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(), 626)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack15 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(),669,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack15 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(), 669)) => Node(<java.lang.String: int scale(int,float)>,expansionFactor := @parameter1: float,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650)) => Node(<java.lang.String: int scale(int,float)>,$stack2 = (double) expansionFactor,853,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650) => (<java.lang.String: int scale(int,float)>, $stack2 = (double) expansionFactor, 853)) => Node(<java.lang.String: int scale(int,float)>,$stack4 = $stack3 * $stack2,853,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650) => (<java.lang.String: int scale(int,float)>, $stack4 = $stack3 * $stack2, 853)) => Node(<java.lang.String: int scale(int,float)>,$stack5 = (int) $stack4,853,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,sl = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack15),669,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, sl = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack15), 669)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,dst#32 = newarray (char)[sl],672,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, dst#32 = newarray (char)[sl], 672)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack23 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>(dst#32, 0, $stack36),695,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack23 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>(dst#32, 0, $stack36), 695)) => Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack3 = new java.lang.String,144,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1)) => Node(<java.lang.String: boolean contains(java.lang.CharSequence)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145)) => Node(<java.lang.String: int indexOf(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821)) SINK=>BASE: Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', ''),149,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', ''), 149)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', '')",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": 149
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 149
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack4 = <com.jcabi.http.request.DefaultResponse: java.nio.charset.Charset CHARSET>",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": 144
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 144
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": 1425
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": 1425
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 626
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 669
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int scale(int,float)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int scale(int,float)>",
+              "line": 853
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int scale(int,float)>",
+              "line": 853
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int scale(int,float)>",
+              "line": 853
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 669
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 672
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 695
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 144
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int indexOf(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean isLatin1()>",
+            "line": 4821
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack4 = <com.jcabi.http.request.DefaultResponse: java.nio.charset.Charset CHARSET>,144,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,charset := @parameter1: java.nio.charset.Charset,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset),1425,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset), 1425)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack5 = (java.nio.charset.Charset) $stack3,1425,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack5 = (java.nio.charset.Charset) $stack3, 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,charset := @parameter0: java.nio.charset.Charset,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(),626,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(), 626)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack15 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(),669,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack15 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(), 669)) => Node(<java.lang.String: int scale(int,float)>,expansionFactor := @parameter1: float,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650)) => Node(<java.lang.String: int scale(int,float)>,$stack2 = (double) expansionFactor,853,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650) => (<java.lang.String: int scale(int,float)>, $stack2 = (double) expansionFactor, 853)) => Node(<java.lang.String: int scale(int,float)>,$stack4 = $stack3 * $stack2,853,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650) => (<java.lang.String: int scale(int,float)>, $stack4 = $stack3 * $stack2, 853)) => Node(<java.lang.String: int scale(int,float)>,$stack5 = (int) $stack4,853,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,sl = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack15),669,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, sl = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack15), 669)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,dst#32 = newarray (char)[sl],672,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, dst#32 = newarray (char)[sl], 672)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack23 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>(dst#32, 0, $stack36),695,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack23 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>(dst#32, 0, $stack36), 695)) => Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack3 = new java.lang.String,144,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1)) => Node(<java.lang.String: boolean contains(java.lang.CharSequence)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145)) => Node(<java.lang.String: int indexOf(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) SINK=>BASE: Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', ''),149,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', ''), 149)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body()>, $stack7 = staticinvoke <com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>(this, l2), -1) => (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', '')",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": 149
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 149
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack4 = <com.jcabi.http.request.DefaultResponse: java.nio.charset.Charset CHARSET>",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": 144
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 144
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": 1425
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": 1425
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 626
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 669
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int scale(int,float)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int scale(int,float)>",
+              "line": 853
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int scale(int,float)>",
+              "line": 853
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int scale(int,float)>",
+              "line": 853
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 669
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 672
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 695
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 144
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int indexOf(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: byte coder()>",
+            "line": 4813
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', ''),149,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', ''), 149)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) SINK=>BASE: Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack4 = <com.jcabi.http.request.DefaultResponse: java.nio.charset.Charset CHARSET>,144,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,charset := @parameter1: java.nio.charset.Charset,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset),1425,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset), 1425)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack5 = (java.nio.charset.Charset) $stack3,1425,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack5 = (java.nio.charset.Charset) $stack3, 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,charset := @parameter0: java.nio.charset.Charset,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(),626,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(), 626)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack40 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(),650,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack40 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(), 650)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40),650,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack59 = newarray (char)[$stack56],653,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack59 = newarray (char)[$stack56], 653)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack46 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>($stack59, 0, $stack65),664,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack46 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>($stack59, 0, $stack65), 664)) => Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack3 = new java.lang.String,144,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = <com.jcabi.http.request.DefaultResponse: java.nio.charset.Charset CHARSET>",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": 144
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 144
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": 1425
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": 1425
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 626
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 650
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 650
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 653
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 664
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 144
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', '')",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": 149
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 149
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: byte coder()>",
+            "line": 4813
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', ''),149,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', ''), 149)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821)) SINK=>BASE: Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack4 = <com.jcabi.http.request.DefaultResponse: java.nio.charset.Charset CHARSET>,144,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,charset := @parameter1: java.nio.charset.Charset,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset),1425,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset), 1425)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack5 = (java.nio.charset.Charset) $stack3,1425,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack5 = (java.nio.charset.Charset) $stack3, 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,charset := @parameter0: java.nio.charset.Charset,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(),626,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(), 626)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack40 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(),650,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack40 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(), 650)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40),650,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack59 = newarray (char)[$stack56],653,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack59 = newarray (char)[$stack56], 653)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack46 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>($stack59, 0, $stack65),664,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack46 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>($stack59, 0, $stack65), 664)) => Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack3 = new java.lang.String,144,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack6 = virtualinvoke $stack3.<java.lang.String: boolean contains(java.lang.CharSequence)>('�'), 145) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = <com.jcabi.http.request.DefaultResponse: java.nio.charset.Charset CHARSET>",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": 144
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 144
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": 1425
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": 1425
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 626
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 650
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 650
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 653
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 664
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 144
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', '')",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": 149
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 149
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean isLatin1()>",
+            "line": 4821
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', ''),149,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', ''), 149)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) => Node(<java.lang.String: int length()>,$stack3 = lengthof $stack1,1519,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149) => (<java.lang.String: int length()>, $stack3 = lengthof $stack1, 1519)) SINK=>BASE: Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack4 = <com.jcabi.http.request.DefaultResponse: java.nio.charset.Charset CHARSET>,144,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,charset := @parameter1: java.nio.charset.Charset,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset),1425,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack3 = staticinvoke <java.util.Objects: java.lang.Object requireNonNull(java.lang.Object)>(charset), 1425)) => Node(<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>,$stack5 = (java.nio.charset.Charset) $stack3,1425,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, $stack5 = (java.nio.charset.Charset) $stack3, 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,charset := @parameter0: java.nio.charset.Charset,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(),626,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, dp#25 = virtualinvoke charset.<java.nio.charset.Charset: java.nio.charset.CharsetDecoder newDecoder()>(), 626)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack40 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(),650,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack40 = virtualinvoke dp#25.<java.nio.charset.CharsetDecoder: float maxCharsPerByte()>(), 650)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40),650,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack56 = staticinvoke <java.lang.String: int scale(int,float)>(length, $stack40), 650)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack59 = newarray (char)[$stack56],653,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack59 = newarray (char)[$stack56], 653)) => Node(<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>,$stack46 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>($stack59, 0, $stack65),664,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144) => (<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>, specialinvoke this.<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>($stack5, bytes, 0, $stack4), 1425) => (<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>, $stack46 = staticinvoke <java.lang.StringUTF16: byte[] toBytes(char[],int,int)>($stack59, 0, $stack65), 664)) => Node(<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>,$stack3 = new java.lang.String,144,SourceNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, specialinvoke $stack3.<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>($stack5, $stack4), 144)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149)) => Node(<java.lang.String: int length()>,$stack2 = virtualinvoke this.<java.lang.String: byte coder()>(),1519,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: int length()>,$i0 = (int) $stack2,-1,SimpleNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149) => (<java.lang.String: int length()>, $i0 = (int) $stack2, -1)) => Node(<java.lang.String: int length()>,$stack4 = $stack3 >> $i0,1519,SinkNode, path: (<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>, $stack11 = virtualinvoke $stack3.<java.lang.String: int length()>(), 149))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack4 = <com.jcabi.http.request.DefaultResponse: java.nio.charset.Charset CHARSET>",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": 144
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 144
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": 1425
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(byte[],java.nio.charset.Charset)>",
+              "line": 1425
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 626
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 650
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 650
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 653
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: void <init>(java.nio.charset.Charset,byte[],int,int)>",
+              "line": 664
+            },
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 144
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack9 = virtualinvoke $stack3.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>('\n', '')",
+          "location": {
+            "file": "",
+            "class": "com.jcabi.http.request.DefaultResponse",
+            "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+            "line": 149
+          },
+          "stackTrace": [
+            {
+              "class": "com.jcabi.http.request.DefaultResponse",
+              "method": "<com.jcabi.http.request.DefaultResponse: java.lang.String body_aroundBody8(com.jcabi.http.request.DefaultResponse,org.aspectj.lang.JoinPoint)>",
+              "line": 149
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack3 = lengthof $stack1",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: int length()>",
+            "line": 1519
+          }
+        }
+      ]
+    }
+  }
+]

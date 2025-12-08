@@ -1,0 +1,1200 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,$stack9 = new java.io.File,100,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath), 100)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,$stack12 = new java.io.File,103,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,return $stack12,103,SinkNode, path: ) SINK=>BASE: Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>,77,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1), 77)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1),77,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1), 77)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>(),81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>(), 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,$stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>(),81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>(), 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,jsFile = (java.io.File) $stack11,81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFile = (java.io.File) $stack11, 81)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,inputFile := @parameter0: java.io.File,-1,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,$stack13 = virtualinvoke inputFile.<java.io.File: java.lang.String getName()>(),103,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, $stack13 = virtualinvoke inputFile.<java.io.File: java.lang.String getName()>(), 103)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,specialinvoke $stack12.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack9, $stack13),103,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, specialinvoke $stack12.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack9, $stack13), 103))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": 77
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 77
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 77
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": -1
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 103
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 103
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack9 = new java.io.File",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": 100
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 100
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 103
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 103
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "return $stack12",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": 103
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,$stack9 = new java.io.File,100,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath), 100)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath),100,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath), 100)) SINK=>BASE: Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>,77,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1), 77)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1),77,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1), 77)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>(),81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>(), 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,$stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>(),81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>(), 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,jsFile = (java.io.File) $stack11,81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFile = (java.io.File) $stack11, 81)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,inputFile := @parameter0: java.io.File,-1,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,$stack5 = virtualinvoke inputFile.<java.io.File: java.io.File getParentFile()>(),99,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, $stack5 = virtualinvoke inputFile.<java.io.File: java.io.File getParentFile()>(), 99)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,$stack6 = virtualinvoke $stack5.<java.io.File: java.net.URI toURI()>(),99,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, $stack6 = virtualinvoke $stack5.<java.io.File: java.net.URI toURI()>(), 99)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,$stack8 = virtualinvoke $stack7.<java.net.URI: java.net.URI relativize(java.net.URI)>($stack6),99,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, $stack8 = virtualinvoke $stack7.<java.net.URI: java.net.URI relativize(java.net.URI)>($stack6), 99)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,relativePath = virtualinvoke $stack8.<java.net.URI: java.lang.String getPath()>(),99,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, relativePath = virtualinvoke $stack8.<java.net.URI: java.lang.String getPath()>(), 99)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath),100,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath), 100))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": 77
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 77
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 77
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": -1
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 99
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 99
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 99
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 99
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 100
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack9 = new java.io.File",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": 100
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 100
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 100
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": 100
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,$stack14 = new java.io.OutputStreamWriter,84,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, specialinvoke $stack14.<java.io.OutputStreamWriter: void <init>(java.io.OutputStream,java.lang.String)>($stack15, $stack17), 84)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,virtualinvoke $stack14.<java.io.OutputStreamWriter: void write(java.lang.String)>(output),85,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, virtualinvoke $stack14.<java.io.OutputStreamWriter: void write(java.lang.String)>(output), 85)) SINK=>BASE: Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>,77,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1), 77)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1),77,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1), 77)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>(),81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>(), 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,$stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>(),81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>(), 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,jsFile = (java.io.File) $stack11,81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFile = (java.io.File) $stack11, 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,output = virtualinvoke $stack12.<net.tqh.plugins.UglifyMojo$JavascriptContext: java.lang.String executeCmdOnFile(java.lang.String,java.io.File)>('uglifyJavascript', jsFile),83,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, output = virtualinvoke $stack12.<net.tqh.plugins.UglifyMojo$JavascriptContext: java.lang.String executeCmdOnFile(java.lang.String,java.io.File)>('uglifyJavascript', jsFile), 83)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,virtualinvoke $stack14.<java.io.OutputStreamWriter: void write(java.lang.String)>(output),85,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, virtualinvoke $stack14.<java.io.OutputStreamWriter: void write(java.lang.String)>(output), 85))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": 77
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 77
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 77
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 83
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 85
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack14 = new java.io.OutputStreamWriter",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": 84
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 84
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 85
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke $stack14.<java.io.OutputStreamWriter: void write(java.lang.String)>(output)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": 85
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,relativePath = virtualinvoke $stack8.<java.net.URI: java.lang.String getPath()>(),99,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, relativePath = virtualinvoke $stack8.<java.net.URI: java.lang.String getPath()>(), 99)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath),100,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath), 100)) SINK=>BASE: Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>,77,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1), 77)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1),77,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1), 77)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>(),81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>(), 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,$stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>(),81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>(), 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,jsFile = (java.io.File) $stack11,81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFile = (java.io.File) $stack11, 81)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,inputFile := @parameter0: java.io.File,-1,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,$stack5 = virtualinvoke inputFile.<java.io.File: java.io.File getParentFile()>(),99,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, $stack5 = virtualinvoke inputFile.<java.io.File: java.io.File getParentFile()>(), 99)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,$stack6 = virtualinvoke $stack5.<java.io.File: java.net.URI toURI()>(),99,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, $stack6 = virtualinvoke $stack5.<java.io.File: java.net.URI toURI()>(), 99)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,$stack8 = virtualinvoke $stack7.<java.net.URI: java.net.URI relativize(java.net.URI)>($stack6),99,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, $stack8 = virtualinvoke $stack7.<java.net.URI: java.net.URI relativize(java.net.URI)>($stack6), 99)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,relativePath = virtualinvoke $stack8.<java.net.URI: java.lang.String getPath()>(),99,SimpleNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, relativePath = virtualinvoke $stack8.<java.net.URI: java.lang.String getPath()>(), 99)) => Node(<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>,specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath),100,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile), 84) => (<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>, specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath), 100))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": 77
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 77
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 77
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": -1
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 99
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 99
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 99
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 99
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 100
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "relativePath = virtualinvoke $stack8.<java.net.URI: java.lang.String getPath()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": 99
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 99
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": 100
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": 100
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)> - <net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "77"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "77"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "77"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "77"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "jsFile = (java.io.File) $stack11",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack16 = specialinvoke this.<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>(jsFile)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "84"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)> - <java.io.File: java.lang.String getName()>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "77"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "77"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "77"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "77"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "jsFile = (java.io.File) $stack11",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "inputFile := @parameter0: java.io.File",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack13 = virtualinvoke inputFile.<java.io.File: java.lang.String getName()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "103"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": "103"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)> - <java.net.URI: java.lang.String getPath()>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "77"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "77"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "77"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "77"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "jsFile = (java.io.File) $stack11",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "inputFile := @parameter0: java.io.File",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack5 = virtualinvoke inputFile.<java.io.File: java.io.File getParentFile()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "99"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": "99"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack6 = virtualinvoke $stack5.<java.io.File: java.net.URI toURI()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "99"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": "99"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack8 = virtualinvoke $stack7.<java.net.URI: java.net.URI relativize(java.net.URI)>($stack6)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "99"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": "99"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "relativePath = virtualinvoke $stack8.<java.net.URI: java.lang.String getPath()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "99"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": "99"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)> - <java.io.File: void <init>(java.io.File,java.lang.String)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack9 = <net.tqh.plugins.UglifyMojo: java.lang.String[] JS_EXTENSIONS>",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "77"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "77"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "77"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "77"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "jsFile = (java.io.File) $stack11",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": "81"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "81"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "inputFile := @parameter0: java.io.File",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack5 = virtualinvoke inputFile.<java.io.File: java.io.File getParentFile()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "99"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": "99"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack6 = virtualinvoke $stack5.<java.io.File: java.net.URI toURI()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "99"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": "99"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack8 = virtualinvoke $stack7.<java.net.URI: java.net.URI relativize(java.net.URI)>($stack6)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "99"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": "99"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "relativePath = virtualinvoke $stack8.<java.net.URI: java.lang.String getPath()>()",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "99"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": "99"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke $stack9.<java.io.File: void <init>(java.io.File,java.lang.String)>($stack10, relativePath)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+            "line": "100"
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": "84"
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: java.io.File getOutputFile(java.io.File)>",
+              "line": "100"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1),77,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1), 77)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>(),81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, i$ = interfaceinvoke jsFiles.<java.util.Collection: java.util.Iterator iterator()>(), 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,$stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>(),81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, $stack11 = interfaceinvoke i$.<java.util.Iterator: java.lang.Object next()>(), 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,jsFile = (java.io.File) $stack11,81,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, jsFile = (java.io.File) $stack11, 81)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,output = virtualinvoke $stack12.<net.tqh.plugins.UglifyMojo$JavascriptContext: java.lang.String executeCmdOnFile(java.lang.String,java.io.File)>('uglifyJavascript', jsFile),83,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, output = virtualinvoke $stack12.<net.tqh.plugins.UglifyMojo$JavascriptContext: java.lang.String executeCmdOnFile(java.lang.String,java.io.File)>('uglifyJavascript', jsFile), 83)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,virtualinvoke $stack14.<java.io.OutputStreamWriter: void write(java.lang.String)>(output),85,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, virtualinvoke $stack14.<java.io.OutputStreamWriter: void write(java.lang.String)>(output), 85)) SINK=>BASE: Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,$stack14 = new java.io.OutputStreamWriter,84,SourceNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, specialinvoke $stack14.<java.io.OutputStreamWriter: void <init>(java.io.OutputStream,java.lang.String)>($stack15, $stack17), 84)) => Node(<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>,virtualinvoke $stack14.<java.io.OutputStreamWriter: void write(java.lang.String)>(output),85,SinkNode, path: (<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>, virtualinvoke $stack14.<java.io.OutputStreamWriter: void write(java.lang.String)>(output), 85))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack14 = new java.io.OutputStreamWriter",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": 84
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 84
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 85
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "jsFiles = staticinvoke <org.apache.commons.io.FileUtils: java.util.Collection listFiles(java.io.File,java.lang.String[],boolean)>(directory, $stack9, 1)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": 77
+          },
+          "stackTrace": [
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 77
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 81
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 83
+            },
+            {
+              "class": "net.tqh.plugins.UglifyMojo",
+              "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+              "line": 85
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke $stack14.<java.io.OutputStreamWriter: void write(java.lang.String)>(output)",
+          "location": {
+            "file": "",
+            "class": "net.tqh.plugins.UglifyMojo",
+            "method": "<net.tqh.plugins.UglifyMojo: int uglify(java.io.File)>",
+            "line": 85
+          }
+        }
+      ]
+    }
+  }
+]

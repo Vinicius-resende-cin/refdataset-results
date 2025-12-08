@@ -1,0 +1,532 @@
+[
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u0 - $u0",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u0 = new org.schemarepo.config.ConfigModule",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u0 = new org.schemarepo.config.ConfigModule",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u1 - $u1",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u1 = new org.schemarepo.server.RepositoryServer$ServerModule",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u1 = new org.schemarepo.server.RepositoryServer$ServerModule",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "this.<org.schemarepo.server.RepositoryServer: com.google.inject.Injector injector> - this.<org.schemarepo.server.RepositoryServer: com.google.inject.Injector injector>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "this.<org.schemarepo.server.RepositoryServer: com.google.inject.Injector injector> = $stack14",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "this.<org.schemarepo.server.RepositoryServer: com.google.inject.Injector injector> = $stack14",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "Properties.<java.util.Properties: java.util.Properties defaults> - Properties.<java.util.Properties: java.util.Properties defaults>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "Properties.<java.util.Properties: java.util.Properties defaults> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.Properties",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            },
+            {
+              "class": "org.schemarepo.config.ConfigModule",
+              "method": "<init>",
+              "line": 47
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "Properties.<java.util.Properties: java.util.Properties defaults> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.Properties",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            },
+            {
+              "class": "org.schemarepo.config.ConfigModule",
+              "method": "<init>",
+              "line": 47
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "InternalInjectorCreator.<com.google.inject.internal.InternalInjectorCreator: java.util.List shells> - InternalInjectorCreator.<com.google.inject.internal.InternalInjectorCreator: java.util.List shells>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "InternalInjectorCreator.<com.google.inject.internal.InternalInjectorCreator: java.util.List shells> = null",
+          "location": {
+            "file": "",
+            "class": "com.google.inject.internal.InternalInjectorCreator",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 62
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 72
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 95
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "InternalInjectorCreator.<com.google.inject.internal.InternalInjectorCreator: java.util.List shells> = null",
+          "location": {
+            "file": "",
+            "class": "com.google.inject.internal.InternalInjectorCreator",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 62
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 72
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 95
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u0 - $u0",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u0 = new org.schemarepo.config.ConfigModule",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u0 = new org.schemarepo.config.ConfigModule",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u1 - $u1",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u1 = new org.schemarepo.server.RepositoryServer$ServerModule",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u1 = new org.schemarepo.server.RepositoryServer$ServerModule",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "this.<org.schemarepo.server.RepositoryServer: com.google.inject.Injector injector> - this.<org.schemarepo.server.RepositoryServer: com.google.inject.Injector injector>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "this.<org.schemarepo.server.RepositoryServer: com.google.inject.Injector injector> = $stack14",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "this.<org.schemarepo.server.RepositoryServer: com.google.inject.Injector injector> = $stack14",
+          "location": {
+            "file": "",
+            "class": "org.schemarepo.server.RepositoryServer",
+            "method": "<init>",
+            "line": 98
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "Properties.<java.util.Properties: java.util.Properties defaults> - Properties.<java.util.Properties: java.util.Properties defaults>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "Properties.<java.util.Properties: java.util.Properties defaults> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.Properties",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            },
+            {
+              "class": "org.schemarepo.config.ConfigModule",
+              "method": "<init>",
+              "line": 47
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "Properties.<java.util.Properties: java.util.Properties defaults> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.Properties",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            },
+            {
+              "class": "org.schemarepo.config.ConfigModule",
+              "method": "<init>",
+              "line": 47
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "InternalInjectorCreator.<com.google.inject.internal.InternalInjectorCreator: java.util.List shells> - InternalInjectorCreator.<com.google.inject.internal.InternalInjectorCreator: java.util.List shells>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "InternalInjectorCreator.<com.google.inject.internal.InternalInjectorCreator: java.util.List shells> = null",
+          "location": {
+            "file": "",
+            "class": "com.google.inject.internal.InternalInjectorCreator",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 62
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 72
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 95
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "InternalInjectorCreator.<com.google.inject.internal.InternalInjectorCreator: java.util.List shells> = null",
+          "location": {
+            "file": "",
+            "class": "com.google.inject.internal.InternalInjectorCreator",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.schemarepo.server.RepositoryServer",
+              "method": "<init>",
+              "line": 98
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 62
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 72
+            },
+            {
+              "class": "com.google.inject.Guice",
+              "method": "createInjector",
+              "line": 95
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

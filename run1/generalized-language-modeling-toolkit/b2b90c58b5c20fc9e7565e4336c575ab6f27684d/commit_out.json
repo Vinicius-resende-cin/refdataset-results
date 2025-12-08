@@ -1,0 +1,406 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>,$stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1),76,SourceNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1), 76)) => Node(<java.lang.Long: long parseLong(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack122 = staticinvoke <java.lang.Long: long parseLong(java.lang.String)>($stack121), 76)) => Node(<java.lang.Long: long parseLong(java.lang.String,int)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack122 = staticinvoke <java.lang.Long: long parseLong(java.lang.String)>($stack121), 76) => (<java.lang.Long: long parseLong(java.lang.String)>, $stack1 = staticinvoke <java.lang.Long: long parseLong(java.lang.String,int)>(s, 10), 832)) => Node(<java.lang.String: char charAt(int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack113 = virtualinvoke $stack112.<java.lang.String: java.lang.String[] split(java.lang.String)>('\t'), 72) => (<java.lang.String: java.lang.String[] split(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>(regex, 0, 0), 3447) => (<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>, $stack28 = virtualinvoke regex.<java.lang.String: char charAt(int)>(0), 3340)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821)) SINK=>BASE: Node(<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>,$stack40 = virtualinvoke file.<java.io.File: java.lang.String getName()>(),62,SourceNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack40 = virtualinvoke file.<java.io.File: java.lang.String getName()>(), 62)) => Node(<java.lang.String: boolean contains(java.lang.CharSequence)>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62)) => Node(<java.lang.String: int indexOf(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack40 = virtualinvoke file.<java.io.File: java.lang.String getName()>()",
+          "location": {
+            "file": "",
+            "class": "de.typology.nGramBuilder.EdgeNormalizer",
+            "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+            "line": 62
+          },
+          "stackTrace": [
+            {
+              "class": "de.typology.nGramBuilder.EdgeNormalizer",
+              "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+              "line": 62
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int indexOf(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1)",
+          "location": {
+            "file": "",
+            "class": "de.typology.nGramBuilder.EdgeNormalizer",
+            "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+            "line": 76
+          },
+          "stackTrace": [
+            {
+              "class": "de.typology.nGramBuilder.EdgeNormalizer",
+              "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+              "line": 76
+            },
+            {
+              "class": "java.lang.Long",
+              "method": "<java.lang.Long: long parseLong(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Long",
+              "method": "<java.lang.Long: long parseLong(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: char charAt(int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean isLatin1()>",
+            "line": 4821
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>,$stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1),76,SourceNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1), 76)) => Node(<java.lang.Long: long parseLong(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack122 = staticinvoke <java.lang.Long: long parseLong(java.lang.String)>($stack121), 76)) => Node(<java.lang.Long: long parseLong(java.lang.String,int)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack122 = staticinvoke <java.lang.Long: long parseLong(java.lang.String)>($stack121), 76) => (<java.lang.Long: long parseLong(java.lang.String)>, $stack1 = staticinvoke <java.lang.Long: long parseLong(java.lang.String,int)>(s, 10), 832)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack113 = virtualinvoke $stack112.<java.lang.String: java.lang.String[] split(java.lang.String)>('\t'), 72) => (<java.lang.String: java.lang.String[] split(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>(regex, 0, 0), 3447) => (<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>, $stack6 = virtualinvoke regex.<java.lang.String: int length()>(), 3339)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) SINK=>BASE: Node(<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>,$stack40 = virtualinvoke file.<java.io.File: java.lang.String getName()>(),62,SourceNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack40 = virtualinvoke file.<java.io.File: java.lang.String getName()>(), 62)) => Node(<java.lang.String: boolean contains(java.lang.CharSequence)>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62)) => Node(<java.lang.String: int indexOf(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack40 = virtualinvoke file.<java.io.File: java.lang.String getName()>()",
+          "location": {
+            "file": "",
+            "class": "de.typology.nGramBuilder.EdgeNormalizer",
+            "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+            "line": 62
+          },
+          "stackTrace": [
+            {
+              "class": "de.typology.nGramBuilder.EdgeNormalizer",
+              "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+              "line": 62
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int indexOf(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1)",
+          "location": {
+            "file": "",
+            "class": "de.typology.nGramBuilder.EdgeNormalizer",
+            "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+            "line": 76
+          },
+          "stackTrace": [
+            {
+              "class": "de.typology.nGramBuilder.EdgeNormalizer",
+              "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+              "line": 76
+            },
+            {
+              "class": "java.lang.Long",
+              "method": "<java.lang.Long: long parseLong(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Long",
+              "method": "<java.lang.Long: long parseLong(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: byte coder()>",
+            "line": 4813
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>,$stack32 = virtualinvoke file.<java.io.File: java.lang.String getName()>(),62,SourceNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack32 = virtualinvoke file.<java.io.File: java.lang.String getName()>(), 62)) => Node(<java.lang.String: boolean contains(java.lang.CharSequence)>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62)) => Node(<java.lang.String: int indexOf(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) SINK=>BASE: Node(<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>,$stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1),76,SourceNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1), 76)) => Node(<java.lang.Long: long parseLong(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack122 = staticinvoke <java.lang.Long: long parseLong(java.lang.String)>($stack121), 76)) => Node(<java.lang.Long: long parseLong(java.lang.String,int)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack122 = staticinvoke <java.lang.Long: long parseLong(java.lang.String)>($stack121), 76) => (<java.lang.Long: long parseLong(java.lang.String)>, $stack1 = staticinvoke <java.lang.Long: long parseLong(java.lang.String,int)>(s, 10), 832)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack113 = virtualinvoke $stack112.<java.lang.String: java.lang.String[] split(java.lang.String)>('\t'), 72) => (<java.lang.String: java.lang.String[] split(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>(regex, 0, 0), 3447) => (<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>, $stack6 = virtualinvoke regex.<java.lang.String: int length()>(), 3339)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, coder = virtualinvoke this.<java.lang.String: byte coder()>(), 2592))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1)",
+          "location": {
+            "file": "",
+            "class": "de.typology.nGramBuilder.EdgeNormalizer",
+            "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+            "line": 76
+          },
+          "stackTrace": [
+            {
+              "class": "de.typology.nGramBuilder.EdgeNormalizer",
+              "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+              "line": 76
+            },
+            {
+              "class": "java.lang.Long",
+              "method": "<java.lang.Long: long parseLong(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Long",
+              "method": "<java.lang.Long: long parseLong(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack32 = virtualinvoke file.<java.io.File: java.lang.String getName()>()",
+          "location": {
+            "file": "",
+            "class": "de.typology.nGramBuilder.EdgeNormalizer",
+            "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+            "line": 62
+          },
+          "stackTrace": [
+            {
+              "class": "de.typology.nGramBuilder.EdgeNormalizer",
+              "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+              "line": 62
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int indexOf(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: byte coder()>",
+            "line": 4813
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>,$stack32 = virtualinvoke file.<java.io.File: java.lang.String getName()>(),62,SourceNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack32 = virtualinvoke file.<java.io.File: java.lang.String getName()>(), 62)) => Node(<java.lang.String: boolean contains(java.lang.CharSequence)>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62)) => Node(<java.lang.String: int indexOf(java.lang.String)>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821)) SINK=>BASE: Node(<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>,$stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1),76,SourceNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1), 76)) => Node(<java.lang.Long: long parseLong(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack122 = staticinvoke <java.lang.Long: long parseLong(java.lang.String)>($stack121), 76)) => Node(<java.lang.Long: long parseLong(java.lang.String,int)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack122 = staticinvoke <java.lang.Long: long parseLong(java.lang.String)>($stack121), 76) => (<java.lang.Long: long parseLong(java.lang.String)>, $stack1 = staticinvoke <java.lang.Long: long parseLong(java.lang.String,int)>(s, 10), 832)) => Node(<java.lang.String: char charAt(int)>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack113 = virtualinvoke $stack112.<java.lang.String: java.lang.String[] split(java.lang.String)>('\t'), 72) => (<java.lang.String: java.lang.String[] split(java.lang.String)>, $stack2 = virtualinvoke this.<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>(regex, 0, 0), 3447) => (<java.lang.String: java.lang.String[] split(java.lang.String,int,boolean)>, $stack28 = virtualinvoke regex.<java.lang.String: char charAt(int)>(0), 3340)) => Node(<java.lang.String: boolean isLatin1()>,this := @this: java.lang.String,-1,SimpleNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594)) => Node(<java.lang.String: boolean isLatin1()>,$stack2 = this.<java.lang.String: byte coder>,4821,SinkNode, path: (<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>, $stack33 = virtualinvoke $stack32.<java.lang.String: boolean contains(java.lang.CharSequence)>('distribution'), 62) => (<java.lang.String: boolean contains(java.lang.CharSequence)>, $stack3 = virtualinvoke this.<java.lang.String: int indexOf(java.lang.String)>($stack2), 2981) => (<java.lang.String: int indexOf(java.lang.String)>, $stack7 = virtualinvoke this.<java.lang.String: boolean isLatin1()>(), 2594) => (<java.lang.String: boolean isLatin1()>, $stack2 = this.<java.lang.String: byte coder>, 4821))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack121 = virtualinvoke $stack120.<java.lang.String: java.lang.String substring(int)>(1)",
+          "location": {
+            "file": "",
+            "class": "de.typology.nGramBuilder.EdgeNormalizer",
+            "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+            "line": 76
+          },
+          "stackTrace": [
+            {
+              "class": "de.typology.nGramBuilder.EdgeNormalizer",
+              "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+              "line": 76
+            },
+            {
+              "class": "java.lang.Long",
+              "method": "<java.lang.Long: long parseLong(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Long",
+              "method": "<java.lang.Long: long parseLong(java.lang.String,int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: char charAt(int)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack32 = virtualinvoke file.<java.io.File: java.lang.String getName()>()",
+          "location": {
+            "file": "",
+            "class": "de.typology.nGramBuilder.EdgeNormalizer",
+            "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+            "line": 62
+          },
+          "stackTrace": [
+            {
+              "class": "de.typology.nGramBuilder.EdgeNormalizer",
+              "method": "<de.typology.nGramBuilder.EdgeNormalizer: double normalize(java.lang.String,java.lang.String)>",
+              "line": 62
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean contains(java.lang.CharSequence)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int indexOf(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: boolean isLatin1()>",
+              "line": 4821
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: boolean isLatin1()>",
+            "line": 4821
+          }
+        }
+      ]
+    }
+  }
+]

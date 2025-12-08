@@ -1,0 +1,164 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,$stack7 = this.<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int mins>,29,SourceNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, $stack7 = this.<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int mins>, 29)) => Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,$stack8 = (long) $stack7,29,SourceNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, $stack8 = (long) $stack7, 29)) => Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,chunk#3 = virtualinvoke $stack9.<java.util.concurrent.TimeUnit: long toMillis(long)>($stack8),29,SourceNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, chunk#3 = virtualinvoke $stack9.<java.util.concurrent.TimeUnit: long toMillis(long)>($stack8), 29)) => Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,$stack10 = total + chunk#3,30,SinkNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, $stack10 = total + chunk#3, 30)) SINK=>BASE: Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,test = (org.jenkinsci.plugins.parallel_test_executor.TestEntity) $stack14,26,SourceNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, test = (org.jenkinsci.plugins.parallel_test_executor.TestEntity) $stack14, 26)) => Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,$stack15 = test.<org.jenkinsci.plugins.parallel_test_executor.TestEntity: long duration>,27,SinkNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, $stack15 = test.<org.jenkinsci.plugins.parallel_test_executor.TestEntity: long duration>, 27)) => Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,total = total + $stack15,27,SinkNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, total = total + $stack15, 27)) => Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,$stack10 = total + chunk#3,30,SinkNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, $stack10 = total + chunk#3, 30))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "test = (org.jenkinsci.plugins.parallel_test_executor.TestEntity) $stack14",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+            "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+            "line": 26
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 26
+            },
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 27
+            },
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 27
+            },
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 30
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack7 = this.<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int mins>",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+            "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+            "line": 29
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 29
+            },
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 29
+            },
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 29
+            },
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 30
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack10 = total + chunk#3",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+            "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+            "line": 30
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,test = (org.jenkinsci.plugins.parallel_test_executor.TestEntity) $stack14,26,SourceNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, test = (org.jenkinsci.plugins.parallel_test_executor.TestEntity) $stack14, 26)) => Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,$stack15 = test.<org.jenkinsci.plugins.parallel_test_executor.TestEntity: long duration>,27,SinkNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, $stack15 = test.<org.jenkinsci.plugins.parallel_test_executor.TestEntity: long duration>, 27)) => Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,total = total + $stack15,27,SinkNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, total = total + $stack15, 27)) => Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,$stack10 = total + chunk#3,30,SinkNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, $stack10 = total + chunk#3, 30)) SINK=>BASE: Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,chunk#3 = virtualinvoke $stack9.<java.util.concurrent.TimeUnit: long toMillis(long)>($stack8),29,SourceNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, chunk#3 = virtualinvoke $stack9.<java.util.concurrent.TimeUnit: long toMillis(long)>($stack8), 29)) => Node(<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>,$stack12 = $stack11 / chunk#3,30,SinkNode, path: (<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>, $stack12 = $stack11 / chunk#3, 30))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "chunk#3 = virtualinvoke $stack9.<java.util.concurrent.TimeUnit: long toMillis(long)>($stack8)",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+            "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+            "line": 29
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 29
+            },
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 30
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "test = (org.jenkinsci.plugins.parallel_test_executor.TestEntity) $stack14",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+            "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+            "line": 26
+          },
+          "stackTrace": [
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 26
+            },
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 27
+            },
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 27
+            },
+            {
+              "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+              "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+              "line": 30
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack10 = total + chunk#3",
+          "location": {
+            "file": "",
+            "class": "org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism",
+            "method": "<org.jenkinsci.plugins.parallel_test_executor.TimeDrivenParallelism: int calculate(java.util.List)>",
+            "line": 30
+          }
+        }
+      ]
+    }
+  }
+]

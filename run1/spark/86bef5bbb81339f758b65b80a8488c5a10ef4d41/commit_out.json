@@ -1,0 +1,92 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "unknown - unknown",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack38 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "spark.Service",
+            "method": "<spark.Service: void lambda$init$2()>",
+            "line": "496"
+          },
+          "stackTrace": [
+            {
+              "class": "spark.Service",
+              "method": "<spark.Service: void lambda$init$2()>",
+              "line": "500"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "e#2 = $stack38",
+          "location": {
+            "file": "",
+            "class": "spark.Service",
+            "method": "<spark.Service: void lambda$init$2()>",
+            "line": "500"
+          },
+          "stackTrace": [
+            {
+              "class": "spark.Service",
+              "method": "<spark.Service: void lambda$init$2()>",
+              "line": "500"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "unknown - <org.slf4j.Logger: void error(java.lang.String,java.lang.Throwable)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack38 := @caughtexception",
+          "location": {
+            "file": "",
+            "class": "spark.Service",
+            "method": "<spark.Service: void lambda$init$2()>",
+            "line": "496"
+          },
+          "stackTrace": [
+            {
+              "class": "spark.Service",
+              "method": "<spark.Service: void lambda$init$2()>",
+              "line": "500"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "interfaceinvoke $stack39.<org.slf4j.Logger: void error(java.lang.String,java.lang.Throwable)>('server interrupted', $stack38)",
+          "location": {
+            "file": "",
+            "class": "spark.Service",
+            "method": "<spark.Service: void lambda$init$2()>",
+            "line": "501"
+          },
+          "stackTrace": [
+            {
+              "class": "spark.Service",
+              "method": "<spark.Service: void lambda$init$2()>",
+              "line": "501"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

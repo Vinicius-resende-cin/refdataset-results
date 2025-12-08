@@ -1,0 +1,154 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>,$r1 = (java.lang.InterruptedException) $stack8,-1,SourceNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $r1 = (java.lang.InterruptedException) $stack8, -1)) => Node(<java.lang.Throwable: java.lang.String getMessage()>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $stack11 = virtualinvoke $r1.<java.lang.InterruptedException: java.lang.String getMessage()>(), 276)) => Node(<java.lang.Throwable: java.lang.String getMessage()>,$stack1 = this.<java.lang.Throwable: java.lang.String detailMessage>,384,SinkNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $stack11 = virtualinvoke $r1.<java.lang.InterruptedException: java.lang.String getMessage()>(), 276)) SINK=>BASE: Node(<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>,$r1 = (java.lang.InterruptedException) $stack8,-1,SourceNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $r1 = (java.lang.InterruptedException) $stack8, -1)) => Node(<java.lang.Throwable: java.lang.String getMessage()>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $stack11 = virtualinvoke $r1.<java.lang.InterruptedException: java.lang.String getMessage()>(), 276)) => Node(<java.lang.Throwable: java.lang.String getMessage()>,$stack1 = this.<java.lang.Throwable: java.lang.String detailMessage>,384,SinkNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $stack11 = virtualinvoke $r1.<java.lang.InterruptedException: java.lang.String getMessage()>(), 276))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$r1 = (java.lang.InterruptedException) $stack8",
+          "location": {
+            "file": "",
+            "class": "org.apache.accumulo.fate.AdminUtil",
+            "method": "<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.apache.accumulo.fate.AdminUtil",
+              "method": "<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "<java.lang.Throwable: java.lang.String getMessage()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "<java.lang.Throwable: java.lang.String getMessage()>",
+              "line": 384
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$r1 = (java.lang.InterruptedException) $stack8",
+          "location": {
+            "file": "",
+            "class": "org.apache.accumulo.fate.AdminUtil",
+            "method": "<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.apache.accumulo.fate.AdminUtil",
+              "method": "<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "<java.lang.Throwable: java.lang.String getMessage()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "<java.lang.Throwable: java.lang.String getMessage()>",
+              "line": 384
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack1 = this.<java.lang.Throwable: java.lang.String detailMessage>",
+          "location": {
+            "file": "",
+            "class": "java.lang.Throwable",
+            "method": "<java.lang.Throwable: java.lang.String getMessage()>",
+            "line": 384
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>,$r1 = (java.lang.InterruptedException) $stack8,-1,SourceNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $r1 = (java.lang.InterruptedException) $stack8, -1)) => Node(<java.lang.Throwable: java.lang.String getMessage()>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $stack11 = virtualinvoke $r1.<java.lang.InterruptedException: java.lang.String getMessage()>(), 276)) => Node(<java.lang.Throwable: java.lang.String getMessage()>,$stack1 = this.<java.lang.Throwable: java.lang.String detailMessage>,384,SinkNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $stack11 = virtualinvoke $r1.<java.lang.InterruptedException: java.lang.String getMessage()>(), 276)) SINK=>BASE: Node(<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>,$r1 = (java.lang.InterruptedException) $stack8,-1,SourceNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $r1 = (java.lang.InterruptedException) $stack8, -1)) => Node(<java.lang.Throwable: java.lang.String getMessage()>,this := @this: java.lang.Throwable,-1,SimpleNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $stack11 = virtualinvoke $r1.<java.lang.InterruptedException: java.lang.String getMessage()>(), 276)) => Node(<java.lang.Throwable: java.lang.String getMessage()>,$stack1 = this.<java.lang.Throwable: java.lang.String detailMessage>,384,SinkNode, path: (<org.apache.accumulo.fate.AdminUtil: boolean prepDelete(org.apache.accumulo.fate.ZooStore,org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String,java.lang.String)>, $stack9 = virtualinvoke this.<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>(zk, path), 168) => (<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>, $stack11 = virtualinvoke $r1.<java.lang.InterruptedException: java.lang.String getMessage()>(), 276))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$r1 = (java.lang.InterruptedException) $stack8",
+          "location": {
+            "file": "",
+            "class": "org.apache.accumulo.fate.AdminUtil",
+            "method": "<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.apache.accumulo.fate.AdminUtil",
+              "method": "<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "<java.lang.Throwable: java.lang.String getMessage()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "<java.lang.Throwable: java.lang.String getMessage()>",
+              "line": 384
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$r1 = (java.lang.InterruptedException) $stack8",
+          "location": {
+            "file": "",
+            "class": "org.apache.accumulo.fate.AdminUtil",
+            "method": "<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.apache.accumulo.fate.AdminUtil",
+              "method": "<org.apache.accumulo.fate.AdminUtil: boolean checkGlobalLock(org.apache.accumulo.fate.zookeeper.IZooReaderWriter,java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "<java.lang.Throwable: java.lang.String getMessage()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.Throwable",
+              "method": "<java.lang.Throwable: java.lang.String getMessage()>",
+              "line": 384
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack1 = this.<java.lang.Throwable: java.lang.String detailMessage>",
+          "location": {
+            "file": "",
+            "class": "java.lang.Throwable",
+            "method": "<java.lang.Throwable: java.lang.String getMessage()>",
+            "line": 384
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<io.swagger.annotations.ApiImplicitParam: java.lang.Class dataTypeClass()> - unknown",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack25 = interfaceinvoke param.<io.swagger.annotations.ApiImplicitParam: java.lang.Class dataTypeClass()>()",
+          "location": {
+            "file": "",
+            "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+            "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+            "line": "448"
+          },
+          "stackTrace": [
+            {
+              "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+              "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+              "line": "448"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "cls = $stack25",
+          "location": {
+            "file": "",
+            "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+            "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+            "line": "449"
+          },
+          "stackTrace": [
+            {
+              "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+              "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+              "line": "449"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "apiClass := @parameter1: java.lang.Class",
+          "location": {
+            "file": "",
+            "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+            "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: io.swagger.models.parameters.Parameter readImplicitParam(io.swagger.annotations.ApiImplicitParam,java.lang.Class)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+              "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+              "line": "454"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack14 = staticinvoke <io.swagger.util.ParameterProcessor: io.swagger.models.parameters.Parameter applyAnnotations(io.swagger.models.Swagger,io.swagger.models.parameters.Parameter,java.lang.reflect.Type,java.util.List)>($stack12, $r0, apiClass, $stack13)",
+          "location": {
+            "file": "",
+            "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+            "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: io.swagger.models.parameters.Parameter readImplicitParam(io.swagger.annotations.ApiImplicitParam,java.lang.Class)>",
+            "line": "486"
+          },
+          "stackTrace": [
+            {
+              "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+              "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+              "line": "454"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack30 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: io.swagger.models.parameters.Parameter readImplicitParam(io.swagger.annotations.ApiImplicitParam,java.lang.Class)>(param, cls)",
+          "location": {
+            "file": "",
+            "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+            "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+            "line": "454"
+          },
+          "stackTrace": [
+            {
+              "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+              "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+              "line": "454"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack16 = $stack30 instanceof io.swagger.models.parameters.BodyParameter",
+          "location": {
+            "file": "",
+            "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+            "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+            "line": "456"
+          },
+          "stackTrace": [
+            {
+              "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+              "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+              "line": "456"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "unknown - unknown",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "cls = $stack25",
+          "location": {
+            "file": "",
+            "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+            "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+            "line": "449"
+          },
+          "stackTrace": [
+            {
+              "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+              "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+              "line": "449"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "apiClass := @parameter1: java.lang.Class",
+          "location": {
+            "file": "",
+            "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+            "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: io.swagger.models.parameters.Parameter readImplicitParam(io.swagger.annotations.ApiImplicitParam,java.lang.Class)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+              "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+              "line": "454"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack14 = staticinvoke <io.swagger.util.ParameterProcessor: io.swagger.models.parameters.Parameter applyAnnotations(io.swagger.models.Swagger,io.swagger.models.parameters.Parameter,java.lang.reflect.Type,java.util.List)>($stack12, $r0, apiClass, $stack13)",
+          "location": {
+            "file": "",
+            "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+            "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: io.swagger.models.parameters.Parameter readImplicitParam(io.swagger.annotations.ApiImplicitParam,java.lang.Class)>",
+            "line": "486"
+          },
+          "stackTrace": [
+            {
+              "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+              "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+              "line": "454"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack30 = virtualinvoke this.<com.github.kongchen.swagger.docgen.reader.AbstractReader: io.swagger.models.parameters.Parameter readImplicitParam(io.swagger.annotations.ApiImplicitParam,java.lang.Class)>(param, cls)",
+          "location": {
+            "file": "",
+            "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+            "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+            "line": "454"
+          },
+          "stackTrace": [
+            {
+              "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+              "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+              "line": "454"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack16 = $stack30 instanceof io.swagger.models.parameters.BodyParameter",
+          "location": {
+            "file": "",
+            "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+            "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+            "line": "456"
+          },
+          "stackTrace": [
+            {
+              "class": "com.github.kongchen.swagger.docgen.reader.AbstractReader",
+              "method": "<com.github.kongchen.swagger.docgen.reader.AbstractReader: void readImplicitParameters(java.lang.reflect.Method,io.swagger.models.Operation)>",
+              "line": "456"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

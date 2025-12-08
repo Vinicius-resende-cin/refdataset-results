@@ -1,0 +1,462 @@
+[
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "result#6 - result#6",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "result#6 = $stack34",
+          "location": {
+            "file": "",
+            "class": "org.structr.core.script.Scripting",
+            "method": "evaluateJavascript",
+            "line": 234
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 234
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "result#6 = $stack34",
+          "location": {
+            "file": "",
+            "class": "org.structr.core.script.Scripting",
+            "method": "evaluateJavascript",
+            "line": 234
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 234
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "LinkedList.<java.util.LinkedList: int size> - LinkedList.<java.util.LinkedList: int size>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "LinkedList.<java.util.LinkedList: int size> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.LinkedList",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 236
+            },
+            {
+              "class": "org.structr.common.error.FrameworkException",
+              "method": "<init>",
+              "line": 46
+            },
+            {
+              "class": "org.structr.common.error.FrameworkException",
+              "method": "<init>",
+              "line": 40
+            },
+            {
+              "class": "org.structr.common.error.ErrorBuffer",
+              "method": "<init>",
+              "line": 32
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "LinkedList.<java.util.LinkedList: int size> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.LinkedList",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 236
+            },
+            {
+              "class": "org.structr.common.error.FrameworkException",
+              "method": "<init>",
+              "line": 46
+            },
+            {
+              "class": "org.structr.common.error.FrameworkException",
+              "method": "<init>",
+              "line": 40
+            },
+            {
+              "class": "org.structr.common.error.ErrorBuffer",
+              "method": "<init>",
+              "line": 32
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "h - h",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "h = this.<java.lang.String: int hash>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "hashCode",
+            "line": 2367
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 228
+            },
+            {
+              "class": "org.structr.core.script.polyglot.context.ContextFactory",
+              "method": "getContext",
+              "line": 39
+            },
+            {
+              "class": "java.lang.String",
+              "method": "hashCode",
+              "line": 2367
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "h = this.<java.lang.String: int hash>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "hashCode",
+            "line": 2367
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 228
+            },
+            {
+              "class": "org.structr.core.script.polyglot.context.ContextFactory",
+              "method": "getContext",
+              "line": 39
+            },
+            {
+              "class": "java.lang.String",
+              "method": "hashCode",
+              "line": 2367
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "context - context",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "context = $stack17",
+          "location": {
+            "file": "",
+            "class": "org.structr.core.script.Scripting",
+            "method": "evaluateJavascript",
+            "line": 228
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 228
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "context = $stack17",
+          "location": {
+            "file": "",
+            "class": "org.structr.core.script.Scripting",
+            "method": "evaluateJavascript",
+            "line": 228
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 228
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "result#6 - result#6",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "result#6 = $stack34",
+          "location": {
+            "file": "",
+            "class": "org.structr.core.script.Scripting",
+            "method": "evaluateJavascript",
+            "line": 234
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 234
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "result#6 = $stack34",
+          "location": {
+            "file": "",
+            "class": "org.structr.core.script.Scripting",
+            "method": "evaluateJavascript",
+            "line": 234
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 234
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "LinkedList.<java.util.LinkedList: int size> - LinkedList.<java.util.LinkedList: int size>",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "LinkedList.<java.util.LinkedList: int size> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.LinkedList",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 236
+            },
+            {
+              "class": "org.structr.common.error.FrameworkException",
+              "method": "<init>",
+              "line": 46
+            },
+            {
+              "class": "org.structr.common.error.FrameworkException",
+              "method": "<init>",
+              "line": 40
+            },
+            {
+              "class": "org.structr.common.error.ErrorBuffer",
+              "method": "<init>",
+              "line": 32
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "LinkedList.<java.util.LinkedList: int size> = null",
+          "location": {
+            "file": "",
+            "class": "java.util.LinkedList",
+            "method": "<init>",
+            "line": -1
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 236
+            },
+            {
+              "class": "org.structr.common.error.FrameworkException",
+              "method": "<init>",
+              "line": 46
+            },
+            {
+              "class": "org.structr.common.error.FrameworkException",
+              "method": "<init>",
+              "line": 40
+            },
+            {
+              "class": "org.structr.common.error.ErrorBuffer",
+              "method": "<init>",
+              "line": 32
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "h - h",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "h = this.<java.lang.String: int hash>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "hashCode",
+            "line": 2367
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 228
+            },
+            {
+              "class": "org.structr.core.script.polyglot.context.ContextFactory",
+              "method": "getContext",
+              "line": 39
+            },
+            {
+              "class": "java.lang.String",
+              "method": "hashCode",
+              "line": 2367
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "h = this.<java.lang.String: int hash>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "hashCode",
+            "line": 2367
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 228
+            },
+            {
+              "class": "org.structr.core.script.polyglot.context.ContextFactory",
+              "method": "getContext",
+              "line": 39
+            },
+            {
+              "class": "java.lang.String",
+              "method": "hashCode",
+              "line": 2367
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "context - context",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "context = $stack17",
+          "location": {
+            "file": "",
+            "class": "org.structr.core.script.Scripting",
+            "method": "evaluateJavascript",
+            "line": 228
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 228
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "context = $stack17",
+          "location": {
+            "file": "",
+            "class": "org.structr.core.script.Scripting",
+            "method": "evaluateJavascript",
+            "line": 228
+          },
+          "stackTrace": [
+            {
+              "class": "org.structr.core.script.Scripting",
+              "method": "evaluateJavascript",
+              "line": 228
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

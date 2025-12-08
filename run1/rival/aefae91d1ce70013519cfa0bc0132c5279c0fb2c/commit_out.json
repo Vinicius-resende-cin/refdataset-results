@@ -1,0 +1,137 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<net.recommenders.rival.core.DataModelIF: java.util.Set getUsers()> - <java.util.ArrayList: void <init>(java.util.Collection)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack43 = interfaceinvoke data.<net.recommenders.rival.core.DataModelIF: java.util.Set getUsers()>()",
+          "location": {
+            "file": "",
+            "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+            "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+            "line": "79"
+          },
+          "stackTrace": [
+            {
+              "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+              "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+              "line": "79"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "n = interfaceinvoke $stack43.<java.util.Set: java.util.Iterator iterator()>()",
+          "location": {
+            "file": "",
+            "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+            "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+            "line": "79"
+          },
+          "stackTrace": [
+            {
+              "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+              "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+              "line": "79"
+            }
+          ]
+        },
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "user = interfaceinvoke n.<java.util.Iterator: java.lang.Object next()>()",
+          "location": {
+            "file": "",
+            "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+            "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+            "line": "79"
+          },
+          "stackTrace": [
+            {
+              "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+              "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+              "line": "79"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack48 = interfaceinvoke $stack47.<java.util.Map: java.lang.Object get(java.lang.Object)>(user)",
+          "location": {
+            "file": "",
+            "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+            "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+            "line": "80"
+          },
+          "stackTrace": [
+            {
+              "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+              "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+              "line": "80"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack49 = (java.util.Map) $stack48",
+          "location": {
+            "file": "",
+            "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+            "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+            "line": "80"
+          },
+          "stackTrace": [
+            {
+              "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+              "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+              "line": "80"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack50 = interfaceinvoke $stack49.<java.util.Map: java.util.Set keySet()>()",
+          "location": {
+            "file": "",
+            "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+            "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+            "line": "80"
+          },
+          "stackTrace": [
+            {
+              "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+              "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+              "line": "80"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke $stack46.<java.util.ArrayList: void <init>(java.util.Collection)>($stack50)",
+          "location": {
+            "file": "",
+            "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+            "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+            "line": "80"
+          },
+          "stackTrace": [
+            {
+              "class": "net.recommenders.rival.split.splitter.CrossValidationSplitter",
+              "method": "<net.recommenders.rival.split.splitter.CrossValidationSplitter: net.recommenders.rival.core.DataModelIF[] split(net.recommenders.rival.core.DataModelIF)>",
+              "line": "80"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

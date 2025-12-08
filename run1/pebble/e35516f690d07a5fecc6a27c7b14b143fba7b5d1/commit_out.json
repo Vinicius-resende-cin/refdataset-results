@@ -1,0 +1,790 @@
+[
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)> - <com.mitchellbosecke.pebble.template.EvaluationContextImpl: java.util.List importedTemplates>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = new com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<com.mitchellbosecke.pebble.template.EvaluationContextImpl: java.util.List importedTemplates> = importedTemplates",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "104"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            },
+            {
+              "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+              "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+              "line": "104"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)> - <com.mitchellbosecke.pebble.template.EvaluationContextImpl: com.mitchellbosecke.pebble.extension.ExtensionRegistry extensionRegistry>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = new com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<com.mitchellbosecke.pebble.template.EvaluationContextImpl: com.mitchellbosecke.pebble.extension.ExtensionRegistry extensionRegistry> = extensionRegistry",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "101"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            },
+            {
+              "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+              "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+              "line": "101"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)> - <com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = new com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke $stack11.<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>(this, $stack22, $stack24, $stack21, $stack20, $stack19, $stack16, $stack7, null, $stack18)",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "177"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)> - <com.mitchellbosecke.pebble.template.EvaluationContextImpl: boolean strictVariables>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = new com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<com.mitchellbosecke.pebble.template.EvaluationContextImpl: boolean strictVariables> = strictVariables",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "99"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            },
+            {
+              "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+              "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+              "line": "99"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)> - <com.mitchellbosecke.pebble.template.EvaluationContextImpl: java.util.concurrent.ExecutorService executorService>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = new com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<com.mitchellbosecke.pebble.template.EvaluationContextImpl: java.util.concurrent.ExecutorService executorService> = executorService",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "103"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            },
+            {
+              "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+              "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+              "line": "103"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.PebbleEngine engine> - <com.mitchellbosecke.pebble.PebbleEngine: boolean isStrictVariables()>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack12 = this.<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.PebbleEngine engine>",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "175"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: com.mitchellbosecke.pebble.PebbleEngine",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.PebbleEngine",
+            "method": "<com.mitchellbosecke.pebble.PebbleEngine: boolean isStrictVariables()>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack1 = this.<com.mitchellbosecke.pebble.PebbleEngine: boolean strictVariables>",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.PebbleEngine",
+            "method": "<com.mitchellbosecke.pebble.PebbleEngine: boolean isStrictVariables()>",
+            "line": "198"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)> - <com.mitchellbosecke.pebble.template.EvaluationContextImpl: com.github.benmanes.caffeine.cache.Cache tagCache>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = new com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<com.mitchellbosecke.pebble.template.EvaluationContextImpl: com.github.benmanes.caffeine.cache.Cache tagCache> = tagCache",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "102"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            },
+            {
+              "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+              "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+              "line": "102"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)> - <com.mitchellbosecke.pebble.template.EvaluationContextImpl: java.util.Locale locale>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = new com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<com.mitchellbosecke.pebble.template.EvaluationContextImpl: java.util.Locale locale> = locale",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "100"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            },
+            {
+              "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+              "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+              "line": "100"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)> - <com.mitchellbosecke.pebble.template.EvaluationContextImpl: com.mitchellbosecke.pebble.template.Hierarchy hierarchy>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = new com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<com.mitchellbosecke.pebble.template.EvaluationContextImpl: com.mitchellbosecke.pebble.template.Hierarchy hierarchy> = hierarchy",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "106"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            },
+            {
+              "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+              "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+              "line": "106"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)> - <com.mitchellbosecke.pebble.template.EvaluationContextImpl: boolean allowGetClass>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = new com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<com.mitchellbosecke.pebble.template.EvaluationContextImpl: boolean allowGetClass> = allowGetClass",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "107"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            },
+            {
+              "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+              "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+              "line": "107"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)> - <com.mitchellbosecke.pebble.template.EvaluationContextImpl: com.mitchellbosecke.pebble.template.ScopeChain scopeChain>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = new com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<com.mitchellbosecke.pebble.template.EvaluationContextImpl: com.mitchellbosecke.pebble.template.ScopeChain scopeChain> = scopeChain",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "105"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            },
+            {
+              "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+              "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+              "line": "105"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)> - <java.lang.Object: void <init>()>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "$stack11 = new com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+            "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+            "line": "175"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "this := @this: com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke this.<java.lang.Object: void <init>()>()",
+          "location": {
+            "file": "",
+            "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+            "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+            "line": "93"
+          },
+          "stackTrace": [
+            {
+              "class": "com.mitchellbosecke.pebble.template.PebbleTemplateImpl",
+              "method": "<com.mitchellbosecke.pebble.template.PebbleTemplateImpl: com.mitchellbosecke.pebble.template.EvaluationContextImpl initContext(java.util.Locale)>",
+              "line": "177"
+            },
+            {
+              "class": "com.mitchellbosecke.pebble.template.EvaluationContextImpl",
+              "method": "<com.mitchellbosecke.pebble.template.EvaluationContextImpl: void <init>(com.mitchellbosecke.pebble.template.PebbleTemplateImpl,boolean,java.util.Locale,com.mitchellbosecke.pebble.extension.ExtensionRegistry,com.github.benmanes.caffeine.cache.Cache,java.util.concurrent.ExecutorService,java.util.List,com.mitchellbosecke.pebble.template.ScopeChain,com.mitchellbosecke.pebble.template.Hierarchy,boolean)>",
+              "line": "93"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

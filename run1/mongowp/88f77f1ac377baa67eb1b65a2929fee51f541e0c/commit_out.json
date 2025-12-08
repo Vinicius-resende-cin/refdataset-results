@@ -1,0 +1,981 @@
+[
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24),266,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>,keys := @parameter8: java.util.List,-1,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>,this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: java.util.List keys> = keys,95,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298) => (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>, this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: java.util.List keys> = keys, 95)) SINK=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1),234,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1), 234)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,$stack24 = interfaceinvoke keyDoc.<com.eightkdata.mongowp.bson.BsonDocument: int size()>(),266,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, $stack24 = interfaceinvoke keyDoc.<com.eightkdata.mongowp.bson.BsonDocument: int size()>(), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24),266,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>,keys := @parameter8: java.util.List,-1,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>,this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: java.util.List keys> = keys,95,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298) => (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>, this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: java.util.List keys> = keys, 95))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 234
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 234
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": -1
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 95
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 266
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": -1
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 95
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: java.util.List keys> = keys",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 95
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24),266,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27),298,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298)) SINK=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1),234,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1), 234)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,$stack24 = interfaceinvoke keyDoc.<com.eightkdata.mongowp.bson.BsonDocument: int size()>(),266,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, $stack24 = interfaceinvoke keyDoc.<com.eightkdata.mongowp.bson.BsonDocument: int size()>(), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24),266,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27),298,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 234
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 234
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 298
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 266
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 298
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 298
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)> - <com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$Key: void <init>(java.util.List,com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexType)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "234"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "234"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "l14#23 = interfaceinvoke keyDoc.<com.eightkdata.mongowp.bson.BsonDocument: com.google.common.collect.UnmodifiableIterator iterator()>()",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "267"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "267"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$r7 = (java.util.Iterator) l14#23",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "-1"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack28 = interfaceinvoke $r7.<java.util.Iterator: java.lang.Object next()>()",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "267"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "267"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "entry_2#24 = (com.eightkdata.mongowp.bson.BsonDocument$Entry) $stack28",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "267"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "267"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack30 = interfaceinvoke entry_2#24.<com.eightkdata.mongowp.bson.BsonDocument$Entry: java.lang.String getKey()>()",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "268"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "268"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "vInt#25 = virtualinvoke $stack29.<com.google.common.base.Splitter: java.util.List splitToList(java.lang.CharSequence)>($stack30)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "268"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "268"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "specialinvoke $u10.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$Key: void <init>(java.util.List,com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexType)>(vInt#25, ex#26)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "284"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "284"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)> - <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "234"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "234"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "$stack24 = interfaceinvoke keyDoc.<com.eightkdata.mongowp.bson.BsonDocument: int size()>()",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "266"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "266"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "266"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "266"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLICT",
+    "label": "SVFA conflict",
+    "body": {
+      "description": "<com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)> - <com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$Key: java.util.List keys>",
+      "interference": [
+        {
+          "type": "SourceNode",
+          "branch": "",
+          "text": "keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "234"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "234"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "l14#23 = interfaceinvoke keyDoc.<com.eightkdata.mongowp.bson.BsonDocument: com.google.common.collect.UnmodifiableIterator iterator()>()",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "267"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "267"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$r7 = (java.util.Iterator) l14#23",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "-1"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack28 = interfaceinvoke $r7.<java.util.Iterator: java.lang.Object next()>()",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "267"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "267"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "entry_2#24 = (com.eightkdata.mongowp.bson.BsonDocument$Entry) $stack28",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "267"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "267"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "$stack30 = interfaceinvoke entry_2#24.<com.eightkdata.mongowp.bson.BsonDocument$Entry: java.lang.String getKey()>()",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "268"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "268"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "vInt#25 = virtualinvoke $stack29.<com.google.common.base.Splitter: java.util.List splitToList(java.lang.CharSequence)>($stack30)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": "268"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "268"
+            }
+          ]
+        },
+        {
+          "type": "SimpleNode",
+          "branch": "",
+          "text": "keys := @parameter0: java.util.List",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$Key",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$Key: void <init>(java.util.List,com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexType)>",
+            "line": "-1"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "284"
+            }
+          ]
+        },
+        {
+          "type": "SinkNode",
+          "branch": "",
+          "text": "this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$Key: java.util.List keys> = keys",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$Key",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$Key: void <init>(java.util.List,com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexType)>",
+            "line": "388"
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": "284"
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$Key",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$Key: void <init>(java.util.List,com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexType)>",
+              "line": "388"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1),234,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1), 234)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,$stack24 = interfaceinvoke keyDoc.<com.eightkdata.mongowp.bson.BsonDocument: int size()>(),266,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, $stack24 = interfaceinvoke keyDoc.<com.eightkdata.mongowp.bson.BsonDocument: int size()>(), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24),266,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>,keys := @parameter8: java.util.List,-1,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>,this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: java.util.List keys> = keys,95,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298) => (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>, this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: java.util.List keys> = keys, 95)) SINK=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24),266,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>,keys := @parameter8: java.util.List,-1,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>,this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: java.util.List keys> = keys,95,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298) => (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>, this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: java.util.List keys> = keys, 95))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 266
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": -1
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 95
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 234
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 234
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": -1
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 95
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "this.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: java.util.List keys> = keys",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 95
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1),234,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1), 234)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,$stack24 = interfaceinvoke keyDoc.<com.eightkdata.mongowp.bson.BsonDocument: int size()>(),266,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, $stack24 = interfaceinvoke keyDoc.<com.eightkdata.mongowp.bson.BsonDocument: int size()>(), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24),266,SimpleNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27),298,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298)) SINK=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24),266,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27),298,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 266
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 298
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "keyDoc = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 234
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 234
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 298
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 298
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,storageEngine = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1),238,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, storageEngine = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1), 238)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27),298,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298)) SINK=>BASE: Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24),266,SourceNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24), 266)) => Node(<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>,specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27),298,SinkNode, path: (<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>, specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27), 298))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "key#22 = staticinvoke <com.google.common.collect.Lists: java.util.ArrayList newArrayListWithExpectedSize(int)>($stack24)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 266
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 266
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 298
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "storageEngine = staticinvoke <com.eightkdata.mongowp.utils.BsonReaderTool: com.eightkdata.mongowp.bson.BsonDocument getDocument(com.eightkdata.mongowp.bson.BsonDocument$Entry)>(entry_1)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 238
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 238
+            },
+            {
+              "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+              "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+              "line": 298
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke $u11.<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: void <init>(com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions$IndexVersion,java.lang.String,java.lang.String,java.lang.String,boolean,boolean,boolean,int,java.util.List,com.eightkdata.mongowp.bson.BsonDocument,com.eightkdata.mongowp.bson.BsonDocument)>(version, name, db#19, entry_1#20, background, unique, sparse, expireAfterSeconds, key#22, storageEngine, $stack27)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions",
+            "method": "<com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions: com.eightkdata.mongowp.mongoserver.api.safe.library.v3m0.pojos.IndexOptions unmarshall(com.eightkdata.mongowp.bson.BsonDocument)>",
+            "line": 298
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack24 = <com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: com.eightkdata.mongowp.fields.IntField ERR_CODE>,194,SourceNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack29 = virtualinvoke $u8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.IntField,int)>($stack24, $stack26), 195)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack29 = virtualinvoke $u8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.IntField,int)>($stack24, $stack26),195,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack29 = virtualinvoke $u8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.IntField,int)>($stack24, $stack26), 195)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack33 = virtualinvoke $stack29.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack27, $stack28),196,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack33 = virtualinvoke $stack29.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack27, $stack28), 196)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack34 = virtualinvoke $stack33.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack31, $stack32),197,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack34 = virtualinvoke $stack33.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack31, $stack32), 197)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,bson = virtualinvoke $stack34.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(),197,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, bson = virtualinvoke $stack34.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(), 197)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson),200,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson), 200)) SINK=>BASE: Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$u6 = new com.eightkdata.mongowp.utils.BsonDocumentBuilder,183,SourceNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, specialinvoke $u6.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: void <init>(com.eightkdata.mongowp.bson.BsonDocument)>(bson), 183)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack45 = virtualinvoke $u6.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack43, $stack44),185,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack45 = virtualinvoke $u6.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack43, $stack44), 185)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,bson = virtualinvoke $stack45.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(),185,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, bson = virtualinvoke $stack45.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(), 185)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson),200,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson), 200))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u6 = new com.eightkdata.mongowp.utils.BsonDocumentBuilder",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+            "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+            "line": 183
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 183
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 185
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 185
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 200
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$stack24 = <com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: com.eightkdata.mongowp.fields.IntField ERR_CODE>",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+            "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+            "line": 194
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 194
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 195
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 196
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 197
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 197
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 200
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+            "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+            "line": 200
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$u6 = new com.eightkdata.mongowp.utils.BsonDocumentBuilder,183,SourceNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, specialinvoke $u6.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: void <init>(com.eightkdata.mongowp.bson.BsonDocument)>(bson), 183)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack45 = virtualinvoke $u6.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack43, $stack44),185,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack45 = virtualinvoke $u6.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack43, $stack44), 185)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,bson = virtualinvoke $stack45.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(),185,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, bson = virtualinvoke $stack45.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(), 185)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson),200,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson), 200)) SINK=>BASE: Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack25 = interfaceinvoke $stack62.<com.eightkdata.mongowp.Status: com.eightkdata.mongowp.ErrorCode getErrorCode()>(),194,SourceNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack25 = interfaceinvoke $stack62.<com.eightkdata.mongowp.Status: com.eightkdata.mongowp.ErrorCode getErrorCode()>(), 194)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack26 = virtualinvoke $stack25.<com.eightkdata.mongowp.ErrorCode: int getErrorCode()>(),194,SourceNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack26 = virtualinvoke $stack25.<com.eightkdata.mongowp.ErrorCode: int getErrorCode()>(), 194)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack29 = virtualinvoke $u8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.IntField,int)>($stack24, $stack26),195,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack29 = virtualinvoke $u8.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.IntField,int)>($stack24, $stack26), 195)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack33 = virtualinvoke $stack29.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack27, $stack28),196,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack33 = virtualinvoke $stack29.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.StringField,java.lang.String)>($stack27, $stack28), 196)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,$stack34 = virtualinvoke $stack33.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack31, $stack32),197,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, $stack34 = virtualinvoke $stack33.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.utils.BsonDocumentBuilder append(com.eightkdata.mongowp.fields.DoubleField,double)>($stack31, $stack32), 197)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,bson = virtualinvoke $stack34.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(),197,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, bson = virtualinvoke $stack34.<com.eightkdata.mongowp.utils.BsonDocumentBuilder: com.eightkdata.mongowp.bson.BsonDocument build()>(), 197)) => Node(<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>,virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson),200,SinkNode, path: (<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>, virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson), 200))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$stack25 = interfaceinvoke $stack62.<com.eightkdata.mongowp.Status: com.eightkdata.mongowp.ErrorCode getErrorCode()>()",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+            "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+            "line": 194
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 194
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 194
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 195
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 196
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 197
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 197
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 200
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u6 = new com.eightkdata.mongowp.utils.BsonDocumentBuilder",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+            "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+            "line": 183
+          },
+          "stackTrace": [
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 183
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 185
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 185
+            },
+            {
+              "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+              "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+              "line": 200
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke messageReplier.<com.eightkdata.mongowp.server.callback.MessageReplier: void replyMessageNoCursor(com.eightkdata.mongowp.bson.BsonDocument)>(bson)",
+          "location": {
+            "file": "",
+            "class": "com.eightkdata.mongowp.server.api.RequestProcessorAdaptor",
+            "method": "<com.eightkdata.mongowp.server.api.RequestProcessorAdaptor: void executeCommand(com.eightkdata.mongowp.server.api.Connection,com.eightkdata.mongowp.messages.request.QueryMessage,com.eightkdata.mongowp.server.callback.MessageReplier)>",
+            "line": 200
+          }
+        }
+      ]
+    }
+  }
+]

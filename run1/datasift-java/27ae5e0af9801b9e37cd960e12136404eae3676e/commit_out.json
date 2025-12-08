@@ -1,0 +1,1714 @@
+[
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "reader - reader",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "reader = null",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 91
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 91
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "reader = null",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 91
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 91
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u5 - $u5",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 106
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 106
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u4 - $u4",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u4 = new java.io.InputStreamReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 106
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u4 = new java.io.InputStreamReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 106
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: byte coder()>",
+            "line": 4813
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u0 = new org.apache.http.impl.client.DefaultHttpClient,94,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u0.<org.apache.http.impl.client.DefaultHttpClient: void <init>()>(), 94)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,response = virtualinvoke $u0.<org.apache.http.impl.client.DefaultHttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r0),100,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, response = virtualinvoke $u0.<org.apache.http.impl.client.DefaultHttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r0), 100)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$stack56 = interfaceinvoke response.<org.apache.http.HttpResponse: org.apache.http.StatusLine getStatusLine()>(),135,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack56 = interfaceinvoke response.<org.apache.http.HttpResponse: org.apache.http.StatusLine getStatusLine()>(), 135)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$stack57 = interfaceinvoke $stack56.<org.apache.http.StatusLine: java.lang.String getReasonPhrase()>(),135,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack57 = interfaceinvoke $stack56.<org.apache.http.StatusLine: java.lang.String getReasonPhrase()>(), 135)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$stack58 = virtualinvoke $stack55.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' '),135,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack58 = virtualinvoke $stack55.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' '), 135)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$stack59 = virtualinvoke $stack58.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack57),135,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack59 = virtualinvoke $stack58.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack57), 135)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,reason = virtualinvoke $stack59.<java.lang.StringBuilder: java.lang.String toString()>(),135,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, reason = virtualinvoke $stack59.<java.lang.StringBuilder: java.lang.String toString()>(), 135)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) => Node(<java.lang.String: int length()>,$stack3 = lengthof $stack1,1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack3 = lengthof $stack1, 1519)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: int length()>,$stack2 = virtualinvoke this.<java.lang.String: byte coder()>(),1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: int length()>,$i0 = (int) $stack2,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $i0 = (int) $stack2, -1)) => Node(<java.lang.String: int length()>,$stack4 = $stack3 >> $i0,1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u0 = new org.apache.http.impl.client.DefaultHttpClient",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 94
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 94
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 100
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 135
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 135
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 135
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 135
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 135
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack3 = lengthof $stack1",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: int length()>",
+            "line": 1519
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>()",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 112
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>,line := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116)) => Node(<org.datasift.JSONdn: void <init>(java.lang.String)>,source := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45)) => Node(<org.datasift.JSONdn: void <init>(java.lang.String)>,specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source),23,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>,line := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116)) => Node(<org.datasift.JSONdn: void <init>(java.lang.String)>,source := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45)) => Node(<org.datasift.JSONdn: void <init>(java.lang.String)>,specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source),23,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.datasift.JSONdn",
+              "method": "<org.datasift.JSONdn: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.datasift.JSONdn",
+              "method": "<org.datasift.JSONdn: void <init>(java.lang.String)>",
+              "line": 23
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.datasift.JSONdn",
+              "method": "<org.datasift.JSONdn: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.datasift.JSONdn",
+              "method": "<org.datasift.JSONdn: void <init>(java.lang.String)>",
+              "line": 23
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source)",
+          "location": {
+            "file": "",
+            "class": "org.datasift.JSONdn",
+            "method": "<org.datasift.JSONdn: void <init>(java.lang.String)>",
+            "line": 23
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>,line := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116)) => Node(<org.datasift.JSONdn: void <init>(java.lang.String)>,source := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45)) => Node(<org.json.JSONObject: void <init>(java.lang.String)>,source := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23)) => Node(<org.json.JSONTokener: void <init>(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23) => (<org.json.JSONObject: void <init>(java.lang.String)>, specialinvoke $stack2.<org.json.JSONTokener: void <init>(java.lang.String)>(source), 310)) => Node(<org.json.JSONTokener: void <init>(java.lang.String)>,specialinvoke $stack2.<java.io.StringReader: void <init>(java.lang.String)>(s),73,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23) => (<org.json.JSONObject: void <init>(java.lang.String)>, specialinvoke $stack2.<org.json.JSONTokener: void <init>(java.lang.String)>(source), 310) => (<org.json.JSONTokener: void <init>(java.lang.String)>, specialinvoke $stack2.<java.io.StringReader: void <init>(java.lang.String)>(s), 73)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>,line := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116)) => Node(<org.datasift.JSONdn: void <init>(java.lang.String)>,source := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45)) => Node(<org.json.JSONObject: void <init>(java.lang.String)>,source := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23)) => Node(<org.json.JSONTokener: void <init>(java.lang.String)>,s := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23) => (<org.json.JSONObject: void <init>(java.lang.String)>, specialinvoke $stack2.<org.json.JSONTokener: void <init>(java.lang.String)>(source), 310)) => Node(<org.json.JSONTokener: void <init>(java.lang.String)>,specialinvoke $stack2.<java.io.StringReader: void <init>(java.lang.String)>(s),73,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23) => (<org.json.JSONObject: void <init>(java.lang.String)>, specialinvoke $stack2.<org.json.JSONTokener: void <init>(java.lang.String)>(source), 310) => (<org.json.JSONTokener: void <init>(java.lang.String)>, specialinvoke $stack2.<java.io.StringReader: void <init>(java.lang.String)>(s), 73))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.datasift.JSONdn",
+              "method": "<org.datasift.JSONdn: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.json.JSONObject",
+              "method": "<org.json.JSONObject: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.json.JSONTokener",
+              "method": "<org.json.JSONTokener: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.json.JSONTokener",
+              "method": "<org.json.JSONTokener: void <init>(java.lang.String)>",
+              "line": 73
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.datasift.JSONdn",
+              "method": "<org.datasift.JSONdn: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.json.JSONObject",
+              "method": "<org.json.JSONObject: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.json.JSONTokener",
+              "method": "<org.json.JSONTokener: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.json.JSONTokener",
+              "method": "<org.json.JSONTokener: void <init>(java.lang.String)>",
+              "line": 73
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke $stack2.<java.io.StringReader: void <init>(java.lang.String)>(s)",
+          "location": {
+            "file": "",
+            "class": "org.json.JSONTokener",
+            "method": "<org.json.JSONTokener: void <init>(java.lang.String)>",
+            "line": 73
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4),108,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u4 = new java.io.InputStreamReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u4.<java.io.InputStreamReader: void <init>(java.io.InputStream)>($stack68), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4),108,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u4 = new java.io.InputStreamReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 108
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 108
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4)",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 108
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>,line := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>,specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line),45,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>,line := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>,specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line),45,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>",
+              "line": 45
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>",
+              "line": 45
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line)",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>",
+            "line": 45
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) => Node(<java.lang.String: int length()>,$stack3 = lengthof $stack1,1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack3 = lengthof $stack1, 1519)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: int length()>,$stack2 = virtualinvoke this.<java.lang.String: byte coder()>(),1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: int length()>,$i0 = (int) $stack2,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $i0 = (int) $stack2, -1)) => Node(<java.lang.String: int length()>,$stack4 = $stack3 >> $i0,1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack3 = lengthof $stack1",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: int length()>",
+            "line": 1519
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line),116,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line),116,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 116
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 116
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line)",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 116
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u0 = new org.apache.http.impl.client.DefaultHttpClient,94,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u0.<org.apache.http.impl.client.DefaultHttpClient: void <init>()>(), 94)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,response = virtualinvoke $u0.<org.apache.http.impl.client.DefaultHttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r0),100,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, response = virtualinvoke $u0.<org.apache.http.impl.client.DefaultHttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>($r0), 100)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$stack56 = interfaceinvoke response.<org.apache.http.HttpResponse: org.apache.http.StatusLine getStatusLine()>(),135,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack56 = interfaceinvoke response.<org.apache.http.HttpResponse: org.apache.http.StatusLine getStatusLine()>(), 135)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$stack57 = interfaceinvoke $stack56.<org.apache.http.StatusLine: java.lang.String getReasonPhrase()>(),135,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack57 = interfaceinvoke $stack56.<org.apache.http.StatusLine: java.lang.String getReasonPhrase()>(), 135)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$stack58 = virtualinvoke $stack55.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' '),135,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack58 = virtualinvoke $stack55.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>(' '), 135)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$stack59 = virtualinvoke $stack58.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack57),135,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack59 = virtualinvoke $stack58.<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>($stack57), 135)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,reason = virtualinvoke $stack59.<java.lang.StringBuilder: java.lang.String toString()>(),135,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, reason = virtualinvoke $stack59.<java.lang.StringBuilder: java.lang.String toString()>(), 135)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: byte coder()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: byte coder()>,$stack2 = this.<java.lang.String: byte coder>,4813,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u0 = new org.apache.http.impl.client.DefaultHttpClient",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 94
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 94
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 100
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 135
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 135
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 135
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 135
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 135
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: byte coder()>",
+              "line": 4813
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack2 = this.<java.lang.String: byte coder>",
+          "location": {
+            "file": "",
+            "class": "java.lang.String",
+            "method": "<java.lang.String: byte coder()>",
+            "line": 4813
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>,line := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116)) => Node(<org.datasift.JSONdn: void <init>(java.lang.String)>,source := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45)) => Node(<org.json.JSONObject: void <init>(java.lang.String)>,source := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23)) => Node(<org.json.JSONObject: void <init>(java.lang.String)>,specialinvoke $stack2.<org.json.JSONTokener: void <init>(java.lang.String)>(source),310,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23) => (<org.json.JSONObject: void <init>(java.lang.String)>, specialinvoke $stack2.<org.json.JSONTokener: void <init>(java.lang.String)>(source), 310)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>,line := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116)) => Node(<org.datasift.JSONdn: void <init>(java.lang.String)>,source := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45)) => Node(<org.json.JSONObject: void <init>(java.lang.String)>,source := @parameter0: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23)) => Node(<org.json.JSONObject: void <init>(java.lang.String)>,specialinvoke $stack2.<org.json.JSONTokener: void <init>(java.lang.String)>(source),310,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, virtualinvoke this.<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>(line), 116) => (<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>, specialinvoke $stack3.<org.datasift.JSONdn: void <init>(java.lang.String)>(line), 45) => (<org.datasift.JSONdn: void <init>(java.lang.String)>, specialinvoke this.<org.json.JSONObject: void <init>(java.lang.String)>(source), 23) => (<org.json.JSONObject: void <init>(java.lang.String)>, specialinvoke $stack2.<org.json.JSONTokener: void <init>(java.lang.String)>(source), 310))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.datasift.JSONdn",
+              "method": "<org.datasift.JSONdn: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.json.JSONObject",
+              "method": "<org.json.JSONObject: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.json.JSONObject",
+              "method": "<org.json.JSONObject: void <init>(java.lang.String)>",
+              "line": 310
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void processLine(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.datasift.JSONdn",
+              "method": "<org.datasift.JSONdn: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.json.JSONObject",
+              "method": "<org.json.JSONObject: void <init>(java.lang.String)>",
+              "line": -1
+            },
+            {
+              "class": "org.json.JSONObject",
+              "method": "<org.json.JSONObject: void <init>(java.lang.String)>",
+              "line": 310
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "specialinvoke $stack2.<org.json.JSONTokener: void <init>(java.lang.String)>(source)",
+          "location": {
+            "file": "",
+            "class": "org.json.JSONObject",
+            "method": "<org.json.JSONObject: void <init>(java.lang.String)>",
+            "line": 310
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "CONFLUENCE",
+    "label": "CF conflict",
+    "body": {
+      "description": "SOURCE=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: int length()>,$stack1 = this.<java.lang.String: byte[] value>,1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack1 = this.<java.lang.String: byte[] value>, 1519)) => Node(<java.lang.String: int length()>,$stack3 = lengthof $stack1,1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack3 = lengthof $stack1, 1519)) => Node(<java.lang.String: int length()>,$stack4 = $stack3 >> $i0,1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$stack71 = virtualinvoke line.<java.lang.String: int length()>(),115,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack71 = virtualinvoke line.<java.lang.String: int length()>(), 115)) SINK=>BASE: Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$u5 = new java.io.BufferedReader,106,SourceNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, specialinvoke $u5.<java.io.BufferedReader: void <init>(java.io.Reader)>($u4), 108)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(),112,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, line = virtualinvoke $u5.<java.io.BufferedReader: java.lang.String readLine()>(), 112)) => Node(<java.lang.String: int length()>,this := @this: java.lang.String,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<java.lang.String: int length()>,$stack2 = virtualinvoke this.<java.lang.String: byte coder()>(),1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $stack2 = virtualinvoke this.<java.lang.String: byte coder()>(), 1519)) => Node(<java.lang.String: int length()>,$i0 = (int) $stack2,-1,SimpleNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087) => (<java.lang.String: int length()>, $i0 = (int) $stack2, -1)) => Node(<java.lang.String: int length()>,$stack4 = $stack3 >> $i0,1519,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack37 = virtualinvoke $stack36.<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>(', ', ','), 96) => (<java.lang.String: java.lang.String replace(java.lang.CharSequence,java.lang.CharSequence)>, thisLen = virtualinvoke this.<java.lang.String: int length()>(), 3087)) => Node(<org.datasift.streamconsumer.HttpMultiThread: void run()>,$stack71 = virtualinvoke line.<java.lang.String: int length()>(),115,SinkNode, path: (<org.datasift.streamconsumer.HttpMultiThread: void run()>, $stack71 = virtualinvoke line.<java.lang.String: int length()>(), 115))",
+      "interference": [
+        {
+          "type": "source1",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 115
+            }
+          ]
+        },
+        {
+          "type": "source2",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 106
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 112
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": -1
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "java.lang.String",
+              "method": "<java.lang.String: int length()>",
+              "line": 1519
+            },
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+              "line": 115
+            }
+          ]
+        },
+        {
+          "type": "confluence",
+          "branch": "B",
+          "text": "$stack71 = virtualinvoke line.<java.lang.String: int length()>()",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "<org.datasift.streamconsumer.HttpMultiThread: void run()>",
+            "line": 115
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "reader - reader",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "reader = null",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 91
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 91
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "reader = null",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 91
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 91
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u5 - $u5",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 106
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 106
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u4 - $u4",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u4 = new java.io.InputStreamReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 106
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u4 = new java.io.InputStreamReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpMultiThread",
+            "method": "run",
+            "line": 106
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpMultiThread",
+              "method": "run",
+              "line": 106
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "reader - reader",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "reader = null",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 79
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 79
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "reader = null",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 79
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 79
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u5 - $u5",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 94
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 94
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 94
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 94
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u4 - $u4",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u4 = new java.io.InputStreamReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 94
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 94
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u4 = new java.io.InputStreamReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 94
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 94
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "reader - reader",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "reader = null",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 79
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 79
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "reader = null",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 79
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 79
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u5 - $u5",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 94
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 94
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u5 = new java.io.BufferedReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 94
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 94
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "OAINTER",
+    "label": "OA conflict",
+    "body": {
+      "description": "$u4 - $u4",
+      "interference": [
+        {
+          "type": "declaration",
+          "branch": "L",
+          "text": "$u4 = new java.io.InputStreamReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 94
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 94
+            }
+          ]
+        },
+        {
+          "type": "override",
+          "branch": "R",
+          "text": "$u4 = new java.io.InputStreamReader",
+          "location": {
+            "file": "",
+            "class": "org.datasift.streamconsumer.HttpThread",
+            "method": "run",
+            "line": 94
+          },
+          "stackTrace": [
+            {
+              "class": "org.datasift.streamconsumer.HttpThread",
+              "method": "run",
+              "line": 94
+            }
+          ]
+        }
+      ]
+    }
+  }
+]
